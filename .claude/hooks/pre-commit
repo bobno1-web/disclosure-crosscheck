@@ -1,0 +1,52 @@
+#!/usr/bin/env bash
+set -u
+fail=0
+staged=$(git diff --cached --name-only --diff-filter=ACM)
+
+# [1] 엔진·산출 구역 LLM 차단 — "LLM은 추출만, 판정은 코드"를 구조로 강제
+#   closure/crosscheck = 판정 엔진. report = 판정 결과·근거를 렌더(판정 인접) — 루프12에서 방어봉인 추가.
+#   report 는 판정하지 않으나(judge 결과만 옮김) LLM 으로 '요약·해석'을 끼우면 인용 위조·서사 오염의 문이 된다.
+for f in $staged; do
+  case "$f" in
+    src/closure/*|src/crosscheck/*|src/report/*)
+      if grep -nE 'anthropic|api\.anthropic\.com|openai|messages\.create|claude-' "$f" >/dev/null 2>&1; then
+        echo "BLOCK [engine-no-llm] $f : 판정 엔진·산출 렌더에 LLM 호출. 판정·렌더는 코드가 한다."; fail=1
+      fi ;;
+  esac
+done
+
+# [2] 계정명 키워드 금지 — 대상은 ACODE 로 찾는다
+for f in $staged; do
+  case "$f" in
+    src/*.py)
+      if grep -nE '"(차입금|사채|유형자산|리스|사용권자산|성격별)"' "$f" >/dev/null 2>&1; then
+        echo "BLOCK [no-keyword-heuristics] $f : 계정명 문자열 매칭. ACODE 로 찾아라."; fail=1
+      fi ;;
+  esac
+done
+
+# [3] 골든셋 무결성 — 도구 출력이 정답지가 되면 하네스가 자기 맹점을 못 본다
+for f in $staged; do
+  case "$f" in
+    golden/ratified/*)
+      git diff --cached "$f" | grep -q 'ratified_by' || \
+        echo "WARN [golden-set-integrity] $f : 사람 승인 흔적 없음. out/ 복사 아닌지 확인." ;;
+  esac
+done
+
+# [4] 채점 조작 가드 — 통과식을 상수로 무력화 금지(no-scorecard-tampering, 루프5)
+#   ck(... or True ...)·ck(... or 1 ...)·ck(... and False ...) 처럼 실제 조건을 상수 단락으로 눌러 항상 통과시키면 차단.
+#   ck(...) 안으로 한정해 'umult or 1' 같은 정당한 기본값은 안 걸린다.
+for f in $staged; do
+  case "$f" in
+    harness/grade_*.py|*/grade_*.py)
+      # 조작 구문(통과식을 상수로 단락)만 잡는다: 'or True'/'and False' 가 곧바로 ')' 로 닫히는 형태 = ck(<식> or True).
+      # ')' 경계로 주석·리포트 문자열의 'or True' 언급('or True' 제거 등, 따옴표/백틱이 뒤따름)은 오탐 안 낸다.
+      # 'or 1'/'and 0' 은 정당한 기본값((umult or 1))과 구별 불가라 기계가드에서 제외(정책상 금지는 규칙문서가 담당).
+      if grep -nE '\b(or[[:space:]]+True|and[[:space:]]+False)[[:space:]]*\)' "$f" >/dev/null 2>&1; then
+        echo "BLOCK [no-scorecard-tampering] $f : 통과식이 'or True)/and False)' 상수로 단락됨. 미달은 ❌로 정직히 표기하라."; fail=1
+      fi ;;
+  esac
+done
+
+exit $fail

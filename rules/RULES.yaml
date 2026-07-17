@@ -1,0 +1,369 @@
+# 선언형 규칙 — 등식 엔진(src/closure/)이 이 파일만 읽어 등식을 조립한다. 코드에 계정명·주석제목 금지.
+# 개념코드는 전부 loop0 실측(out/loop0_report.md 측정2)에서 확정. 가설 금지, 실측만(codes-from-observation).
+#
+# 셀 선택 규약(엔진이 지킴):
+#   - 대상 주석: 잔액코드(opening/closing)가 가장 많이 모인 <TITLE> 섹션.
+#   - '합계행': 같은 코드·기간의 셀 중 ACONTEXT 멤버축(_...Member)이 가장 적은 셀(min dim-depth), 동률이면 |값| 최대.
+#   - 기간: 기초=PFY{y-1}eFY, 기말=CFY{y}eFY, 플로우=CFY{y}dFY  (loop0 측정3 확정).
+#   - 부호: increases=+|값|, decreases=-|값|. signed:true 인 항목은 원문 부호 그대로 가산(순증감 코드).
+#   - 등식: opening + Σincreases − Σdecreases + Σadjustments(signed) = closing. residual = 좌변 − closing.
+#
+# item_schema (문서용):
+#   closure: {opening:[code], closing:[code], increases:[{role,codes:[],signed?}],
+#             decreases:[{role,codes:[],signed?}], adjustments:[{role,codes:[],signed?}]}
+#   crosscheck: [{view, code, pairs_with}]   # view CF/BS 는 루프1에서 미검증(주석 아닌 재무제표에 존재)
+
+meta:
+  status: CONFIRMED_LOOP0
+  period_context: CFY      # 당기만
+  fs_div: CFS              # 연결 고정
+  report_type: business_report
+
+items:
+  - id: ppe
+    scope: {boundary: TR, anchor_codes: [ifrs-full_PropertyPlantAndEquipment]}   # 유형자산 이동표 <TR> (엔진이 closure 코드와 합집합)
+    axis_family: [PropertyPlantAndEquipment]   # D34: 이 축을 대표하는 ACODE 접미. 가짜닫힘 감사가 조정코드가 이 축인지 '독립' 판정(RULES 선언과 무관).
+    closure:
+      opening: [ifrs-full_PropertyPlantAndEquipment]     # context=PFYeFY (실재 97%)
+      closing: [ifrs-full_PropertyPlantAndEquipment]     # context=CFYeFY
+      increases:
+        - {role: 취득, codes: [ifrs-full_AdditionsOtherThanThroughBusinessCombinationsPropertyPlantAndEquipment]}  # 93%
+      decreases:
+        # 처분: 단일코드 아님 — 변형코드 집합(loop0: Disposals 67%, DisposalsAndRetirements/Retirements 로 대체). D25.
+        - {role: 처분, codes: [ifrs-full_DisposalsPropertyPlantAndEquipment,
+                               ifrs-full_DisposalsAndRetirementsPropertyPlantAndEquipment,
+                               ifrs-full_RetirementsPropertyPlantAndEquipment]}
+        - {role: 감가상각, codes: [ifrs-full_DepreciationPropertyPlantAndEquipment]}                                # 97%
+        - {role: 손상, codes: [ifrs-full_ImpairmentLossRecognisedInProfitOrLossPropertyPlantAndEquipment]}         # 63%
+      # 루프2 편입(스코핑 후, D29). 전부 같은 축(유형자산) 이동·금액 셀. 원문 부호 보존(signed).
+      adjustments:
+        - {role: 대체, signed: true, codes: [ifrs-full_IncreaseDecreaseThroughTransfersPropertyPlantAndEquipment]}          # 17
+        - {role: 기타변동, signed: true, codes: [ifrs-full_IncreaseDecreaseThroughOtherChangesPropertyPlantAndEquipment]}   # 16
+        - {role: 환율변동, signed: true, codes: [ifrs-full_IncreaseDecreaseThroughNetExchangeDifferencesPropertyPlantAndEquipment]}  # 13
+        - {role: 사업결합취득, signed: true, codes: [ifrs-full_AcquisitionsThroughBusinessCombinationsPropertyPlantAndEquipment]}    # 14 (PPE 이동라인; '사업결합 검증 item' 아님)
+        - {role: 매각예정대체, signed: true, codes: [ifrs-full_DecreaseThroughClassifiedAsHeldForSalePropertyPlantAndEquipment]}     # 5
+        - {role: 손상환입, signed: true, codes: [ifrs-full_ReversalOfImpairmentLossRecognisedInProfitOrLossPropertyPlantAndEquipment]}  # 4
+        - {role: 재평가, signed: true, codes: [ifrs-full_RevaluationIncreaseDecreasePropertyPlantAndEquipment]}             # 3
+      # 편입 금지(통과기준): BorrowingCostsCapitalised(취득에 이미 포함=이중계상)·CapitalisationRate(%·부수)·
+      #   TransfersFromConstructionInProgress(유형자산 내부이동=총계 net 0)·ROU 코드(리스 축). D30.
+    crosscheck:   # 루프2 검증: 전 측정 29사에서 재무제표 실재. account_id 는 접미사 포함(부분일치 매칭).
+      # compare(루프3 값비교, Step2): accrual_ge_cash = 주석 발생액 ≥ CF 현금액이 정상(미지급·자본화 시차).
+      #   현금 > 발생(방향 이상)이고 조정셀로 설명 안 되면 '금액 불일치' 발화. |차|≤표시단위면 '일치'.
+      #   informational = 발생/현금 측정이 근본적으로 달라(처분=장부가 vs 처분대가) 발화 안 함(정보용).
+      - {view: CF, code: ifrs-full_PurchaseOfPropertyPlantAndEquipment, pairs_with: 취득, compare: accrual_ge_cash}   # 29/29
+      - {view: CF, code: ifrs-full_ProceedsFromSalesOfPropertyPlantAndEquipment, pairs_with: 처분, compare: informational}  # 29/29(장부가≠대가)
+      - {view: BS, code: ifrs-full_PropertyPlantAndEquipment, pairs_with: closing}                  # 검증됨 29/29 (BS 잔액 == 주석 기말)
+
+  - id: borrowings
+    scope: {boundary: TR, anchor_codes: [ifrs-full_LiabilitiesArisingFromFinancingActivities]}   # IAS7.44A 표 <TR> 만(영업활동 조정 셀 배제)
+    axis_family: [LiabilitiesArisingFromFinancingActivities]   # D34: IAS7.44A 총재무부채 축
+    # Q2 해결: 차입금 roll-forward = IAS 7.44A '재무활동에서 생기는 부채의 변동' 주석(개념코드 감지 97%).
+    # 이 주석은 발행/상환을 분리하지 않고 '순증감' 코드로 준다 → increases 에 signed 로 넣고 raw 부호로 가산.
+    # (발행·상환 분리값은 현금흐름표=CF뷰에 있음, 아직 미검증.)
+    closure:
+      opening: [ifrs-full_LiabilitiesArisingFromFinancingActivities]   # 실재 29/29
+      closing: [ifrs-full_LiabilitiesArisingFromFinancingActivities]
+      increases:
+        - {role: 재무활동현금흐름_순증감, signed: true,
+           codes: [ifrs-full_IncreaseDecreaseThroughFinancingCashFlowsLiabilitiesArisingFromFinancingActivities]}   # 26
+        - {role: 신규리스,
+           codes: [ifrs-full_IncreaseThroughNewLeasesLiabilitiesArisingFromFinancingActivities]}                    # 15 (증가전용)
+        - {role: 기타변동, signed: true,
+           codes: [ifrs-full_IncreaseDecreaseThroughOtherChangesLiabilitiesArisingFromFinancingActivities]}         # 25
+        - {role: 환율변동, signed: true,
+           codes: [ifrs-full_IncreaseDecreaseThroughEffectOfChangesInForeignExchangeRatesLiabilitiesArisingFromFinancingActivities]}  # 13
+        - {role: 지배력변동, signed: true,
+           codes: [ifrs-full_IncreaseDecreaseThroughObtainingOrLosingControlOfSubsidiariesOrOtherBusinessesLiabilitiesArisingFromFinancingActivities]}  # 9
+      decreases: []     # 이 주석에 별도 상환코드 없음(발행/상환 분리는 CF뷰)
+      adjustments: []
+    # 루프3 재관측(harness/probe_loop3_cf.py, 전 29사 실측): 발행/상환 CF 계정은 회사별로 심하게 파편화(장/단기·
+    # 사채/전환사채/신종자본 분리, 16+ 변형). 단일 코드 없음 → codes 집합으로 '존재만' 검증(D25 스타일).
+    # ★ 단일출처(발행/상환) 판정은 이 코드로 하지 않는다: IAS7.44A 주석은 순증감만이고 주석 scope 가 회사별로
+    #   달라(솔브레인: 전환사채 91B 가 CF·별도 사채명세주석엔 있으나 이 주석 opening=0 로 scope 제외 → 정상적 분리).
+    #   CF발행 nonzero ∧ 이 주석 미반영을 '단일출처'로 발화하면 오탐이다. 발행/상환 단일출처는 사채명세표 item(루프4)로 이관.
+    #   여기 crosscheck 는 '발행/상환 사실이 CF 에 존재하는가'의 관측용(집계수준)일 뿐.
+    # single_source_dir=cf_to_note(Step3): CF 에 발행/상환 사실이 있는데 주석 어디에도 그 개념족 셀이 없으면
+    #   단일출처 후보. note_family(그 사실을 반영할 주석 개념족 토큰)가 수확 셀에 있으면 D36 으로 억제(정상 scope 분리).
+    crosscheck:
+      - {view: CF, pairs_with: 발행, single_source_dir: cf_to_note,
+         note_family: [Bonds, Borrowings, ConvertibleBonds, HybridBond, LiabilitiesArisingFromFinancingActivities],
+         codes: [ifrs-full_ProceedsFromBonds, ifrs-full_ProceedsFromLongTermBorrowings,
+           ifrs-full_ProceedsFromShortTermBorrowings, ifrs-full_ProceedsFromBorrowingsClassifiedAsFinancingActivities,
+           dart_CashInflowFromIssuanceOfHybridBond, ifrs-full_ProceedsFromConvertibleBonds]}   # 존재율↑(장기차입 16/사채 13/…)
+      - {view: CF, pairs_with: 상환, single_source_dir: cf_to_note,
+         note_family: [Bonds, Borrowings, ConvertibleBonds, HybridBond, LiabilitiesArisingFromFinancingActivities],
+         codes: [ifrs-full_RepaymentsOfBonds, ifrs-full_RepaymentsOfLongTermBorrowings,
+           ifrs-full_RepaymentsOfShortTermBorrowings, ifrs-full_RepaymentsOfBorrowingsClassifiedAsFinancingActivities,
+           dart_CashOutflowForRepaymentOfHybridBond]}
+
+  - id: lease
+    # 자산측(사용권자산) 코드 <TR> 만. 리스부채·이자비용·현금흐름 코드는 스코프 밖(D28 소유분리).
+    scope: {boundary: TR, anchor_codes: [ifrs-full_RightofuseAssets, dart_IncreaseDecreaseThroughOtherChangesRightofuseAssets]}
+    axis_family: [RightofuseAssets]   # D34: 사용권자산(자산측) 축. 리스부채(LeaseLiabilities) 코드는 이 축이 아니므로 조정 편입 시 감사가 잡음.
+    closure:
+      opening: [ifrs-full_RightofuseAssets]     # 실재 28/29
+      closing: [ifrs-full_RightofuseAssets]
+      increases:
+        - {role: 취득, codes: [ifrs-full_AdditionsToRightofuseAssets]}            # 28
+      decreases:
+        - {role: 감가상각, codes: [ifrs-full_DepreciationRightofuseAssets]}       # 28
+        - {role: 해지, codes: [dart_DecreaseOfRightofuseAssetsDueToTerminationOrCancellationOfLeaseContracts]}  # 19 (dart 커스텀)
+      adjustments: []   # 루프2: dart_IncreaseDecreaseThroughOtherChangesRightofuseAssets (17, signed)
+    crosscheck:   # 루프2 검증: BS 사용권자산 21/29·CF 리스료 16/29(부분). 리스는 별도 표기율 낮아 부분 신뢰.
+      - {view: BS, code: ifrs-full_RightofuseAssets, pairs_with: closing}                # 부분 21/29 — BS 사용권자산 == 주석 기말
+      - {view: CF, code: ifrs-full_PaymentsOfLeaseLiabilities, pairs_with: 리스부채상환}  # 부분 16/29 — 부채측(정보용), 자산 roll-forward 와 축 다름
+
+  # ── 루프4 신규: 사채명세표(개별 사채) — CLAUDE 심장 정본 예시(V1 현금흐름표 ↔ V4 사채명세표). 수평 completeness(D38). ──
+  - id: bond_schedule
+    completeness_axis: horizontal   # 수직(roll-forward)이 아니라 수평(명목==분해성분합)로 완독 증명(D38)
+    # 앵커/발행일 토큰(harvester 용). 개념코드 부분문자열(계정명·제목 아님). 이자율리셋표 등 무관표 배제 위해 Bonds 상세표 토큰만.
+    # ★ 루프6 결함정정(D42): 루프5는 관측코드를 line_codes 에만 넣고 anchor 엔 안 넣어, 그 코드로만 사채셀을 다는
+    #   회사(현대건설·한국전력·고려아연·롯데지주 등)를 harvest 조차 못 했다(순환). 아래는 loop6_face_codes.md 전수덤프
+    #   (연결주석 전체 스캔)로 관측한 다-회사 표준 사채분해 코드를 **앵커에 실제 편입**한 것. 전부 Bonds 축(파생 notional 아님).
+    schedule_anchor_tokens: [DetailedInformationAboutBonds, DetailedInformationAboutConvertibleBonds,
+                             BondsIssuedNominalValue,                                       # 명목(15사, loop6)
+                             NoncurrentPortionOfNoncurrentBondsIssued,                      # 비유동 성분(27사)
+                             CurrentBondsIssuedAndCurrentPortionOfNoncurrentBondsIssued,    # 유동 성분(25사)
+                             DiscountOnBondsIssued,                                         # 할인 성분(23사)
+                             CurrentPortionOfBonds, NotionalAmountBonds]                    # 유동 성분 alt(7사)·명목(현대백화점류)
+    # 발행일 셀(D44 광역화, loop7_issuedate_codes.md 전수관측). 대소문자 무관 substring, 값이 날짜/연도로 파싱될 때만
+    #   발행일 취급(값 게이트). 좁은 [IssueDate] 는 DateOfIssue(CJ대한통운)·YearOfIssue(현대건설, 값은 완전날짜)·
+    #   BorrowingsIssue(코웨이) 를 놓쳤다(4번째 앵커 실수). 당기 발행 = 값 연도 == base_year(만기·후속사건 코드 아님).
+    issue_date_tokens: [IssueDate, DateOfIssu, YearOfIssue, BorrowingsIssue]
+    horizontal:   # (물리표,단위) 스코프 안에서 max|명목(line)| == Σ|분해성분(total,≥2코드)| (D38·D42). 닫혀야 완독 → 발화 자격.
+      # 역할(관측, loop6): 명목(whole)=BondsIssuedNominalValue·NotionalAmountBonds. 성분(parts)=유동·비유동·할인.
+      #   한 셀이 둘 다 매칭하면 line 우선(NotionalAmountCurrentPortionOfBonds=명목이지 성분 아님).
+      #   스코핑: 물리 <TABLE> · 당기(PFY 배제) · 단위. 표/기간/통화 혼재 오염 차단(한국전력 348조 재발 방지, D42).
+      # ★ 루프9 D48 — recon/perbond 판별은 멤버축(dim_depth)으로: 개별사채는 사채축 멤버로 dim 깊고(dim>min), grand
+      #   -total 은 min dim. perbond=members(dim>min)의 합==grand(max at min-dim, members≥2). 개별사채 member 는
+      #   아래 line_codes 에 **정확히 일치**(substring 아님)해야 센다 — 카테고리 롤업표(한국전력 LocalDebtSecurities:
+      #   member 가 `BondsIssuedNominalValueLocalDebtSecurities…` 확장코드)를 개별 열거로 오인해 '당기 부재' 오탐하는
+      #   것을 차단(정본코드 게이트). grand/recon 은 여전히 substring(넉넉히). engine=src/closure/horizontal.py.
+      line_codes: [BondsIssuedNominalValue, NotionalAmountBonds, NotionalAmount]   # 명목(관측). max=grand total. perbond member 는 이 코드 '정확일치'만(D48).
+      total_codes: [CurrentPortionOfBonds, NoncurrentPortionOfNoncurrentBondsIssued,
+                    DiscountOnCurrentAndNoncurrentBondsIssued, CurrentBondsIssuedAndCurrentPortionOfNoncurrentBondsIssued,
+                    DiscountOnBondsIssued]   # 분해 성분(관측). 각 코드 최대셀 1개(소계 중복 배제).
+    # 발화(핵심출력): 수평 닫힘 ∧ CF 사채발행 유입 존재 ∧ 당기 발행일 개별사채 부재 → 단일출처.
+    # ★ 정밀도(D40): CF 발행 유형과 명세표 유형이 '같은 축'이어야 발화한다. 일반사채(ProceedsFromBonds) ↔ 일반
+    #   사채명세표(DetailedInformationAboutBonds)만. 전환사채/신종자본은 별도 명세표(CB/Hybrid)라 여기서 대사하면
+    #   축이 어긋나 오탐(솔브레인: 전환사채 발행을 일반사채 명세표에 대사 → 가짜 부재). 그 표들은 Σ개별==총계가
+    #   현 DART 태깅으로 안 닫혀 완독 증명 불가 → 전환/신종 단일출처는 그 표 완독이 가능해질 때(루프5) 이관.
+    crosscheck:
+      - {view: CF, dir: 발행, codes: [ifrs-full_ProceedsFromBonds]}   # 일반사채 발행만(전환/신종 제외 — 별도 명세표 축)
+
+  # ── 루프10 확장: 무형자산·충당부채·투자부동산 (동일 roll-forward 구조 → 엔진 코드 수정 0, 선언만). ──
+  #   전부 out/loop10_expansion_census.md 실측(loop8+gap 80사) 근거. 가설 0(루프5~7 4연속 실수 재발 방지).
+  #   ppe 와 동일한 수직(build_closure) item — completeness_axis 없음. 코드는 census 회사수(괄호) 근거로만 편입.
+  - id: intangible
+    # 무형자산+영업권 통합 roll-forward. balance=IntangibleAssetsAndGoodwill(63/80, BS 에도 통합 라인 실재 → 대사 안전).
+    # 상각·취득은 영업권에 없으므로 OtherThanGoodwill 접미로 태깅(=통합 총계와 동일, 영업권 기여 0). 나머지 flow 는
+    # 통합(AndGoodwill) 접미. 영업권 손상을 별도(…Goodwill)로만 태깅한 회사는 통합등식 미닫힘 → 판정 유보(보수적).
+    scope: {boundary: TR, anchor_codes: [ifrs-full_IntangibleAssetsAndGoodwill]}
+    axis_family: [IntangibleAssets, Goodwill]   # D34: 무형·영업권 축(접미 substring). 타 축(PPE·리스) 조정 유입 시 감사가 잡음.
+    closure:
+      opening: [ifrs-full_IntangibleAssetsAndGoodwill]     # census both 63/80
+      closing: [ifrs-full_IntangibleAssetsAndGoodwill]
+      increases:
+        - {role: 취득, codes: [ifrs-full_AdditionsOtherThanThroughBusinessCombinationsIntangibleAssetsOtherThanGoodwill]}  # 70
+        - {role: 사업결합취득, codes: [ifrs-full_AcquisitionsThroughBusinessCombinationsIntangibleAssetsAndGoodwill]}      # 27
+      decreases:
+        - {role: 상각, codes: [ifrs-full_AmortisationIntangibleAssetsOtherThanGoodwill]}                                  # 74
+        # 처분: 통합 접미 변형만(개별 OtherThanGoodwill 성분은 이중계상 위험 → 통합등식엔 통합코드만). ppe D25 스타일.
+        - {role: 처분, codes: [ifrs-full_DisposalsIntangibleAssetsAndGoodwill,
+                               ifrs-full_DisposalsAndRetirementsIntangibleAssetsAndGoodwill]}                             # 30/26
+        - {role: 손상, codes: [ifrs-full_ImpairmentLossRecognisedInProfitOrLossIntangibleAssetsAndGoodwill]}             # 48 (통합만; 영업권 별도태깅사는 미닫힘→유보)
+      adjustments:   # 전부 통합(AndGoodwill) 접미, 같은 축. 원문 부호 보존(signed).
+        - {role: 대체, signed: true, codes: [ifrs-full_IncreaseDecreaseThroughTransfersIntangibleAssetsAndGoodwill]}                  # 40
+        - {role: 기타변동, signed: true, codes: [ifrs-full_IncreaseDecreaseThroughOtherChangesIntangibleAssetsAndGoodwill]}           # 36
+        - {role: 대체기타통합, signed: true, codes: [ifrs-full_IncreaseDecreaseThroughTransfersAndOtherChangesIntangibleAssetsAndGoodwill]}  # 6 (Transfers·OtherChanges 를 한 줄로 준 회사)
+        - {role: 환율변동, signed: true, codes: [ifrs-full_IncreaseDecreaseThroughNetExchangeDifferencesIntangibleAssetsAndGoodwill]}  # 25
+        - {role: 손상환입, signed: true, codes: [ifrs-full_ReversalOfImpairmentLossRecognisedInProfitOrLossIntangibleAssetsOtherThanGoodwill]}  # 13
+        - {role: 매각예정대체, signed: true, codes: [ifrs-full_DecreaseThroughClassifiedAsHeldForSaleIntangibleAssetsAndGoodwill]}     # 4
+        - {role: 지배력상실, signed: true, codes: [ifrs-full_DecreaseThroughLossOfControlOfSubsidiaryIntangibleAssetsAndGoodwill]}     # 4
+    crosscheck:   # BS 통합 라인(IntangibleAssetsAndGoodwill) 실재 → 잔액 identity 안전(통합코드 정확매칭, 분리BS 는 present=False 로 자기보호).
+      # CF 는 정보용(present-only): 무형 취득의 발생≥현금 방향은 아직 census 미검증 → 금액발화 억제(precision-over-recall). 향후 루프서 검증 후 accrual_ge_cash 승격.
+      - {view: CF, code: ifrs-full_PurchaseOfIntangibleAssetsClassifiedAsInvestingActivities, pairs_with: 취득, compare: informational}     # 실재 관측(삼성·현대·LG)
+      - {view: CF, code: ifrs-full_ProceedsFromSalesOfIntangibleAssetsClassifiedAsInvestingActivities, pairs_with: 처분, compare: informational}  # 장부가≠대가(정보용)
+      - {view: BS, code: ifrs-full_IntangibleAssetsAndGoodwill, pairs_with: closing}     # BS 통합잔액 == 주석 기말(안전 identity)
+
+  - id: provisions
+    # 충당부채 roll-forward. balance=OtherProvisions(62/80, IAS37 기타충당부채 이동표 총계). ★ 서술 비중 커 닫힘률
+    # 낮을 것(census 태깅 96%나 flow 코드 분산 큼) — 낮으면 낮은 대로 정직 보고(억지 닫힘 금지). BS 는 유동·비유동
+    # 분리라 단일라인 identity 불가 → crosscheck 없음(닫힘 자체가 검증). 종업원급여·보증 충당은 별도 축(스코프 밖).
+    scope: {boundary: TR, anchor_codes: [ifrs-full_OtherProvisions]}
+    axis_family: [Provision]   # D34: 충당부채 축. 타 축 유입 시 감사가 잡음(대부분 …OtherProvisions 접미).
+    closure:
+      opening: [ifrs-full_OtherProvisions]     # census both 62/80
+      closing: [ifrs-full_OtherProvisions]
+      increases:
+        - {role: 전입, codes: [ifrs-full_AdditionalProvisionsOtherProvisions]}                                     # 38
+        - {role: 신규, codes: [ifrs-full_NewProvisionsOtherProvisions]}                                            # 4
+        - {role: 사업결합, codes: [ifrs-full_AcquisitionsThroughBusinessCombinationsOtherProvisions]}              # 6
+      decreases:
+        - {role: 사용, codes: [ifrs-full_ProvisionUsedOtherProvisions]}                                            # 48
+        - {role: 미사용환입, codes: [ifrs-full_UnusedProvisionReversedOtherProvisions]}                            # 37
+      adjustments:   # 같은 축(…OtherProvisions), 원문 부호 보존(signed).
+        - {role: 기존증감, signed: true, codes: [ifrs-full_IncreaseDecreaseInExistingProvisionsOtherProvisions]}            # 14
+        - {role: 대체기타, signed: true, codes: [ifrs-full_IncreaseDecreaseThroughTransfersAndOtherChangesOtherProvisions]} # 32
+        - {role: 환율변동, signed: true, codes: [ifrs-full_IncreaseDecreaseThroughNetExchangeDifferencesOtherProvisions]}   # 14
+    crosscheck: []   # BS 충당부채는 유동/비유동·종류별로 분리돼 note OtherProvisions 총계와 단일라인 대사 불가 → 미선언(정직). 닫힘이 검증.
+
+  - id: investment_property
+    # 투자부동산 roll-forward. balance=InvestmentProperty(65/80, BS 에도 동일 라인 → 대사 안전). 원가모형(감가상각)
+    # 다수. 임대수익·직접운영비(RentalIncome·DirectOperatingExpense)는 P&L 이라 스코프 밖(선언 안 함 → 미매칭).
+    scope: {boundary: TR, anchor_codes: [ifrs-full_InvestmentProperty]}
+    axis_family: [InvestmentProperty]   # D34: 투자부동산 축.
+    closure:
+      opening: [ifrs-full_InvestmentProperty]     # census both 65/80
+      closing: [ifrs-full_InvestmentProperty]
+      increases:
+        - {role: 취득, codes: [ifrs-full_AdditionsOtherThanThroughBusinessCombinationsInvestmentProperty]}   # 32
+      decreases:
+        - {role: 감가상각, codes: [ifrs-full_DepreciationInvestmentProperty]}                                # 53
+        - {role: 처분, codes: [ifrs-full_DisposalsInvestmentProperty]}                                       # 28
+        - {role: 손상, codes: [ifrs-full_ImpairmentLossRecognisedInProfitOrLossInvestmentProperty]}          # 11
+      adjustments:   # 대체·평가·환율(같은 축). InvestmentProperty↔PPE 대체는 자산명 둘 다 포함하나 축=InvestmentProperty.
+        - {role: 재고자가사용대체, signed: true, codes: [ifrs-full_TransferFromToInventoriesAndOwnerOccupiedPropertyInvestmentProperty]}   # 31
+        - {role: 기타변동, signed: true, codes: [ifrs-full_IncreaseDecreaseThroughOtherChangesInvestmentProperty]}                        # 29
+        - {role: 유형자산대체, signed: true, codes: [ifrs-full_IncreaseDecreaseThroughTransfersFromToInvestmentPropertyPropertyPlantAndEquipment]}  # 13
+        - {role: 환율변동, signed: true, codes: [ifrs-full_IncreaseDecreaseThroughNetExchangeDifferencesInvestmentProperty]}              # 15
+        - {role: 공정가치평가, signed: true, codes: [ifrs-full_GainsLossesOnFairValueAdjustmentInvestmentProperty]}                       # 10 (공정가치모형)
+        - {role: 건설중대체, signed: true, codes: [ifrs-full_TransferFromInvestmentPropertyUnderConstructionOrDevelopmentInvestmentProperty]}  # 3
+        - {role: 매각예정, signed: true, codes: [ifrs-full_DecreaseThroughClassifiedAsHeldForSaleInvestmentProperty]}                     # 3
+    crosscheck:   # BS 투자부동산 == 주석 기말(안전 identity, 동일 코드).
+      - {view: BS, code: ifrs-full_InvestmentProperty, pairs_with: closing}
+
+# ─────────────────────────────────────────────────────────────────────────────
+# loop0_observations — 30개사(측정 29) 실측. '관측 데이터'다. 위 items 의 코드가 이 관측에서 왔다.
+# adjustments 편입(루프2)은 여기 코드를 사람검토 후 넣는다. 관측 숫자를 임계값으로 박지 않는다.
+# 출처: out/loop0_report.md / out/loop0_measurements.json
+# ─────────────────────────────────────────────────────────────────────────────
+loop0_observations:
+  sample: {n: 30, measured: 29, empty_consolidated: 1, fetch_fail: 0}
+  cell_tagging_acode_rate: {median: 0.897, min: 0.440, max: 1.000}   # 숫자 데이터셀 중 ACODE 보유
+  period_tokens_observed:
+    opening_balance: "PFY{y-1}eFY"   # 전기말 시점
+    closing_balance: "CFY{y}eFY"     # 당기말 시점
+    flow_during:     "CFY{y}dFY"     # 당기 기간(증감)
+  ppe_hypothesis_presence:
+    ifrs-full_PropertyPlantAndEquipment: 0.97
+    ifrs-full_AdditionsOtherThanThroughBusinessCombinationsPropertyPlantAndEquipment: 0.93
+    ifrs-full_DepreciationPropertyPlantAndEquipment: 0.97
+    ifrs-full_DisposalsPropertyPlantAndEquipment: 0.67          # 낮음 — 변형코드로 대체됨(D25)
+    ifrs-full_ImpairmentLossRecognisedInProfitOrLossPropertyPlantAndEquipment: 0.63
+    all_five_complete: 0.41
+  ppe_adjustment_codes_observed:   # 루프2 등식 편입 후보(괄호=관측 회사수)
+    - {code: ifrs-full_IncreaseDecreaseThroughTransfersPropertyPlantAndEquipment, n: 17, role: 대체·재분류, signed: true}
+    - {code: ifrs-full_IncreaseDecreaseThroughOtherChangesPropertyPlantAndEquipment, n: 16, role: 기타변동, signed: true}
+    - {code: ifrs-full_AcquisitionsThroughBusinessCombinationsPropertyPlantAndEquipment, n: 14, role: 사업결합취득}
+    - {code: ifrs-full_IncreaseDecreaseThroughNetExchangeDifferencesPropertyPlantAndEquipment, n: 13, role: 환율변동, signed: true}
+    - {code: ifrs-full_BorrowingCostsCapitalised, n: 12, role: 차입원가자본화}
+    - {code: ifrs-full_DisposalsAndRetirementsPropertyPlantAndEquipment, n: 9, role: 처분·폐기}
+    - {code: ifrs-full_DecreaseThroughClassifiedAsHeldForSalePropertyPlantAndEquipment, n: 5, role: 매각예정대체}
+    - {code: ifrs-full_ReversalOfImpairmentLossRecognisedInProfitOrLossPropertyPlantAndEquipment, n: 4, role: 손상환입}
+    - {code: ifrs-full_RevaluationIncreaseDecreasePropertyPlantAndEquipment, n: 3, role: 재평가, signed: true}
+    - {code: ifrs-full_RetirementsPropertyPlantAndEquipment, n: 2, role: 폐기}
+  borrowings_resolved_source:
+    detection_by_concept_code_rate: 1.00   # 측정 29사 전부(29/29). 전체 30사 기준 0.97(리노공업 측정불가 제외)
+    detection_by_title_rate: 0.03          # 제목으로 찾으면 놓친다 → 개념코드로만
+    codes:
+      - {code: ifrs-full_LiabilitiesArisingFromFinancingActivities, role: 잔액(기초·기말), n: 29}
+      - {code: ifrs-full_IncreaseDecreaseThroughFinancingCashFlowsLiabilitiesArisingFromFinancingActivities, role: 재무현금흐름증감, n: 26}
+      - {code: ifrs-full_IncreaseDecreaseThroughOtherChangesLiabilitiesArisingFromFinancingActivities, role: 기타변동, n: 25}
+      - {code: ifrs-full_IncreaseThroughNewLeasesLiabilitiesArisingFromFinancingActivities, role: 신규리스, n: 15}
+      - {code: ifrs-full_IncreaseDecreaseThroughEffectOfChangesInForeignExchangeRatesLiabilitiesArisingFromFinancingActivities, role: 환율변동, n: 13}
+      - {code: ifrs-full_IncreaseDecreaseThroughObtainingOrLosingControlOfSubsidiariesOrOtherBusinessesLiabilitiesArisingFromFinancingActivities, role: 지배력변동, n: 9}
+  lease_codes_observed:
+    - {code: ifrs-full_RightofuseAssets, role: 잔액, n: 28}
+    - {code: ifrs-full_AdditionsToRightofuseAssets, role: 취득, n: 28}
+    - {code: ifrs-full_DepreciationRightofuseAssets, role: 감가상각, n: 28}
+    - {code: dart_DecreaseOfRightofuseAssetsDueToTerminationOrCancellationOfLeaseContracts, role: 해지, n: 19}
+    - {code: dart_IncreaseDecreaseThroughOtherChangesRightofuseAssets, role: 기타변동, n: 17, signed: true}
+  custom_code_share_note: "태깅셀 중 dart_*·entity 커스텀 비중 7~38%(회사별 편차 큼). ifrs-full 만 가정하면 놓침."
+
+# ─────────────────────────────────────────────────────────────────────────────
+# loop3_cf_observations — 재무활동 CF 발행/상환 계정 재관측(harness/probe_loop3_cf.py, 전 29사 sj_div=CF 실측).
+# 루프2 가설코드 ProceedsFromIssuingBonds 는 0/29(부재) 확인 → 폐기. 실측 코드로 교체(가설 금지).
+# 결론: 발행/상환은 단일 코드로 표현 불가(장/단기·사채/전환/신종 파편화). borrowings crosscheck 는 '존재만' 검증.
+# ─────────────────────────────────────────────────────────────────────────────
+loop3_cf_observations:
+  measured: 29
+  issuance_codes:   # 괄호=관측 회사수(그 CF 계정을 가진 회사)
+    - {code: ifrs-full_ProceedsFromLongTermBorrowings, n: 16}
+    - {code: ifrs-full_ProceedsFromShortTermBorrowings, n: 13}
+    - {code: ifrs-full_ProceedsFromBonds, n: 13}
+    - {code: ifrs-full_ProceedsFromBorrowingsClassifiedAsFinancingActivities, n: 6}
+    - {code: dart_CashInflowFromIssuanceOfHybridBond, n: 5}
+    - {code: ifrs-full_ProceedsFromConvertibleBonds, n: 2}   # 솔브레인 등
+  repayment_codes:
+    - {code: ifrs-full_RepaymentsOfShortTermBorrowings, n: 14}
+    - {code: ifrs-full_RepaymentsOfLongTermBorrowings, n: 14}
+    - {code: ifrs-full_RepaymentsOfBonds, n: 11}
+    - {code: ifrs-full_RepaymentsOfBorrowingsClassifiedAsFinancingActivities, n: 7}
+    - {code: dart_CashOutflowForRepaymentOfHybridBond, n: 6}
+  deprecated_hypothesis: {code: ifrs-full_ProceedsFromIssuingBonds, observed_n: 0, note: "루프2 가설 — 실측 0/29, 폐기"}
+  identity_finding: >
+    IAS7.44A note 의 IncreaseDecreaseThroughFinancingCashFlows... 셀은 정의상 재무활동 CF 순액과 같다.
+    삼성전자: ProceedsFromLongTermBorrowings 2,807,001M + CashFlowsFromUsedInIncreaseDecreaseInCurrentBorrowings
+    4,655,349M − RepaymentsOfNoncurrentBorrowings 2,852,971M = 4,609,379M = note 셀 (정확일치). 롯데케미칼·HMM·
+    파라다이스도 원단위 일치. 어긋난 회사는 회사 이상이 아니라 fnlttSinglAcntAll 의 CF 가 투자·재무 섞여 나와
+    substring 합산이 오분류한 것 → 자동 CF합산 비교는 오탐원. crosscheck 는 '존재'만, '금액대사'는 단일 셀끼리만.
+  single_source_precision_note: >
+    솔브레인 사례가 단일출처 오탐경로를 드러냄: ProceedsFromConvertibleBonds 91,080,320,000(CF·별도 사채명세주석
+    존재)이 이 회사 IAS7.44A 주석(opening 0→closing 15.7B, 지배력변동 주도)엔 없음. 이는 누락이 아니라 주석 scope
+    분리(전환사채=복합상품, 별도 관리)다. 규칙: 단일출처는 '그 사실의 개념코드가 우리가 수확한 어떤 셀에도 없다'
+    일 때만 발화(멀티노트 존재 시 억제). D36.
+
+# ─────────────────────────────────────────────────────────────────────────────
+# loop10_expansion_observations — 확장 3종(intangible·provisions·investment_property) 코드 실측.
+# 표본 80사(loop8 68 + gap 합집합, 측정 80). 위 3 item 의 코드가 이 관측에서 왔다(가설 0, codes-from-observation).
+# 출처: out/loop10_expansion_census.md / out/loop10_expansion_census.json (harness/probe_loop10_expansion.py).
+# 괄호=관측 회사수. balance both=기초·기말 둘 다 태깅. 편입은 이 회사수 근거로만(관측은 넓게, 편입은 좁게).
+# ─────────────────────────────────────────────────────────────────────────────
+loop10_expansion_observations:
+  sample: {n_universe: 95, measured: 80, empty: 9, fetch_fail: 6}
+  tagging_balance_both:   # roll-forward 잔액(기초·기말) 태깅률
+    intangible: {code: ifrs-full_IntangibleAssetsAndGoodwill, both: 63, family_any: 79, n: 80}
+    provisions: {code: ifrs-full_OtherProvisions, both: 62, family_any: 79, n: 80}
+    investment_property: {code: ifrs-full_InvestmentProperty, both: 65, family_any: 66, n: 80}
+  engine_measured_closure_rate:   # build_closure 실측(태깅≠산술완독). 억지 닫힘 금지.
+    intangible: {closed: 32, n: 80, bs_identity_verified: "28/32"}
+    provisions: {closed: 34, n: 80, note: "서술 비중 커 flow 분산 → 낮음(정직)"}
+    investment_property: {closed: 43, n: 80, bs_identity_verified: "43/43"}
+  intangible_flow_codes_observed:   # 통합(AndGoodwill) 접미 + 취득·상각(OtherThanGoodwill=영업권 기여 0)
+    - {code: ifrs-full_AmortisationIntangibleAssetsOtherThanGoodwill, n: 74, role: 상각}
+    - {code: ifrs-full_AdditionsOtherThanThroughBusinessCombinationsIntangibleAssetsOtherThanGoodwill, n: 70, role: 취득}
+    - {code: ifrs-full_ImpairmentLossRecognisedInProfitOrLossIntangibleAssetsAndGoodwill, n: 48, role: 손상}
+    - {code: ifrs-full_IncreaseDecreaseThroughTransfersIntangibleAssetsAndGoodwill, n: 40, role: 대체, signed: true}
+    - {code: ifrs-full_IncreaseDecreaseThroughOtherChangesIntangibleAssetsAndGoodwill, n: 36, role: 기타변동, signed: true}
+    - {code: ifrs-full_DisposalsIntangibleAssetsAndGoodwill, n: 30, role: 처분}
+    - {code: ifrs-full_AcquisitionsThroughBusinessCombinationsIntangibleAssetsAndGoodwill, n: 27, role: 사업결합취득}
+    - {code: ifrs-full_DisposalsAndRetirementsIntangibleAssetsAndGoodwill, n: 26, role: 처분·폐기}
+    - {code: ifrs-full_IncreaseDecreaseThroughNetExchangeDifferencesIntangibleAssetsAndGoodwill, n: 25, role: 환율변동, signed: true}
+    - {code: ifrs-full_ReversalOfImpairmentLossRecognisedInProfitOrLossIntangibleAssetsOtherThanGoodwill, n: 13, role: 손상환입, signed: true}
+    # 별도 축 주의(편입 안 함): ImpairmentLossRecognisedInProfitOrLossGoodwill(16, 영업권 단독손상 — 통합등식엔 통합코드만)
+  provisions_flow_codes_observed:   # …OtherProvisions 접미만(종업원급여·보증 충당은 별도 축, 스코프 밖)
+    - {code: ifrs-full_ProvisionUsedOtherProvisions, n: 48, role: 사용}
+    - {code: ifrs-full_AdditionalProvisionsOtherProvisions, n: 38, role: 전입}
+    - {code: ifrs-full_UnusedProvisionReversedOtherProvisions, n: 37, role: 미사용환입}
+    - {code: ifrs-full_IncreaseDecreaseThroughTransfersAndOtherChangesOtherProvisions, n: 32, role: 대체기타, signed: true}
+    - {code: ifrs-full_IncreaseDecreaseInExistingProvisionsOtherProvisions, n: 14, role: 기존증감, signed: true}
+    - {code: ifrs-full_IncreaseDecreaseThroughNetExchangeDifferencesOtherProvisions, n: 14, role: 환율변동, signed: true}
+    - {code: ifrs-full_AcquisitionsThroughBusinessCombinationsOtherProvisions, n: 6, role: 사업결합}
+    - {code: ifrs-full_NewProvisionsOtherProvisions, n: 4, role: 신규}
+    # 편입 안 함(별도 노트/CF add-back): ProvisionForSeveranceIndemnities(69), ProvisionOfGuaranteesByToEntityOfNonPF(51) — 스코프 밖
+  investment_property_flow_codes_observed:
+    - {code: ifrs-full_DepreciationInvestmentProperty, n: 53, role: 감가상각}
+    - {code: ifrs-full_AdditionsOtherThanThroughBusinessCombinationsInvestmentProperty, n: 32, role: 취득}
+    - {code: ifrs-full_TransferFromToInventoriesAndOwnerOccupiedPropertyInvestmentProperty, n: 31, role: 재고자가사용대체, signed: true}
+    - {code: ifrs-full_IncreaseDecreaseThroughOtherChangesInvestmentProperty, n: 29, role: 기타변동, signed: true}
+    - {code: ifrs-full_DisposalsInvestmentProperty, n: 28, role: 처분}
+    - {code: ifrs-full_IncreaseDecreaseThroughNetExchangeDifferencesInvestmentProperty, n: 15, role: 환율변동, signed: true}
+    - {code: ifrs-full_IncreaseDecreaseThroughTransfersFromToInvestmentPropertyPropertyPlantAndEquipment, n: 13, role: 유형자산대체, signed: true}
+    - {code: ifrs-full_ImpairmentLossRecognisedInProfitOrLossInvestmentProperty, n: 11, role: 손상}
+    - {code: ifrs-full_GainsLossesOnFairValueAdjustmentInvestmentProperty, n: 10, role: 공정가치평가, signed: true}
+    # 편입 안 함(P&L, 스코프 밖): RentalIncomeFromInvestmentProperty(59), DirectOperatingExpenseFromInvestmentProperty(28)
+  crosscheck_bs_cf_observed:   # 재무제표(fnlttSinglAcntAll) 실재 관측(삼성·현대·LG·현대백화점)
+    - {view: BS, code: ifrs-full_IntangibleAssetsAndGoodwill, note: "통합라인 실재(삼성·현대·LG) → identity 안전. 분리BS 사는 present False(자기보호)"}
+    - {view: BS, code: ifrs-full_InvestmentProperty, note: "동일 코드 BS 라인 실재 → identity 안전(닫힘 43사 전건 정합)"}
+    - {view: CF, code: ifrs-full_PurchaseOfIntangibleAssetsClassifiedAsInvestingActivities, note: "실재하나 발생≥현금 방향 미검증 → informational(다음 루프 census)"}

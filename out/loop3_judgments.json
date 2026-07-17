@@ -1,0 +1,2083 @@
+{
+ "fixtures": {
+  "audit_new_catches_planted": true,
+  "audit_legacy_misses_planted": true,
+  "valuecmp_fires_on_anomaly": true,
+  "valuecmp_silent_on_timing": true,
+  "single_source_fires_when_absent": true,
+  "d36_suppresses_when_reflected": true,
+  "lookup_order_invariant": true
+ },
+ "results": [
+  {
+   "name": "삼성전자",
+   "tier": "large",
+   "sector": "반도체·전자",
+   "status": "measured",
+   "items": [
+    {
+     "item_id": "ppe",
+     "closed": false,
+     "label": "판정 유보",
+     "reason": "잔차 853126000000 (조정항목 미편입 등). 회사 아닌 우리 시스템을 채점.",
+     "audit_axis": null,
+     "value_compare": [],
+     "single_source_raw": [],
+     "single_source_fired": [],
+     "mismatch": null
+    },
+    {
+     "item_id": "borrowings",
+     "closed": true,
+     "label": "정상",
+     "reason": "등식 닫힘 + 대응 뷰 무모순(단, BS 대응 없음)",
+     "audit_axis": {
+      "checked": true,
+      "axis_family": [
+       "LiabilitiesArisingFromFinancingActivities"
+      ],
+      "matched_codes": [
+       "ifrs-full_IncreaseDecreaseThroughFinancingCashFlowsLiabilitiesArisingFromFinancingActivities",
+       "ifrs-full_IncreaseThroughNewLeasesLiabilitiesArisingFromFinancingActivities",
+       "ifrs-full_IncreaseDecreaseThroughOtherChangesLiabilitiesArisingFromFinancingActivities"
+      ],
+      "off_axis_codes": [],
+      "fake_closure": false
+     },
+     "value_compare": [],
+     "single_source_raw": [
+      {
+       "pairs_with": "발행",
+       "cf_code": "ifrs-full_ProceedsFromLongTermBorrowings",
+       "cf_value_won": 2807001000000,
+       "note_family": [
+        "Bonds",
+        "Borrowings",
+        "ConvertibleBonds",
+        "HybridBond",
+        "LiabilitiesArisingFromFinancingActivities"
+       ],
+       "reflected_in_notes": true,
+       "suppressed_by_d36": true
+      }
+     ],
+     "single_source_fired": [],
+     "mismatch": null
+    },
+    {
+     "item_id": "lease",
+     "closed": false,
+     "label": "판정 유보",
+     "reason": "잔차 -20605000000 (조정항목 미편입 등). 회사 아닌 우리 시스템을 채점.",
+     "audit_axis": null,
+     "value_compare": [],
+     "single_source_raw": [],
+     "single_source_fired": [],
+     "mismatch": null
+    }
+   ]
+  },
+  {
+   "name": "SK하이닉스",
+   "tier": "large",
+   "sector": "반도체",
+   "status": "measured",
+   "items": [
+    {
+     "item_id": "ppe",
+     "closed": true,
+     "label": "정상",
+     "reason": "등식 닫힘 + BS 잔액 == 주석 기말",
+     "audit_axis": {
+      "checked": true,
+      "axis_family": [
+       "PropertyPlantAndEquipment"
+      ],
+      "matched_codes": [
+       "ifrs-full_AdditionsOtherThanThroughBusinessCombinationsPropertyPlantAndEquipment",
+       "ifrs-full_DisposalsAndRetirementsPropertyPlantAndEquipment",
+       "ifrs-full_DepreciationPropertyPlantAndEquipment",
+       "ifrs-full_ImpairmentLossRecognisedInProfitOrLossPropertyPlantAndEquipment",
+       "ifrs-full_IncreaseDecreaseThroughTransfersPropertyPlantAndEquipment",
+       "ifrs-full_IncreaseDecreaseThroughNetExchangeDifferencesPropertyPlantAndEquipment",
+       "ifrs-full_AcquisitionsThroughBusinessCombinationsPropertyPlantAndEquipment",
+       "ifrs-full_DecreaseThroughClassifiedAsHeldForSalePropertyPlantAndEquipment",
+       "ifrs-full_ReversalOfImpairmentLossRecognisedInProfitOrLossPropertyPlantAndEquipment"
+      ],
+      "off_axis_codes": [],
+      "fake_closure": false
+     },
+     "value_compare": [
+      {
+       "pairs_with": "취득",
+       "cf_code": "ifrs-full_PurchaseOfPropertyPlantAndEquipment",
+       "cf_value_won": 27518924000000,
+       "note_flow_won": 30172818000000,
+       "diff_won": 2653894000000,
+       "tolerance_won": 1000000,
+       "bucket": "시차_발생초과"
+      },
+      {
+       "pairs_with": "처분",
+       "cf_code": "ifrs-full_ProceedsFromSalesOfPropertyPlantAndEquipment",
+       "cf_value_won": 144828000000,
+       "note_flow_won": 91416000000,
+       "diff_won": -53412000000,
+       "tolerance_won": 1000000,
+       "bucket": "정보"
+      }
+     ],
+     "single_source_raw": [],
+     "single_source_fired": [],
+     "mismatch": null
+    },
+    {
+     "item_id": "borrowings",
+     "closed": false,
+     "label": "판정 유보",
+     "reason": "잔차 7860972000000 (조정항목 미편입 등). 회사 아닌 우리 시스템을 채점.",
+     "audit_axis": null,
+     "value_compare": [],
+     "single_source_raw": [],
+     "single_source_fired": [],
+     "mismatch": null
+    },
+    {
+     "item_id": "lease",
+     "closed": false,
+     "label": "판정 유보",
+     "reason": "잔차 -686000000 (조정항목 미편입 등). 회사 아닌 우리 시스템을 채점.",
+     "audit_axis": null,
+     "value_compare": [],
+     "single_source_raw": [],
+     "single_source_fired": [],
+     "mismatch": null
+    }
+   ]
+  },
+  {
+   "name": "현대자동차",
+   "tier": "large",
+   "sector": "자동차",
+   "status": "measured",
+   "items": [
+    {
+     "item_id": "ppe",
+     "closed": false,
+     "label": "판정 유보",
+     "reason": "잔차 -130066000000 (조정항목 미편입 등). 회사 아닌 우리 시스템을 채점.",
+     "audit_axis": null,
+     "value_compare": [],
+     "single_source_raw": [],
+     "single_source_fired": [],
+     "mismatch": null
+    },
+    {
+     "item_id": "borrowings",
+     "closed": false,
+     "label": "판정 유보",
+     "reason": "잔차 25254934000000 (조정항목 미편입 등). 회사 아닌 우리 시스템을 채점.",
+     "audit_axis": null,
+     "value_compare": [],
+     "single_source_raw": [],
+     "single_source_fired": [],
+     "mismatch": null
+    },
+    {
+     "item_id": "lease",
+     "closed": false,
+     "label": "판정 유보",
+     "reason": "잔차 145422000000 (조정항목 미편입 등). 회사 아닌 우리 시스템을 채점.",
+     "audit_axis": null,
+     "value_compare": [],
+     "single_source_raw": [],
+     "single_source_fired": [],
+     "mismatch": null
+    }
+   ]
+  },
+  {
+   "name": "POSCO홀딩스",
+   "tier": "large",
+   "sector": "철강·지주",
+   "status": "measured",
+   "items": [
+    {
+     "item_id": "ppe",
+     "closed": true,
+     "label": "정상",
+     "reason": "등식 닫힘 + BS 잔액 == 주석 기말",
+     "audit_axis": {
+      "checked": true,
+      "axis_family": [
+       "PropertyPlantAndEquipment"
+      ],
+      "matched_codes": [
+       "ifrs-full_AdditionsOtherThanThroughBusinessCombinationsPropertyPlantAndEquipment",
+       "ifrs-full_DisposalsPropertyPlantAndEquipment",
+       "ifrs-full_DepreciationPropertyPlantAndEquipment",
+       "ifrs-full_ImpairmentLossRecognisedInProfitOrLossPropertyPlantAndEquipment",
+       "ifrs-full_IncreaseDecreaseThroughOtherChangesPropertyPlantAndEquipment",
+       "ifrs-full_AcquisitionsThroughBusinessCombinationsPropertyPlantAndEquipment"
+      ],
+      "off_axis_codes": [],
+      "fake_closure": false
+     },
+     "value_compare": [
+      {
+       "pairs_with": "취득",
+       "cf_code": "ifrs-full_PurchaseOfPropertyPlantAndEquipment",
+       "cf_value_won": 5665150778832,
+       "note_flow_won": 6068599000000,
+       "diff_won": 403448221168,
+       "tolerance_won": 1000000,
+       "bucket": "시차_발생초과"
+      },
+      {
+       "pairs_with": "처분",
+       "cf_code": "ifrs-full_ProceedsFromSalesOfPropertyPlantAndEquipment",
+       "cf_value_won": 214126180038,
+       "note_flow_won": 259837000000,
+       "diff_won": 45710819962,
+       "tolerance_won": 1000000,
+       "bucket": "정보"
+      }
+     ],
+     "single_source_raw": [],
+     "single_source_fired": [],
+     "mismatch": null
+    },
+    {
+     "item_id": "borrowings",
+     "closed": false,
+     "label": "판정 유보",
+     "reason": "잔차 2558556000000 (조정항목 미편입 등). 회사 아닌 우리 시스템을 채점.",
+     "audit_axis": null,
+     "value_compare": [],
+     "single_source_raw": [],
+     "single_source_fired": [],
+     "mismatch": null
+    },
+    {
+     "item_id": "lease",
+     "closed": false,
+     "label": "판정 유보",
+     "reason": "잔차 36010000000 (조정항목 미편입 등). 회사 아닌 우리 시스템을 채점.",
+     "audit_axis": null,
+     "value_compare": [],
+     "single_source_raw": [],
+     "single_source_fired": [],
+     "mismatch": null
+    }
+   ]
+  },
+  {
+   "name": "LG화학",
+   "tier": "large",
+   "sector": "화학·배터리",
+   "status": "measured",
+   "items": [
+    {
+     "item_id": "ppe",
+     "closed": true,
+     "label": "정상",
+     "reason": "등식 닫힘 + BS 잔액 == 주석 기말",
+     "audit_axis": {
+      "checked": true,
+      "axis_family": [
+       "PropertyPlantAndEquipment"
+      ],
+      "matched_codes": [
+       "ifrs-full_AdditionsOtherThanThroughBusinessCombinationsPropertyPlantAndEquipment",
+       "ifrs-full_DisposalsPropertyPlantAndEquipment",
+       "ifrs-full_DepreciationPropertyPlantAndEquipment",
+       "ifrs-full_ImpairmentLossRecognisedInProfitOrLossPropertyPlantAndEquipment",
+       "ifrs-full_IncreaseDecreaseThroughNetExchangeDifferencesPropertyPlantAndEquipment",
+       "ifrs-full_AcquisitionsThroughBusinessCombinationsPropertyPlantAndEquipment",
+       "ifrs-full_DecreaseThroughClassifiedAsHeldForSalePropertyPlantAndEquipment",
+       "ifrs-full_ReversalOfImpairmentLossRecognisedInProfitOrLossPropertyPlantAndEquipment"
+      ],
+      "off_axis_codes": [],
+      "fake_closure": false
+     },
+     "value_compare": [
+      {
+       "pairs_with": "취득",
+       "cf_code": "ifrs-full_PurchaseOfPropertyPlantAndEquipment",
+       "cf_value_won": 13660731000000,
+       "note_flow_won": 29414080000000,
+       "diff_won": 15753349000000,
+       "tolerance_won": 1000000,
+       "bucket": "시차_발생초과"
+      },
+      {
+       "pairs_with": "처분",
+       "cf_code": "ifrs-full_ProceedsFromSalesOfPropertyPlantAndEquipment",
+       "cf_value_won": 157569000000,
+       "note_flow_won": 20773499000000,
+       "diff_won": 20615930000000,
+       "tolerance_won": 1000000,
+       "bucket": "정보"
+      }
+     ],
+     "single_source_raw": [],
+     "single_source_fired": [],
+     "mismatch": null
+    },
+    {
+     "item_id": "borrowings",
+     "closed": false,
+     "label": "판정 유보",
+     "reason": "잔차 -154197000000 (조정항목 미편입 등). 회사 아닌 우리 시스템을 채점.",
+     "audit_axis": null,
+     "value_compare": [],
+     "single_source_raw": [],
+     "single_source_fired": [],
+     "mismatch": null
+    },
+    {
+     "item_id": "lease",
+     "closed": false,
+     "label": "판정 유보",
+     "reason": "잔차 88273000000 (조정항목 미편입 등). 회사 아닌 우리 시스템을 채점.",
+     "audit_axis": null,
+     "value_compare": [],
+     "single_source_raw": [],
+     "single_source_fired": [],
+     "mismatch": null
+    }
+   ]
+  },
+  {
+   "name": "NAVER",
+   "tier": "large",
+   "sector": "인터넷",
+   "status": "measured",
+   "items": [
+    {
+     "item_id": "ppe",
+     "closed": false,
+     "label": "판정 유보",
+     "reason": "잔차 4429434000 (조정항목 미편입 등). 회사 아닌 우리 시스템을 채점.",
+     "audit_axis": null,
+     "value_compare": [],
+     "single_source_raw": [],
+     "single_source_fired": [],
+     "mismatch": null
+    },
+    {
+     "item_id": "borrowings",
+     "closed": false,
+     "label": "판정 유보",
+     "reason": "잔차 -267694503000 (조정항목 미편입 등). 회사 아닌 우리 시스템을 채점.",
+     "audit_axis": null,
+     "value_compare": [],
+     "single_source_raw": [],
+     "single_source_fired": [],
+     "mismatch": null
+    },
+    {
+     "item_id": "lease",
+     "closed": false,
+     "label": "판정 유보",
+     "reason": "잔차 -793524076000 (조정항목 미편입 등). 회사 아닌 우리 시스템을 채점.",
+     "audit_axis": null,
+     "value_compare": [],
+     "single_source_raw": [],
+     "single_source_fired": [],
+     "mismatch": null
+    }
+   ]
+  },
+  {
+   "name": "현대모비스",
+   "tier": "large",
+   "sector": "자동차부품",
+   "status": "measured",
+   "items": [
+    {
+     "item_id": "ppe",
+     "closed": true,
+     "label": "정상",
+     "reason": "등식 닫힘 + BS 잔액 == 주석 기말",
+     "audit_axis": {
+      "checked": true,
+      "axis_family": [
+       "PropertyPlantAndEquipment"
+      ],
+      "matched_codes": [
+       "ifrs-full_AdditionsOtherThanThroughBusinessCombinationsPropertyPlantAndEquipment",
+       "ifrs-full_DisposalsPropertyPlantAndEquipment",
+       "ifrs-full_DepreciationPropertyPlantAndEquipment",
+       "ifrs-full_ImpairmentLossRecognisedInProfitOrLossPropertyPlantAndEquipment",
+       "ifrs-full_IncreaseDecreaseThroughOtherChangesPropertyPlantAndEquipment"
+      ],
+      "off_axis_codes": [],
+      "fake_closure": false
+     },
+     "value_compare": [
+      {
+       "pairs_with": "취득",
+       "cf_code": "ifrs-full_PurchaseOfPropertyPlantAndEquipment",
+       "cf_value_won": 1347770000000,
+       "note_flow_won": 1397747000000,
+       "diff_won": 49977000000,
+       "tolerance_won": 1000000,
+       "bucket": "시차_발생초과"
+      },
+      {
+       "pairs_with": "처분",
+       "cf_code": "ifrs-full_ProceedsFromSalesOfPropertyPlantAndEquipment",
+       "cf_value_won": 66288000000,
+       "note_flow_won": 66072000000,
+       "diff_won": -216000000,
+       "tolerance_won": 1000000,
+       "bucket": "정보"
+      }
+     ],
+     "single_source_raw": [],
+     "single_source_fired": [],
+     "mismatch": null
+    },
+    {
+     "item_id": "borrowings",
+     "closed": false,
+     "label": "판정 유보",
+     "reason": "잔차 275707000000 (조정항목 미편입 등). 회사 아닌 우리 시스템을 채점.",
+     "audit_axis": null,
+     "value_compare": [],
+     "single_source_raw": [],
+     "single_source_fired": [],
+     "mismatch": null
+    },
+    {
+     "item_id": "lease",
+     "closed": false,
+     "label": "판정 유보",
+     "reason": "잔차 -6342000000 (조정항목 미편입 등). 회사 아닌 우리 시스템을 채점.",
+     "audit_axis": null,
+     "value_compare": [],
+     "single_source_raw": [],
+     "single_source_fired": [],
+     "mismatch": null
+    }
+   ]
+  },
+  {
+   "name": "한국전력공사",
+   "tier": "large",
+   "sector": "전력·유틸리티",
+   "status": "measured",
+   "items": [
+    {
+     "item_id": "ppe",
+     "closed": true,
+     "label": "정상",
+     "reason": "등식 닫힘 + BS 잔액 == 주석 기말",
+     "audit_axis": {
+      "checked": true,
+      "axis_family": [
+       "PropertyPlantAndEquipment"
+      ],
+      "matched_codes": [
+       "ifrs-full_AdditionsOtherThanThroughBusinessCombinationsPropertyPlantAndEquipment",
+       "ifrs-full_DisposalsPropertyPlantAndEquipment",
+       "ifrs-full_DepreciationPropertyPlantAndEquipment",
+       "ifrs-full_ImpairmentLossRecognisedInProfitOrLossPropertyPlantAndEquipment",
+       "ifrs-full_IncreaseDecreaseThroughOtherChangesPropertyPlantAndEquipment"
+      ],
+      "off_axis_codes": [],
+      "fake_closure": false
+     },
+     "value_compare": [
+      {
+       "pairs_with": "취득",
+       "cf_code": "ifrs-full_PurchaseOfPropertyPlantAndEquipment",
+       "cf_value_won": 15834139000000,
+       "note_flow_won": 16486566000000,
+       "diff_won": 652427000000,
+       "tolerance_won": 1000000,
+       "bucket": "시차_발생초과"
+      },
+      {
+       "pairs_with": "처분",
+       "cf_code": "ifrs-full_ProceedsFromSalesOfPropertyPlantAndEquipment",
+       "cf_value_won": 467623000000,
+       "note_flow_won": 589803000000,
+       "diff_won": 122180000000,
+       "tolerance_won": 1000000,
+       "bucket": "정보"
+      }
+     ],
+     "single_source_raw": [],
+     "single_source_fired": [],
+     "mismatch": null
+    },
+    {
+     "item_id": "borrowings",
+     "closed": false,
+     "label": "판정 유보",
+     "reason": "잔차 694284000000 (조정항목 미편입 등). 회사 아닌 우리 시스템을 채점.",
+     "audit_axis": null,
+     "value_compare": [],
+     "single_source_raw": [],
+     "single_source_fired": [],
+     "mismatch": null
+    },
+    {
+     "item_id": "lease",
+     "closed": false,
+     "label": "판정 유보",
+     "reason": "잔차 31350000000 (조정항목 미편입 등). 회사 아닌 우리 시스템을 채점.",
+     "audit_axis": null,
+     "value_compare": [],
+     "single_source_raw": [],
+     "single_source_fired": [],
+     "mismatch": null
+    }
+   ]
+  },
+  {
+   "name": "대한항공",
+   "tier": "mid",
+   "sector": "항공운송",
+   "status": "measured",
+   "items": [
+    {
+     "item_id": "ppe",
+     "closed": true,
+     "label": "정상",
+     "reason": "등식 닫힘 + BS 잔액 == 주석 기말",
+     "audit_axis": {
+      "checked": true,
+      "axis_family": [
+       "PropertyPlantAndEquipment"
+      ],
+      "matched_codes": [
+       "ifrs-full_AdditionsOtherThanThroughBusinessCombinationsPropertyPlantAndEquipment",
+       "ifrs-full_DisposalsPropertyPlantAndEquipment",
+       "ifrs-full_DepreciationPropertyPlantAndEquipment",
+       "ifrs-full_IncreaseDecreaseThroughOtherChangesPropertyPlantAndEquipment"
+      ],
+      "off_axis_codes": [],
+      "fake_closure": false
+     },
+     "value_compare": [
+      {
+       "pairs_with": "취득",
+       "cf_code": "ifrs-full_PurchaseOfPropertyPlantAndEquipment",
+       "cf_value_won": 4289140065128,
+       "note_flow_won": 8370748000000,
+       "diff_won": 4081607934872,
+       "tolerance_won": 1000000,
+       "bucket": "시차_발생초과"
+      },
+      {
+       "pairs_with": "처분",
+       "cf_code": "ifrs-full_ProceedsFromSalesOfPropertyPlantAndEquipment",
+       "cf_value_won": 133205086413,
+       "note_flow_won": 518162000000,
+       "diff_won": 384956913587,
+       "tolerance_won": 1000000,
+       "bucket": "정보"
+      }
+     ],
+     "single_source_raw": [],
+     "single_source_fired": [],
+     "mismatch": null
+    },
+    {
+     "item_id": "borrowings",
+     "closed": false,
+     "label": "판정 유보",
+     "reason": "잔차 114549000000 (조정항목 미편입 등). 회사 아닌 우리 시스템을 채점.",
+     "audit_axis": null,
+     "value_compare": [],
+     "single_source_raw": [],
+     "single_source_fired": [],
+     "mismatch": null
+    },
+    {
+     "item_id": "lease",
+     "closed": false,
+     "label": "판정 유보",
+     "reason": "잔액(기초·기말) 개념코드 미검출 → 대상 주석 없음. 판정 유보.",
+     "audit_axis": null,
+     "value_compare": [],
+     "single_source_raw": [],
+     "single_source_fired": [],
+     "mismatch": null
+    }
+   ]
+  },
+  {
+   "name": "롯데케미칼",
+   "tier": "mid",
+   "sector": "화학",
+   "status": "measured",
+   "items": [
+    {
+     "item_id": "ppe",
+     "closed": false,
+     "label": "판정 유보",
+     "reason": "잔차 1063660927000 (조정항목 미편입 등). 회사 아닌 우리 시스템을 채점.",
+     "audit_axis": null,
+     "value_compare": [],
+     "single_source_raw": [],
+     "single_source_fired": [],
+     "mismatch": null
+    },
+    {
+     "item_id": "borrowings",
+     "closed": true,
+     "label": "정상",
+     "reason": "등식 닫힘 + 대응 뷰 무모순(단, BS 대응 없음)",
+     "audit_axis": {
+      "checked": true,
+      "axis_family": [
+       "LiabilitiesArisingFromFinancingActivities"
+      ],
+      "matched_codes": [
+       "ifrs-full_IncreaseDecreaseThroughFinancingCashFlowsLiabilitiesArisingFromFinancingActivities",
+       "ifrs-full_IncreaseDecreaseThroughOtherChangesLiabilitiesArisingFromFinancingActivities",
+       "ifrs-full_IncreaseDecreaseThroughObtainingOrLosingControlOfSubsidiariesOrOtherBusinessesLiabilitiesArisingFromFinancingActivities"
+      ],
+      "off_axis_codes": [],
+      "fake_closure": false
+     },
+     "value_compare": [],
+     "single_source_raw": [
+      {
+       "pairs_with": "상환",
+       "cf_code": "ifrs-full_RepaymentsOfBonds",
+       "cf_value_won": 965000000000,
+       "note_family": [
+        "Bonds",
+        "Borrowings",
+        "ConvertibleBonds",
+        "HybridBond",
+        "LiabilitiesArisingFromFinancingActivities"
+       ],
+       "reflected_in_notes": true,
+       "suppressed_by_d36": true
+      }
+     ],
+     "single_source_fired": [],
+     "mismatch": null
+    },
+    {
+     "item_id": "lease",
+     "closed": false,
+     "label": "판정 유보",
+     "reason": "잔차 33161609000 (조정항목 미편입 등). 회사 아닌 우리 시스템을 채점.",
+     "audit_axis": null,
+     "value_compare": [],
+     "single_source_raw": [],
+     "single_source_fired": [],
+     "mismatch": null
+    }
+   ]
+  },
+  {
+   "name": "두산에너빌리티",
+   "tier": "mid",
+   "sector": "기계·발전설비",
+   "status": "measured",
+   "items": [
+    {
+     "item_id": "ppe",
+     "closed": false,
+     "label": "판정 유보",
+     "reason": "잔차 127013000000 (조정항목 미편입 등). 회사 아닌 우리 시스템을 채점.",
+     "audit_axis": null,
+     "value_compare": [],
+     "single_source_raw": [],
+     "single_source_fired": [],
+     "mismatch": null
+    },
+    {
+     "item_id": "borrowings",
+     "closed": true,
+     "label": "정상",
+     "reason": "등식 닫힘 + 대응 뷰 무모순(단, BS 대응 없음)",
+     "audit_axis": {
+      "checked": true,
+      "axis_family": [
+       "LiabilitiesArisingFromFinancingActivities"
+      ],
+      "matched_codes": [
+       "ifrs-full_IncreaseDecreaseThroughFinancingCashFlowsLiabilitiesArisingFromFinancingActivities",
+       "ifrs-full_IncreaseDecreaseThroughOtherChangesLiabilitiesArisingFromFinancingActivities",
+       "ifrs-full_IncreaseDecreaseThroughEffectOfChangesInForeignExchangeRatesLiabilitiesArisingFromFinancingActivities",
+       "ifrs-full_IncreaseDecreaseThroughObtainingOrLosingControlOfSubsidiariesOrOtherBusinessesLiabilitiesArisingFromFinancingActivities"
+      ],
+      "off_axis_codes": [],
+      "fake_closure": false
+     },
+     "value_compare": [],
+     "single_source_raw": [
+      {
+       "pairs_with": "발행",
+       "cf_code": "ifrs-full_ProceedsFromBonds",
+       "cf_value_won": 286234000000,
+       "note_family": [
+        "Bonds",
+        "Borrowings",
+        "ConvertibleBonds",
+        "HybridBond",
+        "LiabilitiesArisingFromFinancingActivities"
+       ],
+       "reflected_in_notes": true,
+       "suppressed_by_d36": true
+      },
+      {
+       "pairs_with": "상환",
+       "cf_code": "ifrs-full_RepaymentsOfLongTermBorrowings",
+       "cf_value_won": 533972000000,
+       "note_family": [
+        "Bonds",
+        "Borrowings",
+        "ConvertibleBonds",
+        "HybridBond",
+        "LiabilitiesArisingFromFinancingActivities"
+       ],
+       "reflected_in_notes": true,
+       "suppressed_by_d36": true
+      }
+     ],
+     "single_source_fired": [],
+     "mismatch": null
+    },
+    {
+     "item_id": "lease",
+     "closed": false,
+     "label": "판정 유보",
+     "reason": "잔차 5248000000 (조정항목 미편입 등). 회사 아닌 우리 시스템을 채점.",
+     "audit_axis": null,
+     "value_compare": [],
+     "single_source_raw": [],
+     "single_source_fired": [],
+     "mismatch": null
+    }
+   ]
+  },
+  {
+   "name": "HMM",
+   "tier": "mid",
+   "sector": "해운",
+   "status": "measured",
+   "items": [
+    {
+     "item_id": "ppe",
+     "closed": false,
+     "label": "판정 유보",
+     "reason": "잔차 10209000000 (조정항목 미편입 등). 회사 아닌 우리 시스템을 채점.",
+     "audit_axis": null,
+     "value_compare": [],
+     "single_source_raw": [],
+     "single_source_fired": [],
+     "mismatch": null
+    },
+    {
+     "item_id": "borrowings",
+     "closed": true,
+     "label": "정상",
+     "reason": "등식 닫힘 + 대응 뷰 무모순(단, BS 대응 없음)",
+     "audit_axis": {
+      "checked": true,
+      "axis_family": [
+       "LiabilitiesArisingFromFinancingActivities"
+      ],
+      "matched_codes": [
+       "ifrs-full_IncreaseDecreaseThroughFinancingCashFlowsLiabilitiesArisingFromFinancingActivities",
+       "ifrs-full_IncreaseThroughNewLeasesLiabilitiesArisingFromFinancingActivities",
+       "ifrs-full_IncreaseDecreaseThroughOtherChangesLiabilitiesArisingFromFinancingActivities",
+       "ifrs-full_IncreaseDecreaseThroughEffectOfChangesInForeignExchangeRatesLiabilitiesArisingFromFinancingActivities"
+      ],
+      "off_axis_codes": [],
+      "fake_closure": false
+     },
+     "value_compare": [],
+     "single_source_raw": [
+      {
+       "pairs_with": "발행",
+       "cf_code": "ifrs-full_ProceedsFromBorrowingsClassifiedAsFinancingActivities",
+       "cf_value_won": 107006000000,
+       "note_family": [
+        "Bonds",
+        "Borrowings",
+        "ConvertibleBonds",
+        "HybridBond",
+        "LiabilitiesArisingFromFinancingActivities"
+       ],
+       "reflected_in_notes": true,
+       "suppressed_by_d36": true
+      },
+      {
+       "pairs_with": "상환",
+       "cf_code": "ifrs-full_RepaymentsOfBonds",
+       "cf_value_won": 59171000000,
+       "note_family": [
+        "Bonds",
+        "Borrowings",
+        "ConvertibleBonds",
+        "HybridBond",
+        "LiabilitiesArisingFromFinancingActivities"
+       ],
+       "reflected_in_notes": true,
+       "suppressed_by_d36": true
+      }
+     ],
+     "single_source_fired": [],
+     "mismatch": null
+    },
+    {
+     "item_id": "lease",
+     "closed": false,
+     "label": "판정 유보",
+     "reason": "잔차 1051804000000 (조정항목 미편입 등). 회사 아닌 우리 시스템을 채점.",
+     "audit_axis": null,
+     "value_compare": [],
+     "single_source_raw": [],
+     "single_source_fired": [],
+     "mismatch": null
+    }
+   ]
+  },
+  {
+   "name": "CJ제일제당",
+   "tier": "mid",
+   "sector": "식품",
+   "status": "measured",
+   "items": [
+    {
+     "item_id": "ppe",
+     "closed": false,
+     "label": "판정 유보",
+     "reason": "잔차 29389212000 (조정항목 미편입 등). 회사 아닌 우리 시스템을 채점.",
+     "audit_axis": null,
+     "value_compare": [],
+     "single_source_raw": [],
+     "single_source_fired": [],
+     "mismatch": null
+    },
+    {
+     "item_id": "borrowings",
+     "closed": true,
+     "label": "정상",
+     "reason": "등식 닫힘 + 대응 뷰 무모순(단, BS 대응 없음)",
+     "audit_axis": {
+      "checked": true,
+      "axis_family": [
+       "LiabilitiesArisingFromFinancingActivities"
+      ],
+      "matched_codes": [
+       "ifrs-full_IncreaseDecreaseThroughFinancingCashFlowsLiabilitiesArisingFromFinancingActivities",
+       "ifrs-full_IncreaseDecreaseThroughOtherChangesLiabilitiesArisingFromFinancingActivities",
+       "ifrs-full_IncreaseDecreaseThroughEffectOfChangesInForeignExchangeRatesLiabilitiesArisingFromFinancingActivities"
+      ],
+      "off_axis_codes": [],
+      "fake_closure": false
+     },
+     "value_compare": [],
+     "single_source_raw": [
+      {
+       "pairs_with": "발행",
+       "cf_code": "ifrs-full_ProceedsFromBonds",
+       "cf_value_won": 997153649000,
+       "note_family": [
+        "Bonds",
+        "Borrowings",
+        "ConvertibleBonds",
+        "HybridBond",
+        "LiabilitiesArisingFromFinancingActivities"
+       ],
+       "reflected_in_notes": true,
+       "suppressed_by_d36": true
+      }
+     ],
+     "single_source_fired": [],
+     "mismatch": null
+    },
+    {
+     "item_id": "lease",
+     "closed": false,
+     "label": "판정 유보",
+     "reason": "잔차 386812148000 (조정항목 미편입 등). 회사 아닌 우리 시스템을 채점.",
+     "audit_axis": null,
+     "value_compare": [],
+     "single_source_raw": [],
+     "single_source_fired": [],
+     "mismatch": null
+    }
+   ]
+  },
+  {
+   "name": "현대건설",
+   "tier": "mid",
+   "sector": "건설",
+   "status": "measured",
+   "items": [
+    {
+     "item_id": "ppe",
+     "closed": true,
+     "label": "정상",
+     "reason": "등식 닫힘 + BS 잔액 == 주석 기말",
+     "audit_axis": {
+      "checked": true,
+      "axis_family": [
+       "PropertyPlantAndEquipment"
+      ],
+      "matched_codes": [
+       "ifrs-full_AdditionsOtherThanThroughBusinessCombinationsPropertyPlantAndEquipment",
+       "ifrs-full_DisposalsPropertyPlantAndEquipment",
+       "ifrs-full_DepreciationPropertyPlantAndEquipment",
+       "ifrs-full_ImpairmentLossRecognisedInProfitOrLossPropertyPlantAndEquipment",
+       "ifrs-full_IncreaseDecreaseThroughTransfersPropertyPlantAndEquipment",
+       "ifrs-full_IncreaseDecreaseThroughNetExchangeDifferencesPropertyPlantAndEquipment"
+      ],
+      "off_axis_codes": [],
+      "fake_closure": false
+     },
+     "value_compare": [
+      {
+       "pairs_with": "취득",
+       "cf_code": "ifrs-full_PurchaseOfPropertyPlantAndEquipment",
+       "cf_value_won": 107202000000,
+       "note_flow_won": 140811000000,
+       "diff_won": 33609000000,
+       "tolerance_won": 1000000,
+       "bucket": "시차_발생초과"
+      },
+      {
+       "pairs_with": "처분",
+       "cf_code": "ifrs-full_ProceedsFromSalesOfPropertyPlantAndEquipment",
+       "cf_value_won": 20488000000,
+       "note_flow_won": 24063000000,
+       "diff_won": 3575000000,
+       "tolerance_won": 1000000,
+       "bucket": "정보"
+      }
+     ],
+     "single_source_raw": [],
+     "single_source_fired": [],
+     "mismatch": null
+    },
+    {
+     "item_id": "borrowings",
+     "closed": false,
+     "label": "판정 유보",
+     "reason": "잔차 -6250000000 (조정항목 미편입 등). 회사 아닌 우리 시스템을 채점.",
+     "audit_axis": null,
+     "value_compare": [],
+     "single_source_raw": [],
+     "single_source_fired": [],
+     "mismatch": null
+    },
+    {
+     "item_id": "lease",
+     "closed": false,
+     "label": "판정 유보",
+     "reason": "잔차 1078000000 (조정항목 미편입 등). 회사 아닌 우리 시스템을 채점.",
+     "audit_axis": null,
+     "value_compare": [],
+     "single_source_raw": [],
+     "single_source_fired": [],
+     "mismatch": null
+    }
+   ]
+  },
+  {
+   "name": "코웨이",
+   "tier": "mid",
+   "sector": "렌탈·생활가전",
+   "status": "measured",
+   "items": [
+    {
+     "item_id": "ppe",
+     "closed": true,
+     "label": "정상",
+     "reason": "등식 닫힘 + BS 잔액 == 주석 기말",
+     "audit_axis": {
+      "checked": true,
+      "axis_family": [
+       "PropertyPlantAndEquipment"
+      ],
+      "matched_codes": [
+       "ifrs-full_AdditionsOtherThanThroughBusinessCombinationsPropertyPlantAndEquipment",
+       "ifrs-full_DisposalsAndRetirementsPropertyPlantAndEquipment",
+       "ifrs-full_DepreciationPropertyPlantAndEquipment",
+       "ifrs-full_IncreaseDecreaseThroughTransfersPropertyPlantAndEquipment",
+       "ifrs-full_IncreaseDecreaseThroughNetExchangeDifferencesPropertyPlantAndEquipment",
+       "ifrs-full_AcquisitionsThroughBusinessCombinationsPropertyPlantAndEquipment"
+      ],
+      "off_axis_codes": [],
+      "fake_closure": false
+     },
+     "value_compare": [
+      {
+       "pairs_with": "취득",
+       "cf_code": "ifrs-full_PurchaseOfPropertyPlantAndEquipment",
+       "cf_value_won": 223928885986,
+       "note_flow_won": 365761687000,
+       "diff_won": 141832801014,
+       "tolerance_won": 1000,
+       "bucket": "시차_발생초과"
+      },
+      {
+       "pairs_with": "처분",
+       "cf_code": "ifrs-full_ProceedsFromSalesOfPropertyPlantAndEquipment",
+       "cf_value_won": 882868030,
+       "note_flow_won": 39342416000,
+       "diff_won": 38459547970,
+       "tolerance_won": 1000,
+       "bucket": "정보"
+      }
+     ],
+     "single_source_raw": [],
+     "single_source_fired": [],
+     "mismatch": null
+    },
+    {
+     "item_id": "borrowings",
+     "closed": false,
+     "label": "판정 유보",
+     "reason": "잔차 193777191000 (조정항목 미편입 등). 회사 아닌 우리 시스템을 채점.",
+     "audit_axis": null,
+     "value_compare": [],
+     "single_source_raw": [],
+     "single_source_fired": [],
+     "mismatch": null
+    },
+    {
+     "item_id": "lease",
+     "closed": false,
+     "label": "판정 유보",
+     "reason": "잔차 -4859179000 (조정항목 미편입 등). 회사 아닌 우리 시스템을 채점.",
+     "audit_axis": null,
+     "value_compare": [],
+     "single_source_raw": [],
+     "single_source_fired": [],
+     "mismatch": null
+    }
+   ]
+  },
+  {
+   "name": "오리온",
+   "tier": "mid",
+   "sector": "식품",
+   "status": "measured",
+   "items": [
+    {
+     "item_id": "ppe",
+     "closed": false,
+     "label": "판정 유보",
+     "reason": "잔차 4824225000 (조정항목 미편입 등). 회사 아닌 우리 시스템을 채점.",
+     "audit_axis": null,
+     "value_compare": [],
+     "single_source_raw": [],
+     "single_source_fired": [],
+     "mismatch": null
+    },
+    {
+     "item_id": "borrowings",
+     "closed": false,
+     "label": "판정 유보",
+     "reason": "잔차 -2333000 (조정항목 미편입 등). 회사 아닌 우리 시스템을 채점.",
+     "audit_axis": null,
+     "value_compare": [],
+     "single_source_raw": [],
+     "single_source_fired": [],
+     "mismatch": null
+    },
+    {
+     "item_id": "lease",
+     "closed": false,
+     "label": "판정 유보",
+     "reason": "잔차 -10810625000 (조정항목 미편입 등). 회사 아닌 우리 시스템을 채점.",
+     "audit_axis": null,
+     "value_compare": [],
+     "single_source_raw": [],
+     "single_source_fired": [],
+     "mismatch": null
+    }
+   ]
+  },
+  {
+   "name": "한미약품",
+   "tier": "mid",
+   "sector": "제약",
+   "status": "measured",
+   "items": [
+    {
+     "item_id": "ppe",
+     "closed": false,
+     "label": "판정 유보",
+     "reason": "잔차 -1000 (조정항목 미편입 등). 회사 아닌 우리 시스템을 채점.",
+     "audit_axis": null,
+     "value_compare": [],
+     "single_source_raw": [],
+     "single_source_fired": [],
+     "mismatch": null
+    },
+    {
+     "item_id": "borrowings",
+     "closed": false,
+     "label": "판정 유보",
+     "reason": "잔차 -3735987000 (조정항목 미편입 등). 회사 아닌 우리 시스템을 채점.",
+     "audit_axis": null,
+     "value_compare": [],
+     "single_source_raw": [],
+     "single_source_fired": [],
+     "mismatch": null
+    },
+    {
+     "item_id": "lease",
+     "closed": false,
+     "label": "판정 유보",
+     "reason": "잔차 -382656000 (조정항목 미편입 등). 회사 아닌 우리 시스템을 채점.",
+     "audit_axis": null,
+     "value_compare": [],
+     "single_source_raw": [],
+     "single_source_fired": [],
+     "mismatch": null
+    }
+   ]
+  },
+  {
+   "name": "고려아연",
+   "tier": "mid",
+   "sector": "비철금속",
+   "status": "measured",
+   "items": [
+    {
+     "item_id": "ppe",
+     "closed": true,
+     "label": "정상",
+     "reason": "등식 닫힘 + BS 잔액 == 주석 기말",
+     "audit_axis": {
+      "checked": true,
+      "axis_family": [
+       "PropertyPlantAndEquipment"
+      ],
+      "matched_codes": [
+       "ifrs-full_AdditionsOtherThanThroughBusinessCombinationsPropertyPlantAndEquipment",
+       "ifrs-full_DisposalsPropertyPlantAndEquipment",
+       "ifrs-full_DepreciationPropertyPlantAndEquipment",
+       "ifrs-full_ImpairmentLossRecognisedInProfitOrLossPropertyPlantAndEquipment",
+       "ifrs-full_IncreaseDecreaseThroughTransfersPropertyPlantAndEquipment",
+       "ifrs-full_IncreaseDecreaseThroughOtherChangesPropertyPlantAndEquipment",
+       "ifrs-full_AcquisitionsThroughBusinessCombinationsPropertyPlantAndEquipment",
+       "ifrs-full_ReversalOfImpairmentLossRecognisedInProfitOrLossPropertyPlantAndEquipment"
+      ],
+      "off_axis_codes": [],
+      "fake_closure": false
+     },
+     "value_compare": [
+      {
+       "pairs_with": "취득",
+       "cf_code": "ifrs-full_PurchaseOfPropertyPlantAndEquipment",
+       "cf_value_won": 889578561811,
+       "note_flow_won": 902834161000,
+       "diff_won": 13255599189,
+       "tolerance_won": 1000,
+       "bucket": "시차_발생초과"
+      },
+      {
+       "pairs_with": "처분",
+       "cf_code": "ifrs-full_ProceedsFromSalesOfPropertyPlantAndEquipment",
+       "cf_value_won": 3562305829,
+       "note_flow_won": 14202063000,
+       "diff_won": 10639757171,
+       "tolerance_won": 1000,
+       "bucket": "정보"
+      }
+     ],
+     "single_source_raw": [],
+     "single_source_fired": [],
+     "mismatch": null
+    },
+    {
+     "item_id": "borrowings",
+     "closed": true,
+     "label": "정상",
+     "reason": "등식 닫힘 + 대응 뷰 무모순(단, BS 대응 없음)",
+     "audit_axis": {
+      "checked": true,
+      "axis_family": [
+       "LiabilitiesArisingFromFinancingActivities"
+      ],
+      "matched_codes": [
+       "ifrs-full_IncreaseDecreaseThroughFinancingCashFlowsLiabilitiesArisingFromFinancingActivities",
+       "ifrs-full_IncreaseThroughNewLeasesLiabilitiesArisingFromFinancingActivities",
+       "ifrs-full_IncreaseDecreaseThroughOtherChangesLiabilitiesArisingFromFinancingActivities",
+       "ifrs-full_IncreaseDecreaseThroughObtainingOrLosingControlOfSubsidiariesOrOtherBusinessesLiabilitiesArisingFromFinancingActivities"
+      ],
+      "off_axis_codes": [],
+      "fake_closure": false
+     },
+     "value_compare": [],
+     "single_source_raw": [
+      {
+       "pairs_with": "발행",
+       "cf_code": "ifrs-full_ProceedsFromBonds",
+       "cf_value_won": 1600000000000,
+       "note_family": [
+        "Bonds",
+        "Borrowings",
+        "ConvertibleBonds",
+        "HybridBond",
+        "LiabilitiesArisingFromFinancingActivities"
+       ],
+       "reflected_in_notes": true,
+       "suppressed_by_d36": true
+      },
+      {
+       "pairs_with": "상환",
+       "cf_code": "ifrs-full_RepaymentsOfLongTermBorrowings",
+       "cf_value_won": 3328910310364,
+       "note_family": [
+        "Bonds",
+        "Borrowings",
+        "ConvertibleBonds",
+        "HybridBond",
+        "LiabilitiesArisingFromFinancingActivities"
+       ],
+       "reflected_in_notes": true,
+       "suppressed_by_d36": true
+      }
+     ],
+     "single_source_fired": [],
+     "mismatch": null
+    },
+    {
+     "item_id": "lease",
+     "closed": false,
+     "label": "판정 유보",
+     "reason": "잔차 -8968336000 (조정항목 미편입 등). 회사 아닌 우리 시스템을 채점.",
+     "audit_axis": null,
+     "value_compare": [],
+     "single_source_raw": [],
+     "single_source_fired": [],
+     "mismatch": null
+    }
+   ]
+  },
+  {
+   "name": "삼성전기",
+   "tier": "mid",
+   "sector": "전자부품",
+   "status": "measured",
+   "items": [
+    {
+     "item_id": "ppe",
+     "closed": false,
+     "label": "판정 유보",
+     "reason": "잔차 63181963000 (조정항목 미편입 등). 회사 아닌 우리 시스템을 채점.",
+     "audit_axis": null,
+     "value_compare": [],
+     "single_source_raw": [],
+     "single_source_fired": [],
+     "mismatch": null
+    },
+    {
+     "item_id": "borrowings",
+     "closed": false,
+     "label": "판정 유보",
+     "reason": "잔차 -137718096000 (조정항목 미편입 등). 회사 아닌 우리 시스템을 채점.",
+     "audit_axis": null,
+     "value_compare": [],
+     "single_source_raw": [],
+     "single_source_fired": [],
+     "mismatch": null
+    },
+    {
+     "item_id": "lease",
+     "closed": false,
+     "label": "판정 유보",
+     "reason": "잔차 8463255000 (조정항목 미편입 등). 회사 아닌 우리 시스템을 채점.",
+     "audit_axis": null,
+     "value_compare": [],
+     "single_source_raw": [],
+     "single_source_fired": [],
+     "mismatch": null
+    }
+   ]
+  },
+  {
+   "name": "한화오션",
+   "tier": "mid",
+   "sector": "조선",
+   "status": "measured",
+   "items": [
+    {
+     "item_id": "ppe",
+     "closed": false,
+     "label": "판정 유보",
+     "reason": "잔차 -1000000 (조정항목 미편입 등). 회사 아닌 우리 시스템을 채점.",
+     "audit_axis": null,
+     "value_compare": [],
+     "single_source_raw": [],
+     "single_source_fired": [],
+     "mismatch": null
+    },
+    {
+     "item_id": "borrowings",
+     "closed": false,
+     "label": "판정 유보",
+     "reason": "잔차 -11863000000 (조정항목 미편입 등). 회사 아닌 우리 시스템을 채점.",
+     "audit_axis": null,
+     "value_compare": [],
+     "single_source_raw": [],
+     "single_source_fired": [],
+     "mismatch": null
+    },
+    {
+     "item_id": "lease",
+     "closed": false,
+     "label": "판정 유보",
+     "reason": "잔차 -18649000000 (조정항목 미편입 등). 회사 아닌 우리 시스템을 채점.",
+     "audit_axis": null,
+     "value_compare": [],
+     "single_source_raw": [],
+     "single_source_fired": [],
+     "mismatch": null
+    }
+   ]
+  },
+  {
+   "name": "에코프로비엠",
+   "tier": "small",
+   "sector": "2차전지소재",
+   "status": "measured",
+   "items": [
+    {
+     "item_id": "ppe",
+     "closed": true,
+     "label": "정상",
+     "reason": "등식 닫힘 + BS 잔액 == 주석 기말",
+     "audit_axis": {
+      "checked": true,
+      "axis_family": [
+       "PropertyPlantAndEquipment"
+      ],
+      "matched_codes": [
+       "ifrs-full_AdditionsOtherThanThroughBusinessCombinationsPropertyPlantAndEquipment",
+       "ifrs-full_DisposalsPropertyPlantAndEquipment",
+       "ifrs-full_DepreciationPropertyPlantAndEquipment",
+       "ifrs-full_IncreaseDecreaseThroughTransfersPropertyPlantAndEquipment",
+       "ifrs-full_IncreaseDecreaseThroughNetExchangeDifferencesPropertyPlantAndEquipment"
+      ],
+      "off_axis_codes": [],
+      "fake_closure": false
+     },
+     "value_compare": [
+      {
+       "pairs_with": "취득",
+       "cf_code": "ifrs-full_PurchaseOfPropertyPlantAndEquipment",
+       "cf_value_won": 418130148124,
+       "note_flow_won": 444777972000,
+       "diff_won": 26647823876,
+       "tolerance_won": 1000,
+       "bucket": "시차_발생초과"
+      },
+      {
+       "pairs_with": "처분",
+       "cf_code": "ifrs-full_ProceedsFromSalesOfPropertyPlantAndEquipment",
+       "cf_value_won": 230966614,
+       "note_flow_won": 936764000,
+       "diff_won": 705797386,
+       "tolerance_won": 1000,
+       "bucket": "정보"
+      }
+     ],
+     "single_source_raw": [],
+     "single_source_fired": [],
+     "mismatch": null
+    },
+    {
+     "item_id": "borrowings",
+     "closed": true,
+     "label": "정상",
+     "reason": "등식 닫힘 + 대응 뷰 무모순(단, BS 대응 없음)",
+     "audit_axis": {
+      "checked": true,
+      "axis_family": [
+       "LiabilitiesArisingFromFinancingActivities"
+      ],
+      "matched_codes": [
+       "ifrs-full_IncreaseDecreaseThroughFinancingCashFlowsLiabilitiesArisingFromFinancingActivities",
+       "ifrs-full_IncreaseThroughNewLeasesLiabilitiesArisingFromFinancingActivities",
+       "ifrs-full_IncreaseDecreaseThroughOtherChangesLiabilitiesArisingFromFinancingActivities"
+      ],
+      "off_axis_codes": [],
+      "fake_closure": false
+     },
+     "value_compare": [],
+     "single_source_raw": [
+      {
+       "pairs_with": "발행",
+       "cf_code": "ifrs-full_ProceedsFromLongTermBorrowings",
+       "cf_value_won": 601742932446,
+       "note_family": [
+        "Bonds",
+        "Borrowings",
+        "ConvertibleBonds",
+        "HybridBond",
+        "LiabilitiesArisingFromFinancingActivities"
+       ],
+       "reflected_in_notes": true,
+       "suppressed_by_d36": true
+      },
+      {
+       "pairs_with": "상환",
+       "cf_code": "ifrs-full_RepaymentsOfBonds",
+       "cf_value_won": 62000000000,
+       "note_family": [
+        "Bonds",
+        "Borrowings",
+        "ConvertibleBonds",
+        "HybridBond",
+        "LiabilitiesArisingFromFinancingActivities"
+       ],
+       "reflected_in_notes": true,
+       "suppressed_by_d36": true
+      }
+     ],
+     "single_source_fired": [],
+     "mismatch": null
+    },
+    {
+     "item_id": "lease",
+     "closed": false,
+     "label": "판정 유보",
+     "reason": "잔차 3043299000 (조정항목 미편입 등). 회사 아닌 우리 시스템을 채점.",
+     "audit_axis": null,
+     "value_compare": [],
+     "single_source_raw": [],
+     "single_source_fired": [],
+     "mismatch": null
+    }
+   ]
+  },
+  {
+   "name": "펄어비스",
+   "tier": "small",
+   "sector": "게임",
+   "status": "measured",
+   "items": [
+    {
+     "item_id": "ppe",
+     "closed": true,
+     "label": "정상",
+     "reason": "등식 닫힘 + BS 잔액 == 주석 기말",
+     "audit_axis": {
+      "checked": true,
+      "axis_family": [
+       "PropertyPlantAndEquipment"
+      ],
+      "matched_codes": [
+       "ifrs-full_AdditionsOtherThanThroughBusinessCombinationsPropertyPlantAndEquipment",
+       "ifrs-full_DisposalsAndRetirementsPropertyPlantAndEquipment",
+       "ifrs-full_DepreciationPropertyPlantAndEquipment",
+       "ifrs-full_IncreaseDecreaseThroughTransfersPropertyPlantAndEquipment",
+       "ifrs-full_IncreaseDecreaseThroughOtherChangesPropertyPlantAndEquipment",
+       "ifrs-full_IncreaseDecreaseThroughNetExchangeDifferencesPropertyPlantAndEquipment",
+       "ifrs-full_DecreaseThroughClassifiedAsHeldForSalePropertyPlantAndEquipment"
+      ],
+      "off_axis_codes": [],
+      "fake_closure": false
+     },
+     "value_compare": [
+      {
+       "pairs_with": "취득",
+       "cf_code": "ifrs-full_PurchaseOfPropertyPlantAndEquipment",
+       "cf_value_won": 2558154081,
+       "note_flow_won": 4736724000,
+       "diff_won": 2178569919,
+       "tolerance_won": 1000,
+       "bucket": "시차_발생초과"
+      },
+      {
+       "pairs_with": "처분",
+       "cf_code": "ifrs-full_ProceedsFromSalesOfPropertyPlantAndEquipment",
+       "cf_value_won": 1096228305,
+       "note_flow_won": 1035720000,
+       "diff_won": -60508305,
+       "tolerance_won": 1000,
+       "bucket": "정보"
+      }
+     ],
+     "single_source_raw": [],
+     "single_source_fired": [],
+     "mismatch": null
+    },
+    {
+     "item_id": "borrowings",
+     "closed": false,
+     "label": "판정 유보",
+     "reason": "잔차 96835938000 (조정항목 미편입 등). 회사 아닌 우리 시스템을 채점.",
+     "audit_axis": null,
+     "value_compare": [],
+     "single_source_raw": [],
+     "single_source_fired": [],
+     "mismatch": null
+    },
+    {
+     "item_id": "lease",
+     "closed": false,
+     "label": "판정 유보",
+     "reason": "잔차 39823000 (조정항목 미편입 등). 회사 아닌 우리 시스템을 채점.",
+     "audit_axis": null,
+     "value_compare": [],
+     "single_source_raw": [],
+     "single_source_fired": [],
+     "mismatch": null
+    }
+   ]
+  },
+  {
+   "name": "스튜디오드래곤",
+   "tier": "small",
+   "sector": "콘텐츠",
+   "status": "measured",
+   "items": [
+    {
+     "item_id": "ppe",
+     "closed": true,
+     "label": "정상",
+     "reason": "등식 닫힘 + BS 잔액 == 주석 기말",
+     "audit_axis": {
+      "checked": true,
+      "axis_family": [
+       "PropertyPlantAndEquipment"
+      ],
+      "matched_codes": [
+       "ifrs-full_AdditionsOtherThanThroughBusinessCombinationsPropertyPlantAndEquipment",
+       "ifrs-full_DisposalsAndRetirementsPropertyPlantAndEquipment",
+       "ifrs-full_DepreciationPropertyPlantAndEquipment",
+       "ifrs-full_ImpairmentLossRecognisedInProfitOrLossPropertyPlantAndEquipment",
+       "ifrs-full_IncreaseDecreaseThroughNetExchangeDifferencesPropertyPlantAndEquipment",
+       "ifrs-full_AcquisitionsThroughBusinessCombinationsPropertyPlantAndEquipment"
+      ],
+      "off_axis_codes": [],
+      "fake_closure": false
+     },
+     "value_compare": [
+      {
+       "pairs_with": "취득",
+       "cf_code": "ifrs-full_PurchaseOfPropertyPlantAndEquipment",
+       "cf_value_won": 1041704819,
+       "note_flow_won": 1041705000,
+       "diff_won": 181,
+       "tolerance_won": 1000,
+       "bucket": "일치"
+      },
+      {
+       "pairs_with": "처분",
+       "cf_code": "ifrs-full_ProceedsFromSalesOfPropertyPlantAndEquipment",
+       "cf_value_won": 300000000,
+       "note_flow_won": 460610000,
+       "diff_won": 160610000,
+       "tolerance_won": 1000,
+       "bucket": "정보"
+      }
+     ],
+     "single_source_raw": [],
+     "single_source_fired": [],
+     "mismatch": null
+    },
+    {
+     "item_id": "borrowings",
+     "closed": false,
+     "label": "판정 유보",
+     "reason": "잔차 -16599319000 (조정항목 미편입 등). 회사 아닌 우리 시스템을 채점.",
+     "audit_axis": null,
+     "value_compare": [],
+     "single_source_raw": [],
+     "single_source_fired": [],
+     "mismatch": null
+    },
+    {
+     "item_id": "lease",
+     "closed": false,
+     "label": "판정 유보",
+     "reason": "잔차 -322119000 (조정항목 미편입 등). 회사 아닌 우리 시스템을 채점.",
+     "audit_axis": null,
+     "value_compare": [],
+     "single_source_raw": [],
+     "single_source_fired": [],
+     "mismatch": null
+    }
+   ]
+  },
+  {
+   "name": "리노공업",
+   "tier": "small",
+   "sector": "반도체부품",
+   "status": "empty_consolidated_notes",
+   "notes_char_len": 236
+  },
+  {
+   "name": "클래시스",
+   "tier": "small",
+   "sector": "미용의료기기",
+   "status": "measured",
+   "items": [
+    {
+     "item_id": "ppe",
+     "closed": true,
+     "label": "정상",
+     "reason": "등식 닫힘 + BS 잔액 == 주석 기말",
+     "audit_axis": {
+      "checked": true,
+      "axis_family": [
+       "PropertyPlantAndEquipment"
+      ],
+      "matched_codes": [
+       "ifrs-full_AdditionsOtherThanThroughBusinessCombinationsPropertyPlantAndEquipment",
+       "ifrs-full_DisposalsPropertyPlantAndEquipment",
+       "ifrs-full_DepreciationPropertyPlantAndEquipment",
+       "ifrs-full_IncreaseDecreaseThroughTransfersPropertyPlantAndEquipment",
+       "ifrs-full_IncreaseDecreaseThroughNetExchangeDifferencesPropertyPlantAndEquipment",
+       "ifrs-full_AcquisitionsThroughBusinessCombinationsPropertyPlantAndEquipment"
+      ],
+      "off_axis_codes": [],
+      "fake_closure": false
+     },
+     "value_compare": [
+      {
+       "pairs_with": "취득",
+       "cf_code": "ifrs-full_PurchaseOfPropertyPlantAndEquipment",
+       "cf_value_won": 12868774989,
+       "note_flow_won": 12922730000,
+       "diff_won": 53955011,
+       "tolerance_won": 1000,
+       "bucket": "시차_발생초과"
+      },
+      {
+       "pairs_with": "처분",
+       "cf_code": "ifrs-full_ProceedsFromSalesOfPropertyPlantAndEquipment",
+       "cf_value_won": 2400915561,
+       "note_flow_won": 3242579000,
+       "diff_won": 841663439,
+       "tolerance_won": 1000,
+       "bucket": "정보"
+      }
+     ],
+     "single_source_raw": [],
+     "single_source_fired": [],
+     "mismatch": null
+    },
+    {
+     "item_id": "borrowings",
+     "closed": false,
+     "label": "판정 유보",
+     "reason": "잔차 -333259000 (조정항목 미편입 등). 회사 아닌 우리 시스템을 채점.",
+     "audit_axis": null,
+     "value_compare": [],
+     "single_source_raw": [],
+     "single_source_fired": [],
+     "mismatch": null
+    },
+    {
+     "item_id": "lease",
+     "closed": true,
+     "label": "정상",
+     "reason": "등식 닫힘 + BS 잔액 == 주석 기말",
+     "audit_axis": {
+      "checked": true,
+      "axis_family": [
+       "RightofuseAssets"
+      ],
+      "matched_codes": [
+       "ifrs-full_AdditionsToRightofuseAssets",
+       "ifrs-full_DepreciationRightofuseAssets",
+       "dart_DecreaseOfRightofuseAssetsDueToTerminationOrCancellationOfLeaseContracts"
+      ],
+      "off_axis_codes": [],
+      "fake_closure": false
+     },
+     "value_compare": [],
+     "single_source_raw": [],
+     "single_source_fired": [],
+     "mismatch": null
+    }
+   ]
+  },
+  {
+   "name": "솔브레인",
+   "tier": "small",
+   "sector": "반도체소재",
+   "status": "measured",
+   "items": [
+    {
+     "item_id": "ppe",
+     "closed": false,
+     "label": "판정 유보",
+     "reason": "잔차 211880000 (조정항목 미편입 등). 회사 아닌 우리 시스템을 채점.",
+     "audit_axis": null,
+     "value_compare": [],
+     "single_source_raw": [],
+     "single_source_fired": [],
+     "mismatch": null
+    },
+    {
+     "item_id": "borrowings",
+     "closed": true,
+     "label": "정상",
+     "reason": "등식 닫힘 + 대응 뷰 무모순(단, BS 대응 없음)",
+     "audit_axis": {
+      "checked": true,
+      "axis_family": [
+       "LiabilitiesArisingFromFinancingActivities"
+      ],
+      "matched_codes": [
+       "ifrs-full_IncreaseDecreaseThroughFinancingCashFlowsLiabilitiesArisingFromFinancingActivities",
+       "ifrs-full_IncreaseDecreaseThroughOtherChangesLiabilitiesArisingFromFinancingActivities",
+       "ifrs-full_IncreaseDecreaseThroughObtainingOrLosingControlOfSubsidiariesOrOtherBusinessesLiabilitiesArisingFromFinancingActivities"
+      ],
+      "off_axis_codes": [],
+      "fake_closure": false
+     },
+     "value_compare": [],
+     "single_source_raw": [
+      {
+       "pairs_with": "발행",
+       "cf_code": "ifrs-full_ProceedsFromConvertibleBonds",
+       "cf_value_won": 91080320000,
+       "note_family": [
+        "Bonds",
+        "Borrowings",
+        "ConvertibleBonds",
+        "HybridBond",
+        "LiabilitiesArisingFromFinancingActivities"
+       ],
+       "reflected_in_notes": true,
+       "suppressed_by_d36": true
+      },
+      {
+       "pairs_with": "상환",
+       "cf_code": "ifrs-full_RepaymentsOfBorrowingsClassifiedAsFinancingActivities",
+       "cf_value_won": 1333336634,
+       "note_family": [
+        "Bonds",
+        "Borrowings",
+        "ConvertibleBonds",
+        "HybridBond",
+        "LiabilitiesArisingFromFinancingActivities"
+       ],
+       "reflected_in_notes": true,
+       "suppressed_by_d36": true
+      }
+     ],
+     "single_source_fired": [],
+     "mismatch": null
+    },
+    {
+     "item_id": "lease",
+     "closed": false,
+     "label": "판정 유보",
+     "reason": "잔차 584117000 (조정항목 미편입 등). 회사 아닌 우리 시스템을 채점.",
+     "audit_axis": null,
+     "value_compare": [],
+     "single_source_raw": [],
+     "single_source_fired": [],
+     "mismatch": null
+    }
+   ]
+  },
+  {
+   "name": "파라다이스",
+   "tier": "small",
+   "sector": "카지노·레저",
+   "status": "measured",
+   "items": [
+    {
+     "item_id": "ppe",
+     "closed": false,
+     "label": "판정 유보",
+     "reason": "잔차 2000 (조정항목 미편입 등). 회사 아닌 우리 시스템을 채점.",
+     "audit_axis": null,
+     "value_compare": [],
+     "single_source_raw": [],
+     "single_source_fired": [],
+     "mismatch": null
+    },
+    {
+     "item_id": "borrowings",
+     "closed": true,
+     "label": "정상",
+     "reason": "등식 닫힘 + 대응 뷰 무모순(단, BS 대응 없음)",
+     "audit_axis": {
+      "checked": true,
+      "axis_family": [
+       "LiabilitiesArisingFromFinancingActivities"
+      ],
+      "matched_codes": [
+       "ifrs-full_IncreaseDecreaseThroughFinancingCashFlowsLiabilitiesArisingFromFinancingActivities",
+       "ifrs-full_IncreaseThroughNewLeasesLiabilitiesArisingFromFinancingActivities",
+       "ifrs-full_IncreaseDecreaseThroughOtherChangesLiabilitiesArisingFromFinancingActivities",
+       "ifrs-full_IncreaseDecreaseThroughEffectOfChangesInForeignExchangeRatesLiabilitiesArisingFromFinancingActivities"
+      ],
+      "off_axis_codes": [],
+      "fake_closure": false
+     },
+     "value_compare": [],
+     "single_source_raw": [
+      {
+       "pairs_with": "발행",
+       "cf_code": "ifrs-full_ProceedsFromBonds",
+       "cf_value_won": 99725868400,
+       "note_family": [
+        "Bonds",
+        "Borrowings",
+        "ConvertibleBonds",
+        "HybridBond",
+        "LiabilitiesArisingFromFinancingActivities"
+       ],
+       "reflected_in_notes": true,
+       "suppressed_by_d36": true
+      },
+      {
+       "pairs_with": "상환",
+       "cf_code": "ifrs-full_RepaymentsOfBorrowingsClassifiedAsFinancingActivities",
+       "cf_value_won": 30711110000,
+       "note_family": [
+        "Bonds",
+        "Borrowings",
+        "ConvertibleBonds",
+        "HybridBond",
+        "LiabilitiesArisingFromFinancingActivities"
+       ],
+       "reflected_in_notes": true,
+       "suppressed_by_d36": true
+      }
+     ],
+     "single_source_fired": [],
+     "mismatch": null
+    },
+    {
+     "item_id": "lease",
+     "closed": false,
+     "label": "판정 유보",
+     "reason": "잔차 485816000 (조정항목 미편입 등). 회사 아닌 우리 시스템을 채점.",
+     "audit_axis": null,
+     "value_compare": [],
+     "single_source_raw": [],
+     "single_source_fired": [],
+     "mismatch": null
+    }
+   ]
+  },
+  {
+   "name": "콜마비앤에이치",
+   "tier": "small",
+   "sector": "건강기능식품",
+   "status": "measured",
+   "items": [
+    {
+     "item_id": "ppe",
+     "closed": true,
+     "label": "정상",
+     "reason": "등식 닫힘 + BS 잔액 == 주석 기말",
+     "audit_axis": {
+      "checked": true,
+      "axis_family": [
+       "PropertyPlantAndEquipment"
+      ],
+      "matched_codes": [
+       "ifrs-full_AdditionsOtherThanThroughBusinessCombinationsPropertyPlantAndEquipment",
+       "ifrs-full_DisposalsAndRetirementsPropertyPlantAndEquipment",
+       "ifrs-full_DepreciationPropertyPlantAndEquipment",
+       "ifrs-full_ImpairmentLossRecognisedInProfitOrLossPropertyPlantAndEquipment",
+       "ifrs-full_IncreaseDecreaseThroughTransfersPropertyPlantAndEquipment",
+       "ifrs-full_IncreaseDecreaseThroughOtherChangesPropertyPlantAndEquipment"
+      ],
+      "off_axis_codes": [],
+      "fake_closure": false
+     },
+     "value_compare": [
+      {
+       "pairs_with": "취득",
+       "cf_code": "ifrs-full_PurchaseOfPropertyPlantAndEquipment",
+       "cf_value_won": 15449503994,
+       "note_flow_won": 15532506000,
+       "diff_won": 83002006,
+       "tolerance_won": 1000,
+       "bucket": "시차_발생초과"
+      },
+      {
+       "pairs_with": "처분",
+       "cf_code": "ifrs-full_ProceedsFromSalesOfPropertyPlantAndEquipment",
+       "cf_value_won": 375205502,
+       "note_flow_won": 2672540000,
+       "diff_won": 2297334498,
+       "tolerance_won": 1000,
+       "bucket": "정보"
+      }
+     ],
+     "single_source_raw": [],
+     "single_source_fired": [],
+     "mismatch": null
+    },
+    {
+     "item_id": "borrowings",
+     "closed": false,
+     "label": "판정 유보",
+     "reason": "잔차 10269767000 (조정항목 미편입 등). 회사 아닌 우리 시스템을 채점.",
+     "audit_axis": null,
+     "value_compare": [],
+     "single_source_raw": [],
+     "single_source_fired": [],
+     "mismatch": null
+    },
+    {
+     "item_id": "lease",
+     "closed": true,
+     "label": "정상",
+     "reason": "등식 닫힘 + BS 잔액 == 주석 기말",
+     "audit_axis": {
+      "checked": true,
+      "axis_family": [
+       "RightofuseAssets"
+      ],
+      "matched_codes": [
+       "ifrs-full_AdditionsToRightofuseAssets",
+       "ifrs-full_DepreciationRightofuseAssets",
+       "dart_DecreaseOfRightofuseAssetsDueToTerminationOrCancellationOfLeaseContracts"
+      ],
+      "off_axis_codes": [],
+      "fake_closure": false
+     },
+     "value_compare": [],
+     "single_source_raw": [],
+     "single_source_fired": [],
+     "mismatch": null
+    }
+   ]
+  },
+  {
+   "name": "하나마이크론",
+   "tier": "small",
+   "sector": "반도체후공정",
+   "status": "measured",
+   "items": [
+    {
+     "item_id": "ppe",
+     "closed": false,
+     "label": "판정 유보",
+     "reason": "잔차 2080812000 (조정항목 미편입 등). 회사 아닌 우리 시스템을 채점.",
+     "audit_axis": null,
+     "value_compare": [],
+     "single_source_raw": [],
+     "single_source_fired": [],
+     "mismatch": null
+    },
+    {
+     "item_id": "borrowings",
+     "closed": false,
+     "label": "판정 유보",
+     "reason": "잔차 -5171888000 (조정항목 미편입 등). 회사 아닌 우리 시스템을 채점.",
+     "audit_axis": null,
+     "value_compare": [],
+     "single_source_raw": [],
+     "single_source_fired": [],
+     "mismatch": null
+    },
+    {
+     "item_id": "lease",
+     "closed": false,
+     "label": "판정 유보",
+     "reason": "잔차 125838000 (조정항목 미편입 등). 회사 아닌 우리 시스템을 채점.",
+     "audit_axis": null,
+     "value_compare": [],
+     "single_source_raw": [],
+     "single_source_fired": [],
+     "mismatch": null
+    }
+   ]
+  },
+  {
+   "name": "원익IPS",
+   "tier": "small",
+   "sector": "반도체장비",
+   "status": "measured",
+   "items": [
+    {
+     "item_id": "ppe",
+     "closed": false,
+     "label": "판정 유보",
+     "reason": "잔차 1000 (조정항목 미편입 등). 회사 아닌 우리 시스템을 채점.",
+     "audit_axis": null,
+     "value_compare": [],
+     "single_source_raw": [],
+     "single_source_fired": [],
+     "mismatch": null
+    },
+    {
+     "item_id": "borrowings",
+     "closed": true,
+     "label": "정상",
+     "reason": "등식 닫힘 + 대응 뷰 무모순(단, BS 대응 없음)",
+     "audit_axis": {
+      "checked": true,
+      "axis_family": [
+       "LiabilitiesArisingFromFinancingActivities"
+      ],
+      "matched_codes": [
+       "ifrs-full_IncreaseDecreaseThroughFinancingCashFlowsLiabilitiesArisingFromFinancingActivities",
+       "ifrs-full_IncreaseDecreaseThroughOtherChangesLiabilitiesArisingFromFinancingActivities"
+      ],
+      "off_axis_codes": [],
+      "fake_closure": false
+     },
+     "value_compare": [],
+     "single_source_raw": [
+      {
+       "pairs_with": "발행",
+       "cf_code": "ifrs-full_ProceedsFromShortTermBorrowings",
+       "cf_value_won": 200000000000,
+       "note_family": [
+        "Bonds",
+        "Borrowings",
+        "ConvertibleBonds",
+        "HybridBond",
+        "LiabilitiesArisingFromFinancingActivities"
+       ],
+       "reflected_in_notes": true,
+       "suppressed_by_d36": true
+      },
+      {
+       "pairs_with": "상환",
+       "cf_code": "ifrs-full_RepaymentsOfShortTermBorrowings",
+       "cf_value_won": 200000000000,
+       "note_family": [
+        "Bonds",
+        "Borrowings",
+        "ConvertibleBonds",
+        "HybridBond",
+        "LiabilitiesArisingFromFinancingActivities"
+       ],
+       "reflected_in_notes": true,
+       "suppressed_by_d36": true
+      }
+     ],
+     "single_source_fired": [],
+     "mismatch": null
+    },
+    {
+     "item_id": "lease",
+     "closed": false,
+     "label": "판정 유보",
+     "reason": "잔차 -445961000 (조정항목 미편입 등). 회사 아닌 우리 시스템을 채점.",
+     "audit_axis": null,
+     "value_compare": [],
+     "single_source_raw": [],
+     "single_source_fired": [],
+     "mismatch": null
+    }
+   ]
+  }
+ ]
+}

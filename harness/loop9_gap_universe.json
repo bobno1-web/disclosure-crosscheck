@@ -1,0 +1,149 @@
+{
+ "note": "루프9 갭 표본 — 부실·워크아웃·관리종목 이력 사채발행사(공시 품질 편차↑ 가설). corp_code API 해석. 단일출처 갭 탐지 시도용.",
+ "companies": [
+  {
+   "name": "태영건설",
+   "corp_code": "00153861",
+   "tier": "gap",
+   "sector": "distressed"
+  },
+  {
+   "name": "금호타이어",
+   "corp_code": "00481454",
+   "tier": "gap",
+   "sector": "distressed"
+  },
+  {
+   "name": "아시아나항공",
+   "corp_code": "00138792",
+   "tier": "gap",
+   "sector": "distressed"
+  },
+  {
+   "name": "롯데관광개발",
+   "corp_code": "00231372",
+   "tier": "gap",
+   "sector": "distressed"
+  },
+  {
+   "name": "CJ CGV",
+   "corp_code": "00303873",
+   "tier": "gap",
+   "sector": "distressed"
+  },
+  {
+   "name": "대한전선",
+   "corp_code": "00113207",
+   "tier": "gap",
+   "sector": "distressed"
+  },
+  {
+   "name": "동국홀딩스",
+   "corp_code": "00114792",
+   "tier": "gap",
+   "sector": "distressed"
+  },
+  {
+   "name": "동국제강",
+   "corp_code": "01765265",
+   "tier": "gap",
+   "sector": "distressed"
+  },
+  {
+   "name": "신세계건설",
+   "corp_code": "00217947",
+   "tier": "gap",
+   "sector": "distressed"
+  },
+  {
+   "name": "코오롱글로벌",
+   "corp_code": "00152880",
+   "tier": "gap",
+   "sector": "distressed"
+  },
+  {
+   "name": "한진칼",
+   "corp_code": "00983040",
+   "tier": "gap",
+   "sector": "distressed"
+  },
+  {
+   "name": "두산건설",
+   "corp_code": "00115852",
+   "tier": "gap",
+   "sector": "distressed"
+  },
+  {
+   "name": "AJ네트웍스",
+   "corp_code": "00365387",
+   "tier": "gap",
+   "sector": "distressed"
+  },
+  {
+   "name": "한신공영",
+   "corp_code": "00162063",
+   "tier": "gap",
+   "sector": "distressed"
+  },
+  {
+   "name": "이랜드리테일",
+   "corp_code": "00108418",
+   "tier": "gap",
+   "sector": "distressed"
+  },
+  {
+   "name": "폴라리스쉬핑",
+   "corp_code": "00520753",
+   "tier": "gap",
+   "sector": "distressed"
+  },
+  {
+   "name": "한창",
+   "corp_code": "00163716",
+   "tier": "gap",
+   "sector": "distressed"
+  },
+  {
+   "name": "쌍용씨앤이",
+   "corp_code": "00138224",
+   "tier": "gap",
+   "sector": "distressed"
+  },
+  {
+   "name": "롯데건설",
+   "corp_code": "00120438",
+   "tier": "gap",
+   "sector": "distressed"
+  },
+  {
+   "name": "SK증권",
+   "corp_code": "00131850",
+   "tier": "gap",
+   "sector": "distressed"
+  },
+  {
+   "name": "KG모빌리티",
+   "corp_code": "00138242",
+   "tier": "gap",
+   "sector": "distressed"
+  },
+  {
+   "name": "지엔코",
+   "corp_code": "00258102",
+   "tier": "gap",
+   "sector": "distressed"
+  },
+  {
+   "name": "카프로",
+   "corp_code": "00159810",
+   "tier": "gap",
+   "sector": "distressed"
+  },
+  {
+   "name": "한솔홈데코",
+   "corp_code": "00203582",
+   "tier": "gap",
+   "sector": "distressed"
+  }
+ ]
+}

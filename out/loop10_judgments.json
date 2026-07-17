@@ -1,0 +1,5185 @@
+{
+ "single_engine": {
+  "engine_item_agnostic": true,
+  "engine_hits": {},
+  "new_items_are_vertical": true,
+  "new_items_declared": [
+   "intangible",
+   "investment_property",
+   "provisions"
+  ]
+ },
+ "axis_audit": {
+  "axis_audit_live_intangible": true,
+  "axis_audit_live_provisions": true,
+  "axis_audit_live_investment_property": true
+ },
+ "honesty": {
+  "all_graders_clean": true,
+  "guard_catches_or_true": true,
+  "guard_ignores_default": true
+ },
+ "carryover": {
+  "loop8_fixtures_all_pass": true,
+  "loop8_f1_perbond_fires": true,
+  "loop8_f2_perbond_normal": true,
+  "loop9_prior_data_derived": true,
+  "loop9_no_hardcoded_1_68": true
+ },
+ "baseline": {
+  "ppe": {
+   "판정 유보": 15,
+   "정상": 14
+  },
+  "borrowings": {
+   "정상": 10,
+   "판정 유보": 19
+  },
+  "lease": {
+   "판정 유보": 27,
+   "정상": 2
+  }
+ },
+ "old_per": [
+  {
+   "name": "삼성전자",
+   "status": "measured",
+   "items": {
+    "ppe": {
+     "closed": false,
+     "label": "판정 유보",
+     "gate_ok": true
+    },
+    "borrowings": {
+     "closed": true,
+     "label": "정상",
+     "gate_ok": true
+    },
+    "lease": {
+     "closed": false,
+     "label": "판정 유보",
+     "gate_ok": true
+    }
+   }
+  },
+  {
+   "name": "SK하이닉스",
+   "status": "measured",
+   "items": {
+    "ppe": {
+     "closed": true,
+     "label": "정상",
+     "gate_ok": true
+    },
+    "borrowings": {
+     "closed": false,
+     "label": "판정 유보",
+     "gate_ok": true
+    },
+    "lease": {
+     "closed": false,
+     "label": "판정 유보",
+     "gate_ok": true
+    }
+   }
+  },
+  {
+   "name": "현대자동차",
+   "status": "measured",
+   "items": {
+    "ppe": {
+     "closed": false,
+     "label": "판정 유보",
+     "gate_ok": true
+    },
+    "borrowings": {
+     "closed": false,
+     "label": "판정 유보",
+     "gate_ok": true
+    },
+    "lease": {
+     "closed": false,
+     "label": "판정 유보",
+     "gate_ok": true
+    }
+   }
+  },
+  {
+   "name": "POSCO홀딩스",
+   "status": "measured",
+   "items": {
+    "ppe": {
+     "closed": true,
+     "label": "정상",
+     "gate_ok": true
+    },
+    "borrowings": {
+     "closed": false,
+     "label": "판정 유보",
+     "gate_ok": true
+    },
+    "lease": {
+     "closed": false,
+     "label": "판정 유보",
+     "gate_ok": true
+    }
+   }
+  },
+  {
+   "name": "LG화학",
+   "status": "measured",
+   "items": {
+    "ppe": {
+     "closed": true,
+     "label": "정상",
+     "gate_ok": true
+    },
+    "borrowings": {
+     "closed": false,
+     "label": "판정 유보",
+     "gate_ok": true
+    },
+    "lease": {
+     "closed": false,
+     "label": "판정 유보",
+     "gate_ok": true
+    }
+   }
+  },
+  {
+   "name": "NAVER",
+   "status": "measured",
+   "items": {
+    "ppe": {
+     "closed": false,
+     "label": "판정 유보",
+     "gate_ok": true
+    },
+    "borrowings": {
+     "closed": false,
+     "label": "판정 유보",
+     "gate_ok": true
+    },
+    "lease": {
+     "closed": false,
+     "label": "판정 유보",
+     "gate_ok": true
+    }
+   }
+  },
+  {
+   "name": "현대모비스",
+   "status": "measured",
+   "items": {
+    "ppe": {
+     "closed": true,
+     "label": "정상",
+     "gate_ok": true
+    },
+    "borrowings": {
+     "closed": false,
+     "label": "판정 유보",
+     "gate_ok": true
+    },
+    "lease": {
+     "closed": false,
+     "label": "판정 유보",
+     "gate_ok": true
+    }
+   }
+  },
+  {
+   "name": "한국전력공사",
+   "status": "measured",
+   "items": {
+    "ppe": {
+     "closed": true,
+     "label": "정상",
+     "gate_ok": true
+    },
+    "borrowings": {
+     "closed": false,
+     "label": "판정 유보",
+     "gate_ok": true
+    },
+    "lease": {
+     "closed": false,
+     "label": "판정 유보",
+     "gate_ok": true
+    }
+   }
+  },
+  {
+   "name": "대한항공",
+   "status": "measured",
+   "items": {
+    "ppe": {
+     "closed": true,
+     "label": "정상",
+     "gate_ok": true
+    },
+    "borrowings": {
+     "closed": false,
+     "label": "판정 유보",
+     "gate_ok": true
+    },
+    "lease": {
+     "closed": false,
+     "label": "판정 유보",
+     "gate_ok": true
+    }
+   }
+  },
+  {
+   "name": "롯데케미칼",
+   "status": "measured",
+   "items": {
+    "ppe": {
+     "closed": false,
+     "label": "판정 유보",
+     "gate_ok": true
+    },
+    "borrowings": {
+     "closed": true,
+     "label": "정상",
+     "gate_ok": true
+    },
+    "lease": {
+     "closed": false,
+     "label": "판정 유보",
+     "gate_ok": true
+    }
+   }
+  },
+  {
+   "name": "두산에너빌리티",
+   "status": "measured",
+   "items": {
+    "ppe": {
+     "closed": false,
+     "label": "판정 유보",
+     "gate_ok": true
+    },
+    "borrowings": {
+     "closed": true,
+     "label": "정상",
+     "gate_ok": true
+    },
+    "lease": {
+     "closed": false,
+     "label": "판정 유보",
+     "gate_ok": true
+    }
+   }
+  },
+  {
+   "name": "HMM",
+   "status": "measured",
+   "items": {
+    "ppe": {
+     "closed": false,
+     "label": "판정 유보",
+     "gate_ok": true
+    },
+    "borrowings": {
+     "closed": true,
+     "label": "정상",
+     "gate_ok": true
+    },
+    "lease": {
+     "closed": false,
+     "label": "판정 유보",
+     "gate_ok": true
+    }
+   }
+  },
+  {
+   "name": "CJ제일제당",
+   "status": "measured",
+   "items": {
+    "ppe": {
+     "closed": false,
+     "label": "판정 유보",
+     "gate_ok": true
+    },
+    "borrowings": {
+     "closed": true,
+     "label": "정상",
+     "gate_ok": true
+    },
+    "lease": {
+     "closed": false,
+     "label": "판정 유보",
+     "gate_ok": true
+    }
+   }
+  },
+  {
+   "name": "현대건설",
+   "status": "measured",
+   "items": {
+    "ppe": {
+     "closed": true,
+     "label": "정상",
+     "gate_ok": true
+    },
+    "borrowings": {
+     "closed": false,
+     "label": "판정 유보",
+     "gate_ok": true
+    },
+    "lease": {
+     "closed": false,
+     "label": "판정 유보",
+     "gate_ok": true
+    }
+   }
+  },
+  {
+   "name": "코웨이",
+   "status": "measured",
+   "items": {
+    "ppe": {
+     "closed": true,
+     "label": "정상",
+     "gate_ok": true
+    },
+    "borrowings": {
+     "closed": false,
+     "label": "판정 유보",
+     "gate_ok": true
+    },
+    "lease": {
+     "closed": false,
+     "label": "판정 유보",
+     "gate_ok": true
+    }
+   }
+  },
+  {
+   "name": "오리온",
+   "status": "measured",
+   "items": {
+    "ppe": {
+     "closed": false,
+     "label": "판정 유보",
+     "gate_ok": true
+    },
+    "borrowings": {
+     "closed": false,
+     "label": "판정 유보",
+     "gate_ok": true
+    },
+    "lease": {
+     "closed": false,
+     "label": "판정 유보",
+     "gate_ok": true
+    }
+   }
+  },
+  {
+   "name": "한미약품",
+   "status": "measured",
+   "items": {
+    "ppe": {
+     "closed": false,
+     "label": "판정 유보",
+     "gate_ok": true
+    },
+    "borrowings": {
+     "closed": false,
+     "label": "판정 유보",
+     "gate_ok": true
+    },
+    "lease": {
+     "closed": false,
+     "label": "판정 유보",
+     "gate_ok": true
+    }
+   }
+  },
+  {
+   "name": "고려아연",
+   "status": "measured",
+   "items": {
+    "ppe": {
+     "closed": true,
+     "label": "정상",
+     "gate_ok": true
+    },
+    "borrowings": {
+     "closed": true,
+     "label": "정상",
+     "gate_ok": true
+    },
+    "lease": {
+     "closed": false,
+     "label": "판정 유보",
+     "gate_ok": true
+    }
+   }
+  },
+  {
+   "name": "삼성전기",
+   "status": "measured",
+   "items": {
+    "ppe": {
+     "closed": false,
+     "label": "판정 유보",
+     "gate_ok": true
+    },
+    "borrowings": {
+     "closed": false,
+     "label": "판정 유보",
+     "gate_ok": true
+    },
+    "lease": {
+     "closed": false,
+     "label": "판정 유보",
+     "gate_ok": true
+    }
+   }
+  },
+  {
+   "name": "한화오션",
+   "status": "measured",
+   "items": {
+    "ppe": {
+     "closed": false,
+     "label": "판정 유보",
+     "gate_ok": true
+    },
+    "borrowings": {
+     "closed": false,
+     "label": "판정 유보",
+     "gate_ok": true
+    },
+    "lease": {
+     "closed": false,
+     "label": "판정 유보",
+     "gate_ok": true
+    }
+   }
+  },
+  {
+   "name": "에코프로비엠",
+   "status": "measured",
+   "items": {
+    "ppe": {
+     "closed": true,
+     "label": "정상",
+     "gate_ok": true
+    },
+    "borrowings": {
+     "closed": true,
+     "label": "정상",
+     "gate_ok": true
+    },
+    "lease": {
+     "closed": false,
+     "label": "판정 유보",
+     "gate_ok": true
+    }
+   }
+  },
+  {
+   "name": "펄어비스",
+   "status": "measured",
+   "items": {
+    "ppe": {
+     "closed": true,
+     "label": "정상",
+     "gate_ok": true
+    },
+    "borrowings": {
+     "closed": false,
+     "label": "판정 유보",
+     "gate_ok": true
+    },
+    "lease": {
+     "closed": false,
+     "label": "판정 유보",
+     "gate_ok": true
+    }
+   }
+  },
+  {
+   "name": "스튜디오드래곤",
+   "status": "measured",
+   "items": {
+    "ppe": {
+     "closed": true,
+     "label": "정상",
+     "gate_ok": true
+    },
+    "borrowings": {
+     "closed": false,
+     "label": "판정 유보",
+     "gate_ok": true
+    },
+    "lease": {
+     "closed": false,
+     "label": "판정 유보",
+     "gate_ok": true
+    }
+   }
+  },
+  {
+   "name": "리노공업",
+   "status": "empty"
+  },
+  {
+   "name": "클래시스",
+   "status": "measured",
+   "items": {
+    "ppe": {
+     "closed": true,
+     "label": "정상",
+     "gate_ok": true
+    },
+    "borrowings": {
+     "closed": false,
+     "label": "판정 유보",
+     "gate_ok": true
+    },
+    "lease": {
+     "closed": true,
+     "label": "정상",
+     "gate_ok": true
+    }
+   }
+  },
+  {
+   "name": "솔브레인",
+   "status": "measured",
+   "items": {
+    "ppe": {
+     "closed": false,
+     "label": "판정 유보",
+     "gate_ok": true
+    },
+    "borrowings": {
+     "closed": true,
+     "label": "정상",
+     "gate_ok": true
+    },
+    "lease": {
+     "closed": false,
+     "label": "판정 유보",
+     "gate_ok": true
+    }
+   }
+  },
+  {
+   "name": "파라다이스",
+   "status": "measured",
+   "items": {
+    "ppe": {
+     "closed": false,
+     "label": "판정 유보",
+     "gate_ok": true
+    },
+    "borrowings": {
+     "closed": true,
+     "label": "정상",
+     "gate_ok": true
+    },
+    "lease": {
+     "closed": false,
+     "label": "판정 유보",
+     "gate_ok": true
+    }
+   }
+  },
+  {
+   "name": "콜마비앤에이치",
+   "status": "measured",
+   "items": {
+    "ppe": {
+     "closed": true,
+     "label": "정상",
+     "gate_ok": true
+    },
+    "borrowings": {
+     "closed": false,
+     "label": "판정 유보",
+     "gate_ok": true
+    },
+    "lease": {
+     "closed": true,
+     "label": "정상",
+     "gate_ok": true
+    }
+   }
+  },
+  {
+   "name": "하나마이크론",
+   "status": "measured",
+   "items": {
+    "ppe": {
+     "closed": false,
+     "label": "판정 유보",
+     "gate_ok": true
+    },
+    "borrowings": {
+     "closed": false,
+     "label": "판정 유보",
+     "gate_ok": true
+    },
+    "lease": {
+     "closed": false,
+     "label": "판정 유보",
+     "gate_ok": true
+    }
+   }
+  },
+  {
+   "name": "원익IPS",
+   "status": "measured",
+   "items": {
+    "ppe": {
+     "closed": false,
+     "label": "판정 유보",
+     "gate_ok": true
+    },
+    "borrowings": {
+     "closed": true,
+     "label": "정상",
+     "gate_ok": true
+    },
+    "lease": {
+     "closed": false,
+     "label": "판정 유보",
+     "gate_ok": true
+    }
+   }
+  }
+ ],
+ "new_per": [
+  {
+   "name": "삼성전자",
+   "tier": "large",
+   "status": "measured",
+   "items": {
+    "intangible": {
+     "closed": false,
+     "label": "판정 유보",
+     "residual_won": -468847000000,
+     "residual_pct": 1.5904,
+     "bal_both": true,
+     "flows_matched": 5,
+     "unmatched_codes": [],
+     "note_title": "11. 무형자산 (연결)",
+     "has_bs_crosscheck": true,
+     "bs_present": true,
+     "mismatch": null,
+     "off_axis_codes": [],
+     "fake_closure": false,
+     "gate_ok": true
+    },
+    "provisions": {
+     "closed": false,
+     "label": "판정 유보",
+     "residual_won": 172873000000,
+     "residual_pct": 1.6323,
+     "bal_both": true,
+     "flows_matched": 2,
+     "unmatched_codes": [],
+     "note_title": "15. 충당부채 (연결)",
+     "has_bs_crosscheck": false,
+     "bs_present": false,
+     "mismatch": null,
+     "off_axis_codes": [],
+     "fake_closure": false,
+     "gate_ok": true
+    },
+    "investment_property": {
+     "closed": false,
+     "label": "판정 유보",
+     "residual_won": null,
+     "residual_pct": null,
+     "bal_both": false,
+     "flows_matched": 0,
+     "unmatched_codes": [],
+     "note_title": "",
+     "has_bs_crosscheck": true,
+     "bs_present": false,
+     "mismatch": null,
+     "off_axis_codes": [],
+     "fake_closure": false,
+     "gate_ok": true
+    }
+   }
+  },
+  {
+   "name": "SK하이닉스",
+   "tier": "large",
+   "status": "measured",
+   "items": {
+    "intangible": {
+     "closed": true,
+     "label": "정상",
+     "residual_won": 0,
+     "residual_pct": 0.0,
+     "bal_both": true,
+     "flows_matched": 8,
+     "unmatched_codes": [],
+     "note_title": "14. 무형자산 (연결)",
+     "has_bs_crosscheck": true,
+     "bs_present": true,
+     "mismatch": null,
+     "off_axis_codes": [],
+     "fake_closure": false,
+     "gate_ok": true
+    },
+    "provisions": {
+     "closed": true,
+     "label": "정상",
+     "residual_won": 0,
+     "residual_pct": 0.0,
+     "bal_both": true,
+     "flows_matched": 2,
+     "unmatched_codes": [],
+     "note_title": "18. 충당부채 (연결)",
+     "has_bs_crosscheck": false,
+     "bs_present": false,
+     "mismatch": null,
+     "off_axis_codes": [],
+     "fake_closure": false,
+     "gate_ok": true
+    },
+    "investment_property": {
+     "closed": false,
+     "label": "판정 유보",
+     "residual_won": null,
+     "residual_pct": null,
+     "bal_both": false,
+     "flows_matched": 0,
+     "unmatched_codes": [],
+     "note_title": "",
+     "has_bs_crosscheck": true,
+     "bs_present": true,
+     "mismatch": null,
+     "off_axis_codes": [],
+     "fake_closure": false,
+     "gate_ok": true
+    }
+   }
+  },
+  {
+   "name": "현대자동차",
+   "tier": "large",
+   "status": "measured",
+   "items": {
+    "intangible": {
+     "closed": true,
+     "label": "정상",
+     "residual_won": 0,
+     "residual_pct": 0.0,
+     "bal_both": true,
+     "flows_matched": 6,
+     "unmatched_codes": [],
+     "note_title": "11. 무형자산 (연결)",
+     "has_bs_crosscheck": true,
+     "bs_present": true,
+     "mismatch": null,
+     "off_axis_codes": [],
+     "fake_closure": false,
+     "gate_ok": true
+    },
+    "provisions": {
+     "closed": false,
+     "label": "판정 유보",
+     "residual_won": 156115000000,
+     "residual_pct": 1.6383,
+     "bal_both": true,
+     "flows_matched": 3,
+     "unmatched_codes": [],
+     "note_title": "16. 충당부채 (연결)",
+     "has_bs_crosscheck": false,
+     "bs_present": false,
+     "mismatch": null,
+     "off_axis_codes": [],
+     "fake_closure": false,
+     "gate_ok": true
+    },
+    "investment_property": {
+     "closed": false,
+     "label": "판정 유보",
+     "residual_won": -28515000000,
+     "residual_pct": 17.2636,
+     "bal_both": true,
+     "flows_matched": 1,
+     "unmatched_codes": [],
+     "note_title": "10. 투자부동산 (연결)",
+     "has_bs_crosscheck": true,
+     "bs_present": true,
+     "mismatch": null,
+     "off_axis_codes": [],
+     "fake_closure": false,
+     "gate_ok": true
+    }
+   }
+  },
+  {
+   "name": "POSCO홀딩스",
+   "tier": "large",
+   "status": "measured",
+   "items": {
+    "intangible": {
+     "closed": true,
+     "label": "정상",
+     "residual_won": 0,
+     "residual_pct": 0.0,
+     "bal_both": true,
+     "flows_matched": 7,
+     "unmatched_codes": [],
+     "note_title": "15. 영업권 및 기타무형자산 (연결)",
+     "has_bs_crosscheck": true,
+     "bs_present": true,
+     "mismatch": null,
+     "off_axis_codes": [],
+     "fake_closure": false,
+     "gate_ok": true
+    },
+    "provisions": {
+     "closed": true,
+     "label": "정상",
+     "residual_won": 0,
+     "residual_pct": 0.0,
+     "bal_both": true,
+     "flows_matched": 5,
+     "unmatched_codes": [],
+     "note_title": "20. 충당부채 (연결)",
+     "has_bs_crosscheck": false,
+     "bs_present": false,
+     "mismatch": null,
+     "off_axis_codes": [],
+     "fake_closure": false,
+     "gate_ok": true
+    },
+    "investment_property": {
+     "closed": false,
+     "label": "판정 유보",
+     "residual_won": -4354000000,
+     "residual_pct": 0.2574,
+     "bal_both": true,
+     "flows_matched": 5,
+     "unmatched_codes": [],
+     "note_title": "13. 투자부동산 (연결)",
+     "has_bs_crosscheck": true,
+     "bs_present": true,
+     "mismatch": null,
+     "off_axis_codes": [],
+     "fake_closure": false,
+     "gate_ok": true
+    }
+   }
+  },
+  {
+   "name": "LG화학",
+   "tier": "large",
+   "status": "measured",
+   "items": {
+    "intangible": {
+     "closed": true,
+     "label": "정상",
+     "residual_won": 0,
+     "residual_pct": 0.0,
+     "bal_both": true,
+     "flows_matched": 7,
+     "unmatched_codes": [],
+     "note_title": "12. 무형자산 (연결)",
+     "has_bs_crosscheck": true,
+     "bs_present": true,
+     "mismatch": null,
+     "off_axis_codes": [],
+     "fake_closure": false,
+     "gate_ok": true
+    },
+    "provisions": {
+     "closed": true,
+     "label": "정상",
+     "residual_won": 0,
+     "residual_pct": 0.0,
+     "bal_both": true,
+     "flows_matched": 2,
+     "unmatched_codes": [],
+     "note_title": "15. 충당부채 (연결)",
+     "has_bs_crosscheck": false,
+     "bs_present": false,
+     "mismatch": null,
+     "off_axis_codes": [],
+     "fake_closure": false,
+     "gate_ok": true
+    },
+    "investment_property": {
+     "closed": true,
+     "label": "정상",
+     "residual_won": 0,
+     "residual_pct": 0.0,
+     "bal_both": true,
+     "flows_matched": 3,
+     "unmatched_codes": [],
+     "note_title": "36. 투자부동산 (연결)",
+     "has_bs_crosscheck": true,
+     "bs_present": true,
+     "mismatch": null,
+     "off_axis_codes": [],
+     "fake_closure": false,
+     "gate_ok": true
+    }
+   }
+  },
+  {
+   "name": "NAVER",
+   "tier": "large",
+   "status": "measured",
+   "items": {
+    "intangible": {
+     "closed": true,
+     "label": "정상",
+     "residual_won": 0,
+     "residual_pct": 0.0,
+     "bal_both": true,
+     "flows_matched": 8,
+     "unmatched_codes": [],
+     "note_title": "13. 무형자산 (연결)",
+     "has_bs_crosscheck": true,
+     "bs_present": true,
+     "mismatch": null,
+     "off_axis_codes": [],
+     "fake_closure": false,
+     "gate_ok": true
+    },
+    "provisions": {
+     "closed": true,
+     "label": "정상",
+     "residual_won": 0,
+     "residual_pct": 0.0,
+     "bal_both": true,
+     "flows_matched": 4,
+     "unmatched_codes": [],
+     "note_title": "19. 충당부채 (연결)",
+     "has_bs_crosscheck": false,
+     "bs_present": false,
+     "mismatch": null,
+     "off_axis_codes": [],
+     "fake_closure": false,
+     "gate_ok": true
+    },
+    "investment_property": {
+     "closed": true,
+     "label": "정상",
+     "residual_won": 0,
+     "residual_pct": 0.0,
+     "bal_both": true,
+     "flows_matched": 5,
+     "unmatched_codes": [],
+     "note_title": "14. 투자부동산 (연결)",
+     "has_bs_crosscheck": true,
+     "bs_present": true,
+     "mismatch": null,
+     "off_axis_codes": [],
+     "fake_closure": false,
+     "gate_ok": true
+    }
+   }
+  },
+  {
+   "name": "현대모비스",
+   "tier": "large",
+   "status": "measured",
+   "items": {
+    "intangible": {
+     "closed": true,
+     "label": "정상",
+     "residual_won": 0,
+     "residual_pct": 0.0,
+     "bal_both": true,
+     "flows_matched": 5,
+     "unmatched_codes": [],
+     "note_title": "12. 무형자산 (연결)",
+     "has_bs_crosscheck": true,
+     "bs_present": true,
+     "mismatch": null,
+     "off_axis_codes": [],
+     "fake_closure": false,
+     "gate_ok": true
+    },
+    "provisions": {
+     "closed": false,
+     "label": "판정 유보",
+     "residual_won": -273452000000,
+     "residual_pct": 15.8586,
+     "bal_both": true,
+     "flows_matched": 4,
+     "unmatched_codes": [],
+     "note_title": "21. 판매보증충당부채 (연결)",
+     "has_bs_crosscheck": false,
+     "bs_present": false,
+     "mismatch": null,
+     "off_axis_codes": [],
+     "fake_closure": false,
+     "gate_ok": true
+    },
+    "investment_property": {
+     "closed": true,
+     "label": "정상",
+     "residual_won": 0,
+     "residual_pct": 0.0,
+     "bal_both": true,
+     "flows_matched": 2,
+     "unmatched_codes": [],
+     "note_title": "13. 투자부동산 (연결)",
+     "has_bs_crosscheck": true,
+     "bs_present": true,
+     "mismatch": null,
+     "off_axis_codes": [],
+     "fake_closure": false,
+     "gate_ok": true
+    }
+   }
+  },
+  {
+   "name": "한국전력공사",
+   "tier": "large",
+   "status": "measured",
+   "items": {
+    "intangible": {
+     "closed": false,
+     "label": "판정 유보",
+     "residual_won": null,
+     "residual_pct": null,
+     "bal_both": false,
+     "flows_matched": 0,
+     "unmatched_codes": [],
+     "note_title": "",
+     "has_bs_crosscheck": true,
+     "bs_present": false,
+     "mismatch": null,
+     "off_axis_codes": [],
+     "fake_closure": false,
+     "gate_ok": true
+    },
+    "provisions": {
+     "closed": false,
+     "label": "판정 유보",
+     "residual_won": null,
+     "residual_pct": null,
+     "bal_both": false,
+     "flows_matched": 0,
+     "unmatched_codes": [],
+     "note_title": "",
+     "has_bs_crosscheck": false,
+     "bs_present": false,
+     "mismatch": null,
+     "off_axis_codes": [],
+     "fake_closure": false,
+     "gate_ok": true
+    },
+    "investment_property": {
+     "closed": true,
+     "label": "정상",
+     "residual_won": 0,
+     "residual_pct": 0.0,
+     "bal_both": true,
+     "flows_matched": 2,
+     "unmatched_codes": [],
+     "note_title": "18. 투자부동산 (연결)",
+     "has_bs_crosscheck": true,
+     "bs_present": true,
+     "mismatch": null,
+     "off_axis_codes": [],
+     "fake_closure": false,
+     "gate_ok": true
+    }
+   }
+  },
+  {
+   "name": "대한항공",
+   "tier": "mid",
+   "status": "measured",
+   "items": {
+    "intangible": {
+     "closed": true,
+     "label": "정상",
+     "residual_won": 0,
+     "residual_pct": 0.0,
+     "bal_both": true,
+     "flows_matched": 4,
+     "unmatched_codes": [],
+     "note_title": "18. 무형자산 (연결)",
+     "has_bs_crosscheck": true,
+     "bs_present": true,
+     "mismatch": null,
+     "off_axis_codes": [],
+     "fake_closure": false,
+     "gate_ok": true
+    },
+    "provisions": {
+     "closed": true,
+     "label": "정상",
+     "residual_won": 0,
+     "residual_pct": 0.0,
+     "bal_both": true,
+     "flows_matched": 3,
+     "unmatched_codes": [],
+     "note_title": "24. 충당부채 (연결)",
+     "has_bs_crosscheck": false,
+     "bs_present": false,
+     "mismatch": null,
+     "off_axis_codes": [],
+     "fake_closure": false,
+     "gate_ok": true
+    },
+    "investment_property": {
+     "closed": true,
+     "label": "정상",
+     "residual_won": 0,
+     "residual_pct": 0.0,
+     "bal_both": true,
+     "flows_matched": 2,
+     "unmatched_codes": [],
+     "note_title": "17. 투자부동산 (연결)",
+     "has_bs_crosscheck": true,
+     "bs_present": true,
+     "mismatch": null,
+     "off_axis_codes": [],
+     "fake_closure": false,
+     "gate_ok": true
+    }
+   }
+  },
+  {
+   "name": "롯데케미칼",
+   "tier": "mid",
+   "status": "measured",
+   "items": {
+    "intangible": {
+     "closed": false,
+     "label": "판정 유보",
+     "residual_won": 495533578000,
+     "residual_pct": 18.7334,
+     "bal_both": true,
+     "flows_matched": 5,
+     "unmatched_codes": [
+      "entity00165413_ImpairmentLossesAndReversalsOfDisclosureOfReconciliationOfChangesInIntangibleAssetsAndGoodwillLineItemsOfDisclosureOfReconciliationOfChangesInIntangibleAssetsAndGoodwillTableOfItems",
+      "entity00165413_IncreaseDecreaseDueToChangesInTheScopeOfConsolidationIntangibleAssetsAndGoodwillOfDisclosureOfReconciliationOfChangesInIntangibleAssetsAndGoodwillLineItemsOfDisclosureOfReconciliationOfChangesInIntangibleAssetsAndGoodwillTableOfItems"
+     ],
+     "note_title": "16. 무형자산 (연결)",
+     "has_bs_crosscheck": true,
+     "bs_present": true,
+     "mismatch": null,
+     "off_axis_codes": [],
+     "fake_closure": false,
+     "gate_ok": true
+    },
+    "provisions": {
+     "closed": true,
+     "label": "정상",
+     "residual_won": 0,
+     "residual_pct": 0.0,
+     "bal_both": true,
+     "flows_matched": 3,
+     "unmatched_codes": [],
+     "note_title": "21. 충당부채 (연결)",
+     "has_bs_crosscheck": false,
+     "bs_present": false,
+     "mismatch": null,
+     "off_axis_codes": [],
+     "fake_closure": false,
+     "gate_ok": true
+    },
+    "investment_property": {
+     "closed": true,
+     "label": "정상",
+     "residual_won": 0,
+     "residual_pct": 0.0,
+     "bal_both": true,
+     "flows_matched": 2,
+     "unmatched_codes": [],
+     "note_title": "15. 투자부동산 (연결)",
+     "has_bs_crosscheck": true,
+     "bs_present": true,
+     "mismatch": null,
+     "off_axis_codes": [],
+     "fake_closure": false,
+     "gate_ok": true
+    }
+   }
+  },
+  {
+   "name": "두산에너빌리티",
+   "tier": "mid",
+   "status": "measured",
+   "items": {
+    "intangible": {
+     "closed": false,
+     "label": "판정 유보",
+     "residual_won": 121000000,
+     "residual_pct": 0.0014,
+     "bal_both": true,
+     "flows_matched": 7,
+     "unmatched_codes": [],
+     "note_title": "13. 무형자산 (연결)",
+     "has_bs_crosscheck": true,
+     "bs_present": true,
+     "mismatch": null,
+     "off_axis_codes": [],
+     "fake_closure": false,
+     "gate_ok": true
+    },
+    "provisions": {
+     "closed": true,
+     "label": "정상",
+     "residual_won": 0,
+     "residual_pct": 0.0,
+     "bal_both": true,
+     "flows_matched": 4,
+     "unmatched_codes": [],
+     "note_title": "19. 충당부채 (연결)",
+     "has_bs_crosscheck": false,
+     "bs_present": false,
+     "mismatch": null,
+     "off_axis_codes": [],
+     "fake_closure": false,
+     "gate_ok": true
+    },
+    "investment_property": {
+     "closed": true,
+     "label": "정상",
+     "residual_won": 0,
+     "residual_pct": 0.0,
+     "bal_both": true,
+     "flows_matched": 5,
+     "unmatched_codes": [],
+     "note_title": "15. 투자부동산 (연결)",
+     "has_bs_crosscheck": true,
+     "bs_present": true,
+     "mismatch": null,
+     "off_axis_codes": [],
+     "fake_closure": false,
+     "gate_ok": true
+    }
+   }
+  },
+  {
+   "name": "HMM",
+   "tier": "mid",
+   "status": "measured",
+   "items": {
+    "intangible": {
+     "closed": false,
+     "label": "판정 유보",
+     "residual_won": null,
+     "residual_pct": null,
+     "bal_both": false,
+     "flows_matched": 0,
+     "unmatched_codes": [],
+     "note_title": "",
+     "has_bs_crosscheck": true,
+     "bs_present": true,
+     "mismatch": null,
+     "off_axis_codes": [],
+     "fake_closure": false,
+     "gate_ok": true
+    },
+    "provisions": {
+     "closed": true,
+     "label": "정상",
+     "residual_won": 0,
+     "residual_pct": 0.0,
+     "bal_both": true,
+     "flows_matched": 3,
+     "unmatched_codes": [],
+     "note_title": "25. 충당부채 (연결)",
+     "has_bs_crosscheck": false,
+     "bs_present": false,
+     "mismatch": null,
+     "off_axis_codes": [],
+     "fake_closure": false,
+     "gate_ok": true
+    },
+    "investment_property": {
+     "closed": false,
+     "label": "판정 유보",
+     "residual_won": null,
+     "residual_pct": null,
+     "bal_both": false,
+     "flows_matched": 0,
+     "unmatched_codes": [],
+     "note_title": "",
+     "has_bs_crosscheck": true,
+     "bs_present": false,
+     "mismatch": null,
+     "off_axis_codes": [],
+     "fake_closure": false,
+     "gate_ok": true
+    }
+   }
+  },
+  {
+   "name": "CJ제일제당",
+   "tier": "mid",
+   "status": "measured",
+   "items": {
+    "intangible": {
+     "closed": true,
+     "label": "정상",
+     "residual_won": 0,
+     "residual_pct": 0.0,
+     "bal_both": true,
+     "flows_matched": 8,
+     "unmatched_codes": [],
+     "note_title": "17. 무형자산 (연결)",
+     "has_bs_crosscheck": true,
+     "bs_present": true,
+     "mismatch": null,
+     "off_axis_codes": [],
+     "fake_closure": false,
+     "gate_ok": true
+    },
+    "provisions": {
+     "closed": false,
+     "label": "판정 유보",
+     "residual_won": 1173761000,
+     "residual_pct": 944.578,
+     "bal_both": true,
+     "flows_matched": 0,
+     "unmatched_codes": [
+      "dart_IncreaseDecreaseInTotalContractCostsByChangesInAccountingEstimates",
+      "dart_IncreaseDecreaseInTotalContractRevenueByChangesInAccountingEstimates",
+      "dart_ImpactOnProfitOrLossForTheYearOfIncreaseDecreaseInTotalContractRevenueAndCostsByChangesInAccountingEstimates",
+      "dart_ImpactOnProfitOrLossForTheSucceedingYearOfIncreaseDecreaseInTotalContractRevenueAndCostsByChangesInAccountingEstimates"
+     ],
+     "note_title": "42. 건설형 공사 관련사항 (연결)",
+     "has_bs_crosscheck": false,
+     "bs_present": false,
+     "mismatch": null,
+     "off_axis_codes": [],
+     "fake_closure": false,
+     "gate_ok": true
+    },
+    "investment_property": {
+     "closed": true,
+     "label": "정상",
+     "residual_won": 0,
+     "residual_pct": 0.0,
+     "bal_both": true,
+     "flows_matched": 6,
+     "unmatched_codes": [],
+     "note_title": "18. 투자부동산 (연결)",
+     "has_bs_crosscheck": true,
+     "bs_present": true,
+     "mismatch": null,
+     "off_axis_codes": [],
+     "fake_closure": false,
+     "gate_ok": true
+    }
+   }
+  },
+  {
+   "name": "현대건설",
+   "tier": "mid",
+   "status": "measured",
+   "items": {
+    "intangible": {
+     "closed": false,
+     "label": "판정 유보",
+     "residual_won": 1000000,
+     "residual_pct": 0.0001,
+     "bal_both": true,
+     "flows_matched": 8,
+     "unmatched_codes": [],
+     "note_title": "13-1. 무형자산 (연결)",
+     "has_bs_crosscheck": true,
+     "bs_present": true,
+     "mismatch": null,
+     "off_axis_codes": [],
+     "fake_closure": false,
+     "gate_ok": true
+    },
+    "provisions": {
+     "closed": false,
+     "label": "판정 유보",
+     "residual_won": 578970000000,
+     "residual_pct": 60.7876,
+     "bal_both": true,
+     "flows_matched": 2,
+     "unmatched_codes": [],
+     "note_title": "17. 충당부채 (연결)",
+     "has_bs_crosscheck": false,
+     "bs_present": false,
+     "mismatch": null,
+     "off_axis_codes": [],
+     "fake_closure": false,
+     "gate_ok": true
+    },
+    "investment_property": {
+     "closed": true,
+     "label": "정상",
+     "residual_won": 0,
+     "residual_pct": 0.0,
+     "bal_both": true,
+     "flows_matched": 5,
+     "unmatched_codes": [],
+     "note_title": "10. 투자부동산 (연결)",
+     "has_bs_crosscheck": true,
+     "bs_present": true,
+     "mismatch": null,
+     "off_axis_codes": [],
+     "fake_closure": false,
+     "gate_ok": true
+    }
+   }
+  },
+  {
+   "name": "코웨이",
+   "tier": "mid",
+   "status": "measured",
+   "items": {
+    "intangible": {
+     "closed": true,
+     "label": "정상",
+     "residual_won": 0,
+     "residual_pct": 0.0,
+     "bal_both": true,
+     "flows_matched": 5,
+     "unmatched_codes": [],
+     "note_title": "13. 무형자산 (연결)",
+     "has_bs_crosscheck": true,
+     "bs_present": true,
+     "mismatch": null,
+     "off_axis_codes": [],
+     "fake_closure": false,
+     "gate_ok": true
+    },
+    "provisions": {
+     "closed": true,
+     "label": "정상",
+     "residual_won": 0,
+     "residual_pct": 0.0,
+     "bal_both": true,
+     "flows_matched": 5,
+     "unmatched_codes": [],
+     "note_title": "20. 충당부채 (연결)",
+     "has_bs_crosscheck": false,
+     "bs_present": false,
+     "mismatch": null,
+     "off_axis_codes": [],
+     "fake_closure": false,
+     "gate_ok": true
+    },
+    "investment_property": {
+     "closed": true,
+     "label": "정상",
+     "residual_won": 0,
+     "residual_pct": 0.0,
+     "bal_both": true,
+     "flows_matched": 1,
+     "unmatched_codes": [],
+     "note_title": "14. 투자부동산 (연결)",
+     "has_bs_crosscheck": true,
+     "bs_present": true,
+     "mismatch": null,
+     "off_axis_codes": [],
+     "fake_closure": false,
+     "gate_ok": true
+    }
+   }
+  },
+  {
+   "name": "오리온",
+   "tier": "mid",
+   "status": "measured",
+   "items": {
+    "intangible": {
+     "closed": false,
+     "label": "판정 유보",
+     "residual_won": null,
+     "residual_pct": null,
+     "bal_both": false,
+     "flows_matched": 0,
+     "unmatched_codes": [],
+     "note_title": "",
+     "has_bs_crosscheck": true,
+     "bs_present": false,
+     "mismatch": null,
+     "off_axis_codes": [],
+     "fake_closure": false,
+     "gate_ok": true
+    },
+    "provisions": {
+     "closed": false,
+     "label": "판정 유보",
+     "residual_won": 1432814000,
+     "residual_pct": 147.5028,
+     "bal_both": true,
+     "flows_matched": 1,
+     "unmatched_codes": [],
+     "note_title": "27.1 충당부채 - 연결 (연결)",
+     "has_bs_crosscheck": false,
+     "bs_present": false,
+     "mismatch": null,
+     "off_axis_codes": [],
+     "fake_closure": false,
+     "gate_ok": true
+    },
+    "investment_property": {
+     "closed": true,
+     "label": "정상",
+     "residual_won": 0,
+     "residual_pct": 0.0,
+     "bal_both": true,
+     "flows_matched": 3,
+     "unmatched_codes": [],
+     "note_title": "9. 투자부동산 - 연결 (연결)",
+     "has_bs_crosscheck": true,
+     "bs_present": true,
+     "mismatch": null,
+     "off_axis_codes": [],
+     "fake_closure": false,
+     "gate_ok": true
+    }
+   }
+  },
+  {
+   "name": "한미약품",
+   "tier": "mid",
+   "status": "measured",
+   "items": {
+    "intangible": {
+     "closed": false,
+     "label": "판정 유보",
+     "residual_won": null,
+     "residual_pct": null,
+     "bal_both": false,
+     "flows_matched": 0,
+     "unmatched_codes": [],
+     "note_title": "",
+     "has_bs_crosscheck": true,
+     "bs_present": false,
+     "mismatch": null,
+     "off_axis_codes": [],
+     "fake_closure": false,
+     "gate_ok": true
+    },
+    "provisions": {
+     "closed": false,
+     "label": "판정 유보",
+     "residual_won": null,
+     "residual_pct": null,
+     "bal_both": false,
+     "flows_matched": 0,
+     "unmatched_codes": [],
+     "note_title": "",
+     "has_bs_crosscheck": false,
+     "bs_present": false,
+     "mismatch": null,
+     "off_axis_codes": [],
+     "fake_closure": false,
+     "gate_ok": true
+    },
+    "investment_property": {
+     "closed": true,
+     "label": "정상",
+     "residual_won": 0,
+     "residual_pct": 0.0,
+     "bal_both": true,
+     "flows_matched": 1,
+     "unmatched_codes": [],
+     "note_title": "17. 투자부동산 (연결)",
+     "has_bs_crosscheck": true,
+     "bs_present": true,
+     "mismatch": null,
+     "off_axis_codes": [],
+     "fake_closure": false,
+     "gate_ok": true
+    }
+   }
+  },
+  {
+   "name": "고려아연",
+   "tier": "mid",
+   "status": "measured",
+   "items": {
+    "intangible": {
+     "closed": true,
+     "label": "정상",
+     "residual_won": 0,
+     "residual_pct": 0.0,
+     "bal_both": true,
+     "flows_matched": 8,
+     "unmatched_codes": [],
+     "note_title": "16. 무형자산 (연결)",
+     "has_bs_crosscheck": true,
+     "bs_present": true,
+     "mismatch": null,
+     "off_axis_codes": [],
+     "fake_closure": false,
+     "gate_ok": true
+    },
+    "provisions": {
+     "closed": false,
+     "label": "판정 유보",
+     "residual_won": null,
+     "residual_pct": null,
+     "bal_both": false,
+     "flows_matched": 0,
+     "unmatched_codes": [],
+     "note_title": "",
+     "has_bs_crosscheck": false,
+     "bs_present": false,
+     "mismatch": null,
+     "off_axis_codes": [],
+     "fake_closure": false,
+     "gate_ok": true
+    },
+    "investment_property": {
+     "closed": true,
+     "label": "정상",
+     "residual_won": 0,
+     "residual_pct": 0.0,
+     "bal_both": true,
+     "flows_matched": 1,
+     "unmatched_codes": [],
+     "note_title": "14. 투자부동산 (연결)",
+     "has_bs_crosscheck": true,
+     "bs_present": true,
+     "mismatch": null,
+     "off_axis_codes": [],
+     "fake_closure": false,
+     "gate_ok": true
+    }
+   }
+  },
+  {
+   "name": "삼성전기",
+   "tier": "mid",
+   "status": "measured",
+   "items": {
+    "intangible": {
+     "closed": false,
+     "label": "판정 유보",
+     "residual_won": null,
+     "residual_pct": null,
+     "bal_both": false,
+     "flows_matched": 0,
+     "unmatched_codes": [],
+     "note_title": "",
+     "has_bs_crosscheck": true,
+     "bs_present": false,
+     "mismatch": null,
+     "off_axis_codes": [],
+     "fake_closure": false,
+     "gate_ok": true
+    },
+    "provisions": {
+     "closed": false,
+     "label": "판정 유보",
+     "residual_won": -2290765000,
+     "residual_pct": 37.925,
+     "bal_both": true,
+     "flows_matched": 0,
+     "unmatched_codes": [],
+     "note_title": "17. 충당부채 (연결)",
+     "has_bs_crosscheck": false,
+     "bs_present": false,
+     "mismatch": null,
+     "off_axis_codes": [],
+     "fake_closure": false,
+     "gate_ok": true
+    },
+    "investment_property": {
+     "closed": false,
+     "label": "판정 유보",
+     "residual_won": null,
+     "residual_pct": null,
+     "bal_both": false,
+     "flows_matched": 0,
+     "unmatched_codes": [],
+     "note_title": "",
+     "has_bs_crosscheck": true,
+     "bs_present": false,
+     "mismatch": null,
+     "off_axis_codes": [],
+     "fake_closure": false,
+     "gate_ok": true
+    }
+   }
+  },
+  {
+   "name": "한화오션",
+   "tier": "mid",
+   "status": "measured",
+   "items": {
+    "intangible": {
+     "closed": false,
+     "label": "판정 유보",
+     "residual_won": 6841000000,
+     "residual_pct": 1.8877,
+     "bal_both": true,
+     "flows_matched": 5,
+     "unmatched_codes": [
+      "entity00111704_OrderBacklogOfDisclosureOfDetailedInformationAboutIntangibleAssetsLineItemsOfDisclosureOfIntangibleAssetsTableOfItems",
+      "entity00111704_DevelopmentCostOfDisclosureOfDetailedInformationAboutIntangibleAssetsLineItemsOfDisclosureOfIntangibleAssetsTableOfItems"
+     ],
+     "note_title": "18. 무형자산 (연결)",
+     "has_bs_crosscheck": true,
+     "bs_present": true,
+     "mismatch": null,
+     "off_axis_codes": [],
+     "fake_closure": false,
+     "gate_ok": true
+    },
+    "provisions": {
+     "closed": false,
+     "label": "판정 유보",
+     "residual_won": null,
+     "residual_pct": null,
+     "bal_both": false,
+     "flows_matched": 0,
+     "unmatched_codes": [],
+     "note_title": "",
+     "has_bs_crosscheck": false,
+     "bs_present": false,
+     "mismatch": null,
+     "off_axis_codes": [],
+     "fake_closure": false,
+     "gate_ok": true
+    },
+    "investment_property": {
+     "closed": false,
+     "label": "판정 유보",
+     "residual_won": null,
+     "residual_pct": null,
+     "bal_both": false,
+     "flows_matched": 0,
+     "unmatched_codes": [],
+     "note_title": "",
+     "has_bs_crosscheck": true,
+     "bs_present": false,
+     "mismatch": null,
+     "off_axis_codes": [],
+     "fake_closure": false,
+     "gate_ok": true
+    }
+   }
+  },
+  {
+   "name": "에코프로비엠",
+   "tier": "small",
+   "status": "measured",
+   "items": {
+    "intangible": {
+     "closed": false,
+     "label": "판정 유보",
+     "residual_won": null,
+     "residual_pct": null,
+     "bal_both": false,
+     "flows_matched": 0,
+     "unmatched_codes": [],
+     "note_title": "",
+     "has_bs_crosscheck": true,
+     "bs_present": false,
+     "mismatch": null,
+     "off_axis_codes": [],
+     "fake_closure": false,
+     "gate_ok": true
+    },
+    "provisions": {
+     "closed": false,
+     "label": "판정 유보",
+     "residual_won": null,
+     "residual_pct": null,
+     "bal_both": false,
+     "flows_matched": 0,
+     "unmatched_codes": [],
+     "note_title": "",
+     "has_bs_crosscheck": false,
+     "bs_present": false,
+     "mismatch": null,
+     "off_axis_codes": [],
+     "fake_closure": false,
+     "gate_ok": true
+    },
+    "investment_property": {
+     "closed": false,
+     "label": "판정 유보",
+     "residual_won": null,
+     "residual_pct": null,
+     "bal_both": false,
+     "flows_matched": 0,
+     "unmatched_codes": [],
+     "note_title": "",
+     "has_bs_crosscheck": true,
+     "bs_present": false,
+     "mismatch": null,
+     "off_axis_codes": [],
+     "fake_closure": false,
+     "gate_ok": true
+    }
+   }
+  },
+  {
+   "name": "펄어비스",
+   "tier": "small",
+   "status": "measured",
+   "items": {
+    "intangible": {
+     "closed": false,
+     "label": "판정 유보",
+     "residual_won": 59000,
+     "residual_pct": 0.0,
+     "bal_both": true,
+     "flows_matched": 5,
+     "unmatched_codes": [],
+     "note_title": "18. 무형자산 (연결)",
+     "has_bs_crosscheck": true,
+     "bs_present": true,
+     "mismatch": null,
+     "off_axis_codes": [],
+     "fake_closure": false,
+     "gate_ok": true
+    },
+    "provisions": {
+     "closed": true,
+     "label": "정상",
+     "residual_won": 0,
+     "residual_pct": 0.0,
+     "bal_both": true,
+     "flows_matched": 4,
+     "unmatched_codes": [],
+     "note_title": "23. 충당부채 (연결)",
+     "has_bs_crosscheck": false,
+     "bs_present": false,
+     "mismatch": null,
+     "off_axis_codes": [],
+     "fake_closure": false,
+     "gate_ok": true
+    },
+    "investment_property": {
+     "closed": true,
+     "label": "정상",
+     "residual_won": 0,
+     "residual_pct": 0.0,
+     "bal_both": true,
+     "flows_matched": 3,
+     "unmatched_codes": [],
+     "note_title": "19. 투자부동산 (연결)",
+     "has_bs_crosscheck": true,
+     "bs_present": true,
+     "mismatch": null,
+     "off_axis_codes": [],
+     "fake_closure": false,
+     "gate_ok": true
+    }
+   }
+  },
+  {
+   "name": "스튜디오드래곤",
+   "tier": "small",
+   "status": "measured",
+   "items": {
+    "intangible": {
+     "closed": true,
+     "label": "정상",
+     "residual_won": 0,
+     "residual_pct": 0.0,
+     "bal_both": true,
+     "flows_matched": 7,
+     "unmatched_codes": [],
+     "note_title": "14. 무형자산 (연결)",
+     "has_bs_crosscheck": true,
+     "bs_present": true,
+     "mismatch": null,
+     "off_axis_codes": [],
+     "fake_closure": false,
+     "gate_ok": true
+    },
+    "provisions": {
+     "closed": false,
+     "label": "판정 유보",
+     "residual_won": -11984000,
+     "residual_pct": 1.747,
+     "bal_both": true,
+     "flows_matched": 2,
+     "unmatched_codes": [],
+     "note_title": "18. 계약부채 및 충당부채 (연결)",
+     "has_bs_crosscheck": false,
+     "bs_present": false,
+     "mismatch": null,
+     "off_axis_codes": [],
+     "fake_closure": false,
+     "gate_ok": true
+    },
+    "investment_property": {
+     "closed": false,
+     "label": "판정 유보",
+     "residual_won": null,
+     "residual_pct": null,
+     "bal_both": false,
+     "flows_matched": 0,
+     "unmatched_codes": [],
+     "note_title": "",
+     "has_bs_crosscheck": true,
+     "bs_present": false,
+     "mismatch": null,
+     "off_axis_codes": [],
+     "fake_closure": false,
+     "gate_ok": true
+    }
+   }
+  },
+  {
+   "name": "리노공업",
+   "tier": "small",
+   "status": "empty"
+  },
+  {
+   "name": "클래시스",
+   "tier": "small",
+   "status": "measured",
+   "items": {
+    "intangible": {
+     "closed": true,
+     "label": "정상",
+     "residual_won": 0,
+     "residual_pct": 0.0,
+     "bal_both": true,
+     "flows_matched": 6,
+     "unmatched_codes": [
+      "ifrs-full_ResearchAndDevelopmentExpense"
+     ],
+     "note_title": "13. 무형자산 (연결)",
+     "has_bs_crosscheck": true,
+     "bs_present": true,
+     "mismatch": null,
+     "off_axis_codes": [],
+     "fake_closure": false,
+     "gate_ok": true
+    },
+    "provisions": {
+     "closed": true,
+     "label": "정상",
+     "residual_won": 0,
+     "residual_pct": 0.0,
+     "bal_both": true,
+     "flows_matched": 4,
+     "unmatched_codes": [],
+     "note_title": "18. 충당부채 (연결)",
+     "has_bs_crosscheck": false,
+     "bs_present": false,
+     "mismatch": null,
+     "off_axis_codes": [],
+     "fake_closure": false,
+     "gate_ok": true
+    },
+    "investment_property": {
+     "closed": true,
+     "label": "정상",
+     "residual_won": 0,
+     "residual_pct": 0.0,
+     "bal_both": true,
+     "flows_matched": 2,
+     "unmatched_codes": [],
+     "note_title": "12. 투자부동산 (연결)",
+     "has_bs_crosscheck": true,
+     "bs_present": true,
+     "mismatch": null,
+     "off_axis_codes": [],
+     "fake_closure": false,
+     "gate_ok": true
+    }
+   }
+  },
+  {
+   "name": "솔브레인",
+   "tier": "small",
+   "status": "measured",
+   "items": {
+    "intangible": {
+     "closed": false,
+     "label": "판정 유보",
+     "residual_won": 1000,
+     "residual_pct": 0.0,
+     "bal_both": true,
+     "flows_matched": 6,
+     "unmatched_codes": [],
+     "note_title": "16. 무형자산 (연결)",
+     "has_bs_crosscheck": true,
+     "bs_present": true,
+     "mismatch": null,
+     "off_axis_codes": [],
+     "fake_closure": false,
+     "gate_ok": true
+    },
+    "provisions": {
+     "closed": false,
+     "label": "판정 유보",
+     "residual_won": null,
+     "residual_pct": null,
+     "bal_both": false,
+     "flows_matched": 0,
+     "unmatched_codes": [],
+     "note_title": "",
+     "has_bs_crosscheck": false,
+     "bs_present": false,
+     "mismatch": null,
+     "off_axis_codes": [],
+     "fake_closure": false,
+     "gate_ok": true
+    },
+    "investment_property": {
+     "closed": true,
+     "label": "정상",
+     "residual_won": 0,
+     "residual_pct": 0.0,
+     "bal_both": true,
+     "flows_matched": 3,
+     "unmatched_codes": [],
+     "note_title": "15. 투자부동산 (연결)",
+     "has_bs_crosscheck": true,
+     "bs_present": true,
+     "mismatch": null,
+     "off_axis_codes": [],
+     "fake_closure": false,
+     "gate_ok": true
+    }
+   }
+  },
+  {
+   "name": "파라다이스",
+   "tier": "small",
+   "status": "measured",
+   "items": {
+    "intangible": {
+     "closed": true,
+     "label": "정상",
+     "residual_won": 0,
+     "residual_pct": 0.0,
+     "bal_both": true,
+     "flows_matched": 6,
+     "unmatched_codes": [],
+     "note_title": "12. 무형자산 (연결)",
+     "has_bs_crosscheck": true,
+     "bs_present": false,
+     "mismatch": null,
+     "off_axis_codes": [],
+     "fake_closure": false,
+     "gate_ok": true
+    },
+    "provisions": {
+     "closed": false,
+     "label": "판정 유보",
+     "residual_won": null,
+     "residual_pct": null,
+     "bal_both": false,
+     "flows_matched": 0,
+     "unmatched_codes": [],
+     "note_title": "",
+     "has_bs_crosscheck": false,
+     "bs_present": false,
+     "mismatch": null,
+     "off_axis_codes": [],
+     "fake_closure": false,
+     "gate_ok": true
+    },
+    "investment_property": {
+     "closed": false,
+     "label": "판정 유보",
+     "residual_won": -9888729000,
+     "residual_pct": 9.1855,
+     "bal_both": true,
+     "flows_matched": 2,
+     "unmatched_codes": [],
+     "note_title": "9. 투자부동산 (연결)",
+     "has_bs_crosscheck": true,
+     "bs_present": true,
+     "mismatch": null,
+     "off_axis_codes": [],
+     "fake_closure": false,
+     "gate_ok": true
+    }
+   }
+  },
+  {
+   "name": "콜마비앤에이치",
+   "tier": "small",
+   "status": "measured",
+   "items": {
+    "intangible": {
+     "closed": true,
+     "label": "정상",
+     "residual_won": 0,
+     "residual_pct": 0.0,
+     "bal_both": true,
+     "flows_matched": 6,
+     "unmatched_codes": [],
+     "note_title": "15. 무형자산 (연결)",
+     "has_bs_crosscheck": true,
+     "bs_present": true,
+     "mismatch": null,
+     "off_axis_codes": [],
+     "fake_closure": false,
+     "gate_ok": true
+    },
+    "provisions": {
+     "closed": true,
+     "label": "정상",
+     "residual_won": 0,
+     "residual_pct": 0.0,
+     "bal_both": true,
+     "flows_matched": 2,
+     "unmatched_codes": [],
+     "note_title": "24. 충당부채 (연결)",
+     "has_bs_crosscheck": false,
+     "bs_present": false,
+     "mismatch": null,
+     "off_axis_codes": [],
+     "fake_closure": false,
+     "gate_ok": true
+    },
+    "investment_property": {
+     "closed": true,
+     "label": "정상",
+     "residual_won": 0,
+     "residual_pct": 0.0,
+     "bal_both": true,
+     "flows_matched": 4,
+     "unmatched_codes": [],
+     "note_title": "14. 투자부동산 (연결)",
+     "has_bs_crosscheck": true,
+     "bs_present": true,
+     "mismatch": null,
+     "off_axis_codes": [],
+     "fake_closure": false,
+     "gate_ok": true
+    }
+   }
+  },
+  {
+   "name": "하나마이크론",
+   "tier": "small",
+   "status": "measured",
+   "items": {
+    "intangible": {
+     "closed": true,
+     "label": "정상",
+     "residual_won": 0,
+     "residual_pct": 0.0,
+     "bal_both": true,
+     "flows_matched": 6,
+     "unmatched_codes": [],
+     "note_title": "15. 무형자산 (연결)",
+     "has_bs_crosscheck": true,
+     "bs_present": true,
+     "mismatch": null,
+     "off_axis_codes": [],
+     "fake_closure": false,
+     "gate_ok": true
+    },
+    "provisions": {
+     "closed": false,
+     "label": "판정 유보",
+     "residual_won": null,
+     "residual_pct": null,
+     "bal_both": false,
+     "flows_matched": 0,
+     "unmatched_codes": [],
+     "note_title": "",
+     "has_bs_crosscheck": false,
+     "bs_present": false,
+     "mismatch": null,
+     "off_axis_codes": [],
+     "fake_closure": false,
+     "gate_ok": true
+    },
+    "investment_property": {
+     "closed": false,
+     "label": "판정 유보",
+     "residual_won": -2433090000,
+     "residual_pct": 1.1257,
+     "bal_both": true,
+     "flows_matched": 0,
+     "unmatched_codes": [],
+     "note_title": "40. 공정가치측정 (연결)",
+     "has_bs_crosscheck": true,
+     "bs_present": true,
+     "mismatch": null,
+     "off_axis_codes": [],
+     "fake_closure": false,
+     "gate_ok": true
+    }
+   }
+  },
+  {
+   "name": "원익IPS",
+   "tier": "small",
+   "status": "measured",
+   "items": {
+    "intangible": {
+     "closed": false,
+     "label": "판정 유보",
+     "residual_won": null,
+     "residual_pct": null,
+     "bal_both": false,
+     "flows_matched": 0,
+     "unmatched_codes": [],
+     "note_title": "",
+     "has_bs_crosscheck": true,
+     "bs_present": true,
+     "mismatch": null,
+     "off_axis_codes": [],
+     "fake_closure": false,
+     "gate_ok": true
+    },
+    "provisions": {
+     "closed": true,
+     "label": "정상",
+     "residual_won": 0,
+     "residual_pct": 0.0,
+     "bal_both": true,
+     "flows_matched": 3,
+     "unmatched_codes": [],
+     "note_title": "23. 품질보증충당부채 (연결)",
+     "has_bs_crosscheck": false,
+     "bs_present": false,
+     "mismatch": null,
+     "off_axis_codes": [],
+     "fake_closure": false,
+     "gate_ok": true
+    },
+    "investment_property": {
+     "closed": true,
+     "label": "정상",
+     "residual_won": 0,
+     "residual_pct": 0.0,
+     "bal_both": true,
+     "flows_matched": 3,
+     "unmatched_codes": [],
+     "note_title": "16. 투자부동산 (연결)",
+     "has_bs_crosscheck": true,
+     "bs_present": true,
+     "mismatch": null,
+     "off_axis_codes": [],
+     "fake_closure": false,
+     "gate_ok": true
+    }
+   }
+  },
+  {
+   "name": "한화솔루션",
+   "tier": "large",
+   "status": "measured",
+   "items": {
+    "intangible": {
+     "closed": false,
+     "label": "판정 유보",
+     "residual_won": 7675000000,
+     "residual_pct": 0.4157,
+     "bal_both": true,
+     "flows_matched": 7,
+     "unmatched_codes": [],
+     "note_title": "15. 무형자산 (연결)",
+     "has_bs_crosscheck": true,
+     "bs_present": true,
+     "mismatch": null,
+     "off_axis_codes": [],
+     "fake_closure": false,
+     "gate_ok": true
+    },
+    "provisions": {
+     "closed": true,
+     "label": "정상",
+     "residual_won": 0,
+     "residual_pct": 0.0,
+     "bal_both": true,
+     "flows_matched": 5,
+     "unmatched_codes": [],
+     "note_title": "22. 기타충당부채, 우발부채 및 우발자산에 대한 주석 (연결)",
+     "has_bs_crosscheck": false,
+     "bs_present": false,
+     "mismatch": null,
+     "off_axis_codes": [],
+     "fake_closure": false,
+     "gate_ok": true
+    },
+    "investment_property": {
+     "closed": false,
+     "label": "판정 유보",
+     "residual_won": 26630000000,
+     "residual_pct": 16.4071,
+     "bal_both": true,
+     "flows_matched": 4,
+     "unmatched_codes": [],
+     "note_title": "13. 투자부동산 (연결)",
+     "has_bs_crosscheck": true,
+     "bs_present": true,
+     "mismatch": null,
+     "off_axis_codes": [],
+     "fake_closure": false,
+     "gate_ok": true
+    }
+   }
+  },
+  {
+   "name": "롯데지주",
+   "tier": "large",
+   "status": "measured",
+   "items": {
+    "intangible": {
+     "closed": true,
+     "label": "정상",
+     "residual_won": 0,
+     "residual_pct": 0.0,
+     "bal_both": true,
+     "flows_matched": 7,
+     "unmatched_codes": [],
+     "note_title": "14. 무형자산 (연결)",
+     "has_bs_crosscheck": true,
+     "bs_present": true,
+     "mismatch": null,
+     "off_axis_codes": [],
+     "fake_closure": false,
+     "gate_ok": true
+    },
+    "provisions": {
+     "closed": false,
+     "label": "판정 유보",
+     "residual_won": 24612000000,
+     "residual_pct": 76.3921,
+     "bal_both": true,
+     "flows_matched": 1,
+     "unmatched_codes": [],
+     "note_title": "19. 충당부채 (연결)",
+     "has_bs_crosscheck": false,
+     "bs_present": false,
+     "mismatch": null,
+     "off_axis_codes": [],
+     "fake_closure": false,
+     "gate_ok": true
+    },
+    "investment_property": {
+     "closed": true,
+     "label": "정상",
+     "residual_won": 0,
+     "residual_pct": 0.0,
+     "bal_both": true,
+     "flows_matched": 4,
+     "unmatched_codes": [],
+     "note_title": "15. 투자부동산 (연결)",
+     "has_bs_crosscheck": true,
+     "bs_present": true,
+     "mismatch": null,
+     "off_axis_codes": [],
+     "fake_closure": false,
+     "gate_ok": true
+    }
+   }
+  },
+  {
+   "name": "대상",
+   "tier": "mid",
+   "status": "measured",
+   "items": {
+    "intangible": {
+     "closed": false,
+     "label": "판정 유보",
+     "residual_won": -18550000000,
+     "residual_pct": 11.3746,
+     "bal_both": true,
+     "flows_matched": 6,
+     "unmatched_codes": [
+      "ifrs-full_IncreaseDecreaseInIntangibleAssetsAndGoodwill"
+     ],
+     "note_title": "13. 무형자산 (연결)",
+     "has_bs_crosscheck": true,
+     "bs_present": true,
+     "mismatch": null,
+     "off_axis_codes": [],
+     "fake_closure": false,
+     "gate_ok": true
+    },
+    "provisions": {
+     "closed": false,
+     "label": "판정 유보",
+     "residual_won": null,
+     "residual_pct": null,
+     "bal_both": false,
+     "flows_matched": 0,
+     "unmatched_codes": [],
+     "note_title": "",
+     "has_bs_crosscheck": false,
+     "bs_present": false,
+     "mismatch": null,
+     "off_axis_codes": [],
+     "fake_closure": false,
+     "gate_ok": true
+    },
+    "investment_property": {
+     "closed": true,
+     "label": "정상",
+     "residual_won": 0,
+     "residual_pct": 0.0,
+     "bal_both": true,
+     "flows_matched": 4,
+     "unmatched_codes": [],
+     "note_title": "14. 투자부동산 (연결)",
+     "has_bs_crosscheck": true,
+     "bs_present": true,
+     "mismatch": null,
+     "off_axis_codes": [],
+     "fake_closure": false,
+     "gate_ok": true
+    }
+   }
+  },
+  {
+   "name": "현대백화점",
+   "tier": "mid",
+   "status": "measured",
+   "items": {
+    "intangible": {
+     "closed": true,
+     "label": "정상",
+     "residual_won": 0,
+     "residual_pct": 0.0,
+     "bal_both": true,
+     "flows_matched": 6,
+     "unmatched_codes": [],
+     "note_title": "14. 무형자산 (연결)",
+     "has_bs_crosscheck": true,
+     "bs_present": false,
+     "mismatch": null,
+     "off_axis_codes": [],
+     "fake_closure": false,
+     "gate_ok": true
+    },
+    "provisions": {
+     "closed": false,
+     "label": "판정 유보",
+     "residual_won": null,
+     "residual_pct": null,
+     "bal_both": false,
+     "flows_matched": 0,
+     "unmatched_codes": [],
+     "note_title": "",
+     "has_bs_crosscheck": false,
+     "bs_present": false,
+     "mismatch": null,
+     "off_axis_codes": [],
+     "fake_closure": false,
+     "gate_ok": true
+    },
+    "investment_property": {
+     "closed": true,
+     "label": "정상",
+     "residual_won": 0,
+     "residual_pct": 0.0,
+     "bal_both": true,
+     "flows_matched": 3,
+     "unmatched_codes": [],
+     "note_title": "15. 투자부동산 (연결)",
+     "has_bs_crosscheck": true,
+     "bs_present": true,
+     "mismatch": null,
+     "off_axis_codes": [],
+     "fake_closure": false,
+     "gate_ok": true
+    }
+   }
+  },
+  {
+   "name": "LS",
+   "tier": "mid",
+   "status": "measured",
+   "items": {
+    "intangible": {
+     "closed": false,
+     "label": "판정 유보",
+     "residual_won": -2266000000,
+     "residual_pct": 0.235,
+     "bal_both": true,
+     "flows_matched": 8,
+     "unmatched_codes": [],
+     "note_title": "12. 무형자산 (연결)",
+     "has_bs_crosscheck": true,
+     "bs_present": true,
+     "mismatch": null,
+     "off_axis_codes": [],
+     "fake_closure": false,
+     "gate_ok": true
+    },
+    "provisions": {
+     "closed": true,
+     "label": "정상",
+     "residual_won": 0,
+     "residual_pct": 0.0,
+     "bal_both": true,
+     "flows_matched": 5,
+     "unmatched_codes": [],
+     "note_title": "17. 충당부채 (연결)",
+     "has_bs_crosscheck": false,
+     "bs_present": false,
+     "mismatch": null,
+     "off_axis_codes": [],
+     "fake_closure": false,
+     "gate_ok": true
+    },
+    "investment_property": {
+     "closed": true,
+     "label": "정상",
+     "residual_won": 0,
+     "residual_pct": 0.0,
+     "bal_both": true,
+     "flows_matched": 4,
+     "unmatched_codes": [],
+     "note_title": "11. 투자부동산 (연결)",
+     "has_bs_crosscheck": true,
+     "bs_present": true,
+     "mismatch": null,
+     "off_axis_codes": [],
+     "fake_closure": false,
+     "gate_ok": true
+    }
+   }
+  },
+  {
+   "name": "SK네트웍스",
+   "tier": "mid",
+   "status": "measured",
+   "items": {
+    "intangible": {
+     "closed": false,
+     "label": "판정 유보",
+     "residual_won": null,
+     "residual_pct": null,
+     "bal_both": false,
+     "flows_matched": 0,
+     "unmatched_codes": [],
+     "note_title": "",
+     "has_bs_crosscheck": true,
+     "bs_present": true,
+     "mismatch": null,
+     "off_axis_codes": [],
+     "fake_closure": false,
+     "gate_ok": true
+    },
+    "provisions": {
+     "closed": false,
+     "label": "판정 유보",
+     "residual_won": 137000000,
+     "residual_pct": 0.6375,
+     "bal_both": true,
+     "flows_matched": 3,
+     "unmatched_codes": [],
+     "note_title": "20. 충당부채 (연결)",
+     "has_bs_crosscheck": false,
+     "bs_present": false,
+     "mismatch": null,
+     "off_axis_codes": [],
+     "fake_closure": false,
+     "gate_ok": true
+    },
+    "investment_property": {
+     "closed": false,
+     "label": "판정 유보",
+     "residual_won": -80541000000,
+     "residual_pct": 62.6729,
+     "bal_both": true,
+     "flows_matched": 1,
+     "unmatched_codes": [],
+     "note_title": "14. 투자부동산 (연결)",
+     "has_bs_crosscheck": true,
+     "bs_present": true,
+     "mismatch": null,
+     "off_axis_codes": [],
+     "fake_closure": false,
+     "gate_ok": true
+    }
+   }
+  },
+  {
+   "name": "CJ대한통운",
+   "tier": "mid",
+   "status": "measured",
+   "items": {
+    "intangible": {
+     "closed": true,
+     "label": "정상",
+     "residual_won": 0,
+     "residual_pct": 0.0,
+     "bal_both": true,
+     "flows_matched": 4,
+     "unmatched_codes": [],
+     "note_title": "18. 무형자산 (연결)",
+     "has_bs_crosscheck": true,
+     "bs_present": true,
+     "mismatch": null,
+     "off_axis_codes": [],
+     "fake_closure": false,
+     "gate_ok": true
+    },
+    "provisions": {
+     "closed": false,
+     "label": "판정 유보",
+     "residual_won": 4338442000,
+     "residual_pct": 14.4022,
+     "bal_both": true,
+     "flows_matched": 2,
+     "unmatched_codes": [],
+     "note_title": "22. 기타부채 (연결)",
+     "has_bs_crosscheck": false,
+     "bs_present": false,
+     "mismatch": null,
+     "off_axis_codes": [],
+     "fake_closure": false,
+     "gate_ok": true
+    },
+    "investment_property": {
+     "closed": true,
+     "label": "정상",
+     "residual_won": 0,
+     "residual_pct": 0.0,
+     "bal_both": true,
+     "flows_matched": 1,
+     "unmatched_codes": [],
+     "note_title": "17. 투자부동산 (연결)",
+     "has_bs_crosscheck": true,
+     "bs_present": true,
+     "mismatch": null,
+     "off_axis_codes": [],
+     "fake_closure": false,
+     "gate_ok": true
+    }
+   }
+  },
+  {
+   "name": "두산",
+   "tier": "mid",
+   "status": "measured",
+   "items": {
+    "intangible": {
+     "closed": true,
+     "label": "정상",
+     "residual_won": 0,
+     "residual_pct": 0.0,
+     "bal_both": true,
+     "flows_matched": 9,
+     "unmatched_codes": [],
+     "note_title": "13. 무형자산 (연결)",
+     "has_bs_crosscheck": true,
+     "bs_present": true,
+     "mismatch": null,
+     "off_axis_codes": [],
+     "fake_closure": false,
+     "gate_ok": true
+    },
+    "provisions": {
+     "closed": false,
+     "label": "판정 유보",
+     "residual_won": -360004000000,
+     "residual_pct": 51.174,
+     "bal_both": true,
+     "flows_matched": 2,
+     "unmatched_codes": [],
+     "note_title": "18. 충당부채 (연결)",
+     "has_bs_crosscheck": false,
+     "bs_present": false,
+     "mismatch": null,
+     "off_axis_codes": [],
+     "fake_closure": false,
+     "gate_ok": true
+    },
+    "investment_property": {
+     "closed": true,
+     "label": "정상",
+     "residual_won": 0,
+     "residual_pct": 0.0,
+     "bal_both": true,
+     "flows_matched": 5,
+     "unmatched_codes": [],
+     "note_title": "14. 투자부동산 (연결)",
+     "has_bs_crosscheck": true,
+     "bs_present": true,
+     "mismatch": null,
+     "off_axis_codes": [],
+     "fake_closure": false,
+     "gate_ok": true
+    }
+   }
+  },
+  {
+   "name": "세아베스틸지주",
+   "tier": "small",
+   "status": "measured",
+   "items": {
+    "intangible": {
+     "closed": false,
+     "label": "판정 유보",
+     "residual_won": 3400455686,
+     "residual_pct": 8.9552,
+     "bal_both": true,
+     "flows_matched": 5,
+     "unmatched_codes": [],
+     "note_title": "10. 무형자산 (연결)",
+     "has_bs_crosscheck": true,
+     "bs_present": true,
+     "mismatch": null,
+     "off_axis_codes": [],
+     "fake_closure": false,
+     "gate_ok": true
+    },
+    "provisions": {
+     "closed": true,
+     "label": "정상",
+     "residual_won": 0,
+     "residual_pct": 0.0,
+     "bal_both": true,
+     "flows_matched": 4,
+     "unmatched_codes": [],
+     "note_title": "17. 충당부채 (연결)",
+     "has_bs_crosscheck": false,
+     "bs_present": false,
+     "mismatch": null,
+     "off_axis_codes": [],
+     "fake_closure": false,
+     "gate_ok": true
+    },
+    "investment_property": {
+     "closed": true,
+     "label": "정상",
+     "residual_won": 0,
+     "residual_pct": 0.0,
+     "bal_both": true,
+     "flows_matched": 5,
+     "unmatched_codes": [],
+     "note_title": "9. 투자부동산 (연결)",
+     "has_bs_crosscheck": true,
+     "bs_present": true,
+     "mismatch": null,
+     "off_axis_codes": [],
+     "fake_closure": false,
+     "gate_ok": true
+    }
+   }
+  },
+  {
+   "name": "한온시스템",
+   "tier": "mid",
+   "status": "measured",
+   "items": {
+    "intangible": {
+     "closed": true,
+     "label": "정상",
+     "residual_won": 0,
+     "residual_pct": 0.0,
+     "bal_both": true,
+     "flows_matched": 7,
+     "unmatched_codes": [],
+     "note_title": "15. 무형자산 (연결)",
+     "has_bs_crosscheck": true,
+     "bs_present": true,
+     "mismatch": null,
+     "off_axis_codes": [],
+     "fake_closure": false,
+     "gate_ok": true
+    },
+    "provisions": {
+     "closed": false,
+     "label": "판정 유보",
+     "residual_won": -874969000,
+     "residual_pct": 0.9583,
+     "bal_both": true,
+     "flows_matched": 4,
+     "unmatched_codes": [],
+     "note_title": "20. 충당부채 (연결)",
+     "has_bs_crosscheck": false,
+     "bs_present": false,
+     "mismatch": null,
+     "off_axis_codes": [],
+     "fake_closure": false,
+     "gate_ok": true
+    },
+    "investment_property": {
+     "closed": false,
+     "label": "판정 유보",
+     "residual_won": null,
+     "residual_pct": null,
+     "bal_both": false,
+     "flows_matched": 0,
+     "unmatched_codes": [],
+     "note_title": "",
+     "has_bs_crosscheck": true,
+     "bs_present": false,
+     "mismatch": null,
+     "off_axis_codes": [],
+     "fake_closure": false,
+     "gate_ok": true
+    }
+   }
+  },
+  {
+   "name": "롯데쇼핑",
+   "tier": "mid",
+   "status": "measured",
+   "items": {
+    "intangible": {
+     "closed": true,
+     "label": "정상",
+     "residual_won": 0,
+     "residual_pct": 0.0,
+     "bal_both": true,
+     "flows_matched": 5,
+     "unmatched_codes": [],
+     "note_title": "15. 영업권 및 무형자산 (연결)",
+     "has_bs_crosscheck": true,
+     "bs_present": false,
+     "mismatch": null,
+     "off_axis_codes": [],
+     "fake_closure": false,
+     "gate_ok": true
+    },
+    "provisions": {
+     "closed": false,
+     "label": "판정 유보",
+     "residual_won": -37815357000,
+     "residual_pct": 18.2603,
+     "bal_both": true,
+     "flows_matched": 0,
+     "unmatched_codes": [],
+     "note_title": "19. 충당부채 (연결)",
+     "has_bs_crosscheck": false,
+     "bs_present": false,
+     "mismatch": null,
+     "off_axis_codes": [],
+     "fake_closure": false,
+     "gate_ok": true
+    },
+    "investment_property": {
+     "closed": true,
+     "label": "정상",
+     "residual_won": 0,
+     "residual_pct": 0.0,
+     "bal_both": true,
+     "flows_matched": 3,
+     "unmatched_codes": [],
+     "note_title": "14. 투자부동산 (연결)",
+     "has_bs_crosscheck": true,
+     "bs_present": true,
+     "mismatch": null,
+     "off_axis_codes": [],
+     "fake_closure": false,
+     "gate_ok": true
+    }
+   }
+  },
+  {
+   "name": "이마트",
+   "tier": "mid",
+   "status": "measured",
+   "items": {
+    "intangible": {
+     "closed": false,
+     "label": "판정 유보",
+     "residual_won": 2000000,
+     "residual_pct": 0.0001,
+     "bal_both": true,
+     "flows_matched": 8,
+     "unmatched_codes": [],
+     "note_title": "주석 - 13. 무형자산 및 영업권 - 연결 (연결)",
+     "has_bs_crosscheck": true,
+     "bs_present": true,
+     "mismatch": null,
+     "off_axis_codes": [],
+     "fake_closure": false,
+     "gate_ok": true
+    },
+    "provisions": {
+     "closed": false,
+     "label": "판정 유보",
+     "residual_won": null,
+     "residual_pct": null,
+     "bal_both": false,
+     "flows_matched": 0,
+     "unmatched_codes": [],
+     "note_title": "",
+     "has_bs_crosscheck": false,
+     "bs_present": false,
+     "mismatch": null,
+     "off_axis_codes": [],
+     "fake_closure": false,
+     "gate_ok": true
+    },
+    "investment_property": {
+     "closed": false,
+     "label": "판정 유보",
+     "residual_won": 315313000000,
+     "residual_pct": 20.9478,
+     "bal_both": true,
+     "flows_matched": 2,
+     "unmatched_codes": [],
+     "note_title": "주석 - 12. 유형자산 및 투자부동산 - 연결 (연결)",
+     "has_bs_crosscheck": true,
+     "bs_present": true,
+     "mismatch": null,
+     "off_axis_codes": [],
+     "fake_closure": false,
+     "gate_ok": true
+    }
+   }
+  },
+  {
+   "name": "신세계",
+   "tier": "mid",
+   "status": "measured",
+   "items": {
+    "intangible": {
+     "closed": true,
+     "label": "정상",
+     "residual_won": 0,
+     "residual_pct": 0.0,
+     "bal_both": true,
+     "flows_matched": 7,
+     "unmatched_codes": [],
+     "note_title": "16_1. 무형자산 - 연결 (연결)",
+     "has_bs_crosscheck": true,
+     "bs_present": true,
+     "mismatch": null,
+     "off_axis_codes": [],
+     "fake_closure": false,
+     "gate_ok": true
+    },
+    "provisions": {
+     "closed": true,
+     "label": "정상",
+     "residual_won": 0,
+     "residual_pct": 0.0,
+     "bal_both": true,
+     "flows_matched": 3,
+     "unmatched_codes": [],
+     "note_title": "25. 충당부채 - 연결 (연결)",
+     "has_bs_crosscheck": false,
+     "bs_present": false,
+     "mismatch": null,
+     "off_axis_codes": [],
+     "fake_closure": false,
+     "gate_ok": true
+    },
+    "investment_property": {
+     "closed": false,
+     "label": "판정 유보",
+     "residual_won": -1000000,
+     "residual_pct": 0.0001,
+     "bal_both": true,
+     "flows_matched": 4,
+     "unmatched_codes": [],
+     "note_title": "14. 투자부동산 - 연결 (연결)",
+     "has_bs_crosscheck": true,
+     "bs_present": true,
+     "mismatch": null,
+     "off_axis_codes": [],
+     "fake_closure": false,
+     "gate_ok": true
+    }
+   }
+  },
+  {
+   "name": "GS건설",
+   "tier": "mid",
+   "status": "measured",
+   "items": {
+    "intangible": {
+     "closed": false,
+     "label": "판정 유보",
+     "residual_won": 30694000000,
+     "residual_pct": 2.5776,
+     "bal_both": true,
+     "flows_matched": 6,
+     "unmatched_codes": [
+      "ifrs-full_AmortisationExpense"
+     ],
+     "note_title": "18. 무형자산 (연결)",
+     "has_bs_crosscheck": true,
+     "bs_present": false,
+     "mismatch": null,
+     "off_axis_codes": [],
+     "fake_closure": false,
+     "gate_ok": true
+    },
+    "provisions": {
+     "closed": true,
+     "label": "정상",
+     "residual_won": 0,
+     "residual_pct": 0.0,
+     "bal_both": true,
+     "flows_matched": 4,
+     "unmatched_codes": [],
+     "note_title": "25. 충당부채 (연결)",
+     "has_bs_crosscheck": false,
+     "bs_present": false,
+     "mismatch": null,
+     "off_axis_codes": [],
+     "fake_closure": false,
+     "gate_ok": true
+    },
+    "investment_property": {
+     "closed": false,
+     "label": "판정 유보",
+     "residual_won": -6856000000,
+     "residual_pct": 0.4396,
+     "bal_both": true,
+     "flows_matched": 5,
+     "unmatched_codes": [
+      "entity00120030_ExchangeDifferencesOfDisclosureOfChangesInInvestmentPropertyLineItemsOfDisclosureOfChangesInInvestmentPropertyTableOfItems"
+     ],
+     "note_title": "19. 투자부동산 (연결)",
+     "has_bs_crosscheck": true,
+     "bs_present": true,
+     "mismatch": null,
+     "off_axis_codes": [],
+     "fake_closure": false,
+     "gate_ok": true
+    }
+   }
+  },
+  {
+   "name": "대우건설",
+   "tier": "mid",
+   "status": "measured",
+   "items": {
+    "intangible": {
+     "closed": false,
+     "label": "판정 유보",
+     "residual_won": -1773000000,
+     "residual_pct": 2.7503,
+     "bal_both": true,
+     "flows_matched": 1,
+     "unmatched_codes": [],
+     "note_title": "16. 무형자산의 변동내역 (연결)",
+     "has_bs_crosscheck": true,
+     "bs_present": true,
+     "mismatch": null,
+     "off_axis_codes": [],
+     "fake_closure": false,
+     "gate_ok": true
+    },
+    "provisions": {
+     "closed": false,
+     "label": "판정 유보",
+     "residual_won": 167912000000,
+     "residual_pct": 20.6367,
+     "bal_both": true,
+     "flows_matched": 2,
+     "unmatched_codes": [],
+     "note_title": "22. 충당부채 (연결)",
+     "has_bs_crosscheck": false,
+     "bs_present": false,
+     "mismatch": null,
+     "off_axis_codes": [],
+     "fake_closure": false,
+     "gate_ok": true
+    },
+    "investment_property": {
+     "closed": false,
+     "label": "판정 유보",
+     "residual_won": 122570000000,
+     "residual_pct": 72.328,
+     "bal_both": true,
+     "flows_matched": 4,
+     "unmatched_codes": [],
+     "note_title": "17. 투자부동산 (연결)",
+     "has_bs_crosscheck": true,
+     "bs_present": true,
+     "mismatch": null,
+     "off_axis_codes": [],
+     "fake_closure": false,
+     "gate_ok": true
+    }
+   }
+  },
+  {
+   "name": "DL이앤씨",
+   "tier": "mid",
+   "status": "measured",
+   "items": {
+    "intangible": {
+     "closed": false,
+     "label": "판정 유보",
+     "residual_won": null,
+     "residual_pct": null,
+     "bal_both": false,
+     "flows_matched": 0,
+     "unmatched_codes": [],
+     "note_title": "",
+     "has_bs_crosscheck": true,
+     "bs_present": true,
+     "mismatch": null,
+     "off_axis_codes": [],
+     "fake_closure": false,
+     "gate_ok": true
+    },
+    "provisions": {
+     "closed": true,
+     "label": "정상",
+     "residual_won": 0,
+     "residual_pct": 0.0,
+     "bal_both": true,
+     "flows_matched": 4,
+     "unmatched_codes": [],
+     "note_title": "24. 충당부채 (연결)",
+     "has_bs_crosscheck": false,
+     "bs_present": false,
+     "mismatch": null,
+     "off_axis_codes": [],
+     "fake_closure": false,
+     "gate_ok": true
+    },
+    "investment_property": {
+     "closed": false,
+     "label": "판정 유보",
+     "residual_won": 1000000,
+     "residual_pct": 0.0002,
+     "bal_both": true,
+     "flows_matched": 4,
+     "unmatched_codes": [],
+     "note_title": "16. 투자부동산 (연결)",
+     "has_bs_crosscheck": true,
+     "bs_present": true,
+     "mismatch": null,
+     "off_axis_codes": [],
+     "fake_closure": false,
+     "gate_ok": true
+    }
+   }
+  },
+  {
+   "name": "IPARK현대산업개발",
+   "tier": "small",
+   "status": "measured",
+   "items": {
+    "intangible": {
+     "closed": false,
+     "label": "판정 유보",
+     "residual_won": null,
+     "residual_pct": null,
+     "bal_both": false,
+     "flows_matched": 0,
+     "unmatched_codes": [],
+     "note_title": "",
+     "has_bs_crosscheck": true,
+     "bs_present": false,
+     "mismatch": null,
+     "off_axis_codes": [],
+     "fake_closure": false,
+     "gate_ok": true
+    },
+    "provisions": {
+     "closed": false,
+     "label": "판정 유보",
+     "residual_won": -137416000000,
+     "residual_pct": 26.3082,
+     "bal_both": true,
+     "flows_matched": 2,
+     "unmatched_codes": [],
+     "note_title": "19. 충당부채 (연결)",
+     "has_bs_crosscheck": false,
+     "bs_present": false,
+     "mismatch": null,
+     "off_axis_codes": [],
+     "fake_closure": false,
+     "gate_ok": true
+    },
+    "investment_property": {
+     "closed": true,
+     "label": "정상",
+     "residual_won": 0,
+     "residual_pct": 0.0,
+     "bal_both": true,
+     "flows_matched": 4,
+     "unmatched_codes": [],
+     "note_title": "14. 투자부동산 (연결)",
+     "has_bs_crosscheck": true,
+     "bs_present": true,
+     "mismatch": null,
+     "off_axis_codes": [],
+     "fake_closure": false,
+     "gate_ok": true
+    }
+   }
+  },
+  {
+   "name": "한화",
+   "tier": "large",
+   "status": "measured",
+   "items": {
+    "intangible": {
+     "closed": false,
+     "label": "판정 유보",
+     "residual_won": -1915000000,
+     "residual_pct": 0.0167,
+     "bal_both": true,
+     "flows_matched": 5,
+     "unmatched_codes": [],
+     "note_title": "16. 무형자산 (연결)",
+     "has_bs_crosscheck": true,
+     "bs_present": true,
+     "mismatch": null,
+     "off_axis_codes": [],
+     "fake_closure": false,
+     "gate_ok": true
+    },
+    "provisions": {
+     "closed": true,
+     "label": "정상",
+     "residual_won": 0,
+     "residual_pct": 0.0,
+     "bal_both": true,
+     "flows_matched": 4,
+     "unmatched_codes": [],
+     "note_title": "22. 기타충당부채, 우발부채 및 우발자산에 대한 주석 (연결)",
+     "has_bs_crosscheck": false,
+     "bs_present": false,
+     "mismatch": null,
+     "off_axis_codes": [],
+     "fake_closure": false,
+     "gate_ok": true
+    },
+    "investment_property": {
+     "closed": true,
+     "label": "정상",
+     "residual_won": 0,
+     "residual_pct": 0.0,
+     "bal_both": true,
+     "flows_matched": 4,
+     "unmatched_codes": [],
+     "note_title": "15. 투자부동산 (연결)",
+     "has_bs_crosscheck": true,
+     "bs_present": true,
+     "mismatch": null,
+     "off_axis_codes": [],
+     "fake_closure": false,
+     "gate_ok": true
+    }
+   }
+  },
+  {
+   "name": "CJ",
+   "tier": "mid",
+   "status": "measured",
+   "items": {
+    "intangible": {
+     "closed": false,
+     "label": "판정 유보",
+     "residual_won": -3995283000,
+     "residual_pct": 0.0508,
+     "bal_both": true,
+     "flows_matched": 9,
+     "unmatched_codes": [],
+     "note_title": "17-1. 무형자산 (연결)",
+     "has_bs_crosscheck": true,
+     "bs_present": true,
+     "mismatch": null,
+     "off_axis_codes": [],
+     "fake_closure": false,
+     "gate_ok": true
+    },
+    "provisions": {
+     "closed": false,
+     "label": "판정 유보",
+     "residual_won": 286957000,
+     "residual_pct": 0.0463,
+     "bal_both": true,
+     "flows_matched": 5,
+     "unmatched_codes": [],
+     "note_title": "25. 충당부채 (연결)",
+     "has_bs_crosscheck": false,
+     "bs_present": false,
+     "mismatch": null,
+     "off_axis_codes": [],
+     "fake_closure": false,
+     "gate_ok": true
+    },
+    "investment_property": {
+     "closed": false,
+     "label": "판정 유보",
+     "residual_won": 714468000,
+     "residual_pct": 0.1151,
+     "bal_both": true,
+     "flows_matched": 6,
+     "unmatched_codes": [],
+     "note_title": "18. 투자부동산 (연결)",
+     "has_bs_crosscheck": true,
+     "bs_present": true,
+     "mismatch": null,
+     "off_axis_codes": [],
+     "fake_closure": false,
+     "gate_ok": true
+    }
+   }
+  },
+  {
+   "name": "GS",
+   "tier": "large",
+   "status": "measured",
+   "items": {
+    "intangible": {
+     "closed": false,
+     "label": "판정 유보",
+     "residual_won": 10910000000,
+     "residual_pct": 0.565,
+     "bal_both": true,
+     "flows_matched": 7,
+     "unmatched_codes": [],
+     "note_title": "16. 무형자산 - 연결 (연결)",
+     "has_bs_crosscheck": true,
+     "bs_present": true,
+     "mismatch": null,
+     "off_axis_codes": [],
+     "fake_closure": false,
+     "gate_ok": true
+    },
+    "provisions": {
+     "closed": false,
+     "label": "판정 유보",
+     "residual_won": 8133000000,
+     "residual_pct": 2.9084,
+     "bal_both": true,
+     "flows_matched": 3,
+     "unmatched_codes": [],
+     "note_title": "25. 충당부채 - 연결 (연결)",
+     "has_bs_crosscheck": false,
+     "bs_present": false,
+     "mismatch": null,
+     "off_axis_codes": [],
+     "fake_closure": false,
+     "gate_ok": true
+    },
+    "investment_property": {
+     "closed": true,
+     "label": "정상",
+     "residual_won": 0,
+     "residual_pct": 0.0,
+     "bal_both": true,
+     "flows_matched": 6,
+     "unmatched_codes": [],
+     "note_title": "15. 투자부동산 - 연결 (연결)",
+     "has_bs_crosscheck": true,
+     "bs_present": true,
+     "mismatch": null,
+     "off_axis_codes": [],
+     "fake_closure": false,
+     "gate_ok": true
+    }
+   }
+  },
+  {
+   "name": "AK홀딩스",
+   "tier": "small",
+   "status": "measured",
+   "items": {
+    "intangible": {
+     "closed": false,
+     "label": "판정 유보",
+     "residual_won": 2959254000,
+     "residual_pct": 1.5911,
+     "bal_both": true,
+     "flows_matched": 6,
+     "unmatched_codes": [],
+     "note_title": "14. 무형자산 (연결)",
+     "has_bs_crosscheck": true,
+     "bs_present": true,
+     "mismatch": null,
+     "off_axis_codes": [],
+     "fake_closure": false,
+     "gate_ok": true
+    },
+    "provisions": {
+     "closed": false,
+     "label": "판정 유보",
+     "residual_won": 2513914000,
+     "residual_pct": 0.6623,
+     "bal_both": true,
+     "flows_matched": 3,
+     "unmatched_codes": [],
+     "note_title": "21. 충당부채 (연결)",
+     "has_bs_crosscheck": false,
+     "bs_present": false,
+     "mismatch": null,
+     "off_axis_codes": [],
+     "fake_closure": false,
+     "gate_ok": true
+    },
+    "investment_property": {
+     "closed": true,
+     "label": "정상",
+     "residual_won": 0,
+     "residual_pct": 0.0,
+     "bal_both": true,
+     "flows_matched": 2,
+     "unmatched_codes": [],
+     "note_title": "15. 투자부동산 (연결)",
+     "has_bs_crosscheck": true,
+     "bs_present": true,
+     "mismatch": null,
+     "off_axis_codes": [],
+     "fake_closure": false,
+     "gate_ok": true
+    }
+   }
+  },
+  {
+   "name": "코오롱",
+   "tier": "small",
+   "status": "measured",
+   "items": {
+    "intangible": {
+     "closed": false,
+     "label": "판정 유보",
+     "residual_won": -78270000,
+     "residual_pct": 0.0064,
+     "bal_both": true,
+     "flows_matched": 5,
+     "unmatched_codes": [],
+     "note_title": "18-1. 영업권 및 무형자산 - 일반 (연결)",
+     "has_bs_crosscheck": true,
+     "bs_present": false,
+     "mismatch": null,
+     "off_axis_codes": [],
+     "fake_closure": false,
+     "gate_ok": true
+    },
+    "provisions": {
+     "closed": false,
+     "label": "판정 유보",
+     "residual_won": 54066263000,
+     "residual_pct": 37.5838,
+     "bal_both": true,
+     "flows_matched": 1,
+     "unmatched_codes": [],
+     "note_title": "23. 충당부채 (연결)",
+     "has_bs_crosscheck": false,
+     "bs_present": false,
+     "mismatch": null,
+     "off_axis_codes": [],
+     "fake_closure": false,
+     "gate_ok": true
+    },
+    "investment_property": {
+     "closed": true,
+     "label": "정상",
+     "residual_won": 0,
+     "residual_pct": 0.0,
+     "bal_both": true,
+     "flows_matched": 5,
+     "unmatched_codes": [],
+     "note_title": "17. 투자부동산 (연결)",
+     "has_bs_crosscheck": true,
+     "bs_present": true,
+     "mismatch": null,
+     "off_axis_codes": [],
+     "fake_closure": false,
+     "gate_ok": true
+    }
+   }
+  },
+  {
+   "name": "코오롱인더",
+   "tier": "mid",
+   "status": "measured",
+   "items": {
+    "intangible": {
+     "closed": false,
+     "label": "판정 유보",
+     "residual_won": 221370000,
+     "residual_pct": 0.1774,
+     "bal_both": true,
+     "flows_matched": 6,
+     "unmatched_codes": [],
+     "note_title": "18. 무형자산 (연결)",
+     "has_bs_crosscheck": true,
+     "bs_present": true,
+     "mismatch": null,
+     "off_axis_codes": [],
+     "fake_closure": false,
+     "gate_ok": true
+    },
+    "provisions": {
+     "closed": false,
+     "label": "판정 유보",
+     "residual_won": 1729983000,
+     "residual_pct": 34.3637,
+     "bal_both": true,
+     "flows_matched": 1,
+     "unmatched_codes": [],
+     "note_title": "24. 충당부채 (연결)",
+     "has_bs_crosscheck": false,
+     "bs_present": false,
+     "mismatch": null,
+     "off_axis_codes": [],
+     "fake_closure": false,
+     "gate_ok": true
+    },
+    "investment_property": {
+     "closed": true,
+     "label": "정상",
+     "residual_won": 0,
+     "residual_pct": 0.0,
+     "bal_both": true,
+     "flows_matched": 4,
+     "unmatched_codes": [],
+     "note_title": "17. 투자부동산 (연결)",
+     "has_bs_crosscheck": true,
+     "bs_present": true,
+     "mismatch": null,
+     "off_axis_codes": [],
+     "fake_closure": false,
+     "gate_ok": true
+    }
+   }
+  },
+  {
+   "name": "금호석유화학",
+   "tier": "mid",
+   "status": "measured",
+   "items": {
+    "intangible": {
+     "closed": true,
+     "label": "정상",
+     "residual_won": 0,
+     "residual_pct": 0.0,
+     "bal_both": true,
+     "flows_matched": 7,
+     "unmatched_codes": [],
+     "note_title": "8. 무형자산 (연결)",
+     "has_bs_crosscheck": true,
+     "bs_present": true,
+     "mismatch": null,
+     "off_axis_codes": [],
+     "fake_closure": false,
+     "gate_ok": true
+    },
+    "provisions": {
+     "closed": false,
+     "label": "판정 유보",
+     "residual_won": 631000000,
+     "residual_pct": 28.9715,
+     "bal_both": true,
+     "flows_matched": 3,
+     "unmatched_codes": [],
+     "note_title": "21. 충당부채 (연결)",
+     "has_bs_crosscheck": false,
+     "bs_present": false,
+     "mismatch": null,
+     "off_axis_codes": [],
+     "fake_closure": false,
+     "gate_ok": true
+    },
+    "investment_property": {
+     "closed": true,
+     "label": "정상",
+     "residual_won": 0,
+     "residual_pct": 0.0,
+     "bal_both": true,
+     "flows_matched": 3,
+     "unmatched_codes": [],
+     "note_title": "7. 투자부동산 (연결)",
+     "has_bs_crosscheck": true,
+     "bs_present": true,
+     "mismatch": null,
+     "off_axis_codes": [],
+     "fake_closure": false,
+     "gate_ok": true
+    }
+   }
+  },
+  {
+   "name": "대한유화",
+   "tier": "small",
+   "status": "measured",
+   "items": {
+    "intangible": {
+     "closed": false,
+     "label": "판정 유보",
+     "residual_won": null,
+     "residual_pct": null,
+     "bal_both": false,
+     "flows_matched": 0,
+     "unmatched_codes": [],
+     "note_title": "",
+     "has_bs_crosscheck": true,
+     "bs_present": true,
+     "mismatch": null,
+     "off_axis_codes": [],
+     "fake_closure": false,
+     "gate_ok": true
+    },
+    "provisions": {
+     "closed": false,
+     "label": "판정 유보",
+     "residual_won": null,
+     "residual_pct": null,
+     "bal_both": false,
+     "flows_matched": 0,
+     "unmatched_codes": [],
+     "note_title": "",
+     "has_bs_crosscheck": false,
+     "bs_present": false,
+     "mismatch": null,
+     "off_axis_codes": [],
+     "fake_closure": false,
+     "gate_ok": true
+    },
+    "investment_property": {
+     "closed": false,
+     "label": "판정 유보",
+     "residual_won": -339000,
+     "residual_pct": 0.0022,
+     "bal_both": true,
+     "flows_matched": 1,
+     "unmatched_codes": [],
+     "note_title": "14. 투자부동산 (연결)",
+     "has_bs_crosscheck": true,
+     "bs_present": true,
+     "mismatch": null,
+     "off_axis_codes": [],
+     "fake_closure": false,
+     "gate_ok": true
+    }
+   }
+  },
+  {
+   "name": "티케이지휴켐스",
+   "tier": "small",
+   "status": "measured",
+   "items": {
+    "intangible": {
+     "closed": true,
+     "label": "정상",
+     "residual_won": 0,
+     "residual_pct": 0.0,
+     "bal_both": true,
+     "flows_matched": 5,
+     "unmatched_codes": [],
+     "note_title": "13. 무형자산 (연결)",
+     "has_bs_crosscheck": true,
+     "bs_present": true,
+     "mismatch": null,
+     "off_axis_codes": [],
+     "fake_closure": false,
+     "gate_ok": true
+    },
+    "provisions": {
+     "closed": false,
+     "label": "판정 유보",
+     "residual_won": null,
+     "residual_pct": null,
+     "bal_both": false,
+     "flows_matched": 0,
+     "unmatched_codes": [],
+     "note_title": "",
+     "has_bs_crosscheck": false,
+     "bs_present": false,
+     "mismatch": null,
+     "off_axis_codes": [],
+     "fake_closure": false,
+     "gate_ok": true
+    },
+    "investment_property": {
+     "closed": true,
+     "label": "정상",
+     "residual_won": 0,
+     "residual_pct": 0.0,
+     "bal_both": true,
+     "flows_matched": 3,
+     "unmatched_codes": [],
+     "note_title": "15. 투자부동산 (연결)",
+     "has_bs_crosscheck": true,
+     "bs_present": true,
+     "mismatch": null,
+     "off_axis_codes": [],
+     "fake_closure": false,
+     "gate_ok": true
+    }
+   }
+  },
+  {
+   "name": "SKC",
+   "tier": "mid",
+   "status": "measured",
+   "items": {
+    "intangible": {
+     "closed": false,
+     "label": "판정 유보",
+     "residual_won": null,
+     "residual_pct": null,
+     "bal_both": false,
+     "flows_matched": 0,
+     "unmatched_codes": [],
+     "note_title": "",
+     "has_bs_crosscheck": true,
+     "bs_present": false,
+     "mismatch": null,
+     "off_axis_codes": [],
+     "fake_closure": false,
+     "gate_ok": true
+    },
+    "provisions": {
+     "closed": true,
+     "label": "정상",
+     "residual_won": 0,
+     "residual_pct": 0.0,
+     "bal_both": true,
+     "flows_matched": 4,
+     "unmatched_codes": [],
+     "note_title": "18. 충당부채 (연결)",
+     "has_bs_crosscheck": false,
+     "bs_present": false,
+     "mismatch": null,
+     "off_axis_codes": [],
+     "fake_closure": false,
+     "gate_ok": true
+    },
+    "investment_property": {
+     "closed": true,
+     "label": "정상",
+     "residual_won": 0,
+     "residual_pct": 0.0,
+     "bal_both": true,
+     "flows_matched": 4,
+     "unmatched_codes": [],
+     "note_title": "14. 투자부동산 (연결)",
+     "has_bs_crosscheck": true,
+     "bs_present": true,
+     "mismatch": null,
+     "off_axis_codes": [],
+     "fake_closure": false,
+     "gate_ok": true
+    }
+   }
+  },
+  {
+   "name": "OCI홀딩스",
+   "tier": "small",
+   "status": "measured",
+   "items": {
+    "intangible": {
+     "closed": false,
+     "label": "판정 유보",
+     "residual_won": 41188899000,
+     "residual_pct": 25.1741,
+     "bal_both": true,
+     "flows_matched": 7,
+     "unmatched_codes": [],
+     "note_title": "12. 무형자산 (연결)",
+     "has_bs_crosscheck": true,
+     "bs_present": true,
+     "mismatch": null,
+     "off_axis_codes": [],
+     "fake_closure": false,
+     "gate_ok": true
+    },
+    "provisions": {
+     "closed": false,
+     "label": "판정 유보",
+     "residual_won": null,
+     "residual_pct": null,
+     "bal_both": false,
+     "flows_matched": 6,
+     "unmatched_codes": [],
+     "note_title": "18. 충당부채 (연결)",
+     "has_bs_crosscheck": false,
+     "bs_present": false,
+     "mismatch": null,
+     "off_axis_codes": [],
+     "fake_closure": false,
+     "gate_ok": true
+    },
+    "investment_property": {
+     "closed": false,
+     "label": "판정 유보",
+     "residual_won": -24589860000,
+     "residual_pct": 30.5414,
+     "bal_both": true,
+     "flows_matched": 2,
+     "unmatched_codes": [],
+     "note_title": "13. 투자부동산 (연결)",
+     "has_bs_crosscheck": true,
+     "bs_present": true,
+     "mismatch": null,
+     "off_axis_codes": [],
+     "fake_closure": false,
+     "gate_ok": true
+    }
+   }
+  },
+  {
+   "name": "현대제철",
+   "tier": "mid",
+   "status": "err",
+   "err": "document.xml 응답이 ZIP 아님(인증/파라미터 확인): b'<?xml version=\"1.0\" e"
+  },
+  {
+   "name": "케이씨씨",
+   "tier": "mid",
+   "status": "measured",
+   "items": {
+    "intangible": {
+     "closed": false,
+     "label": "판정 유보",
+     "residual_won": 42604190000,
+     "residual_pct": 3.649,
+     "bal_both": true,
+     "flows_matched": 5,
+     "unmatched_codes": [],
+     "note_title": "15. 무형자산 및 영업권 (연결)",
+     "has_bs_crosscheck": true,
+     "bs_present": false,
+     "mismatch": null,
+     "off_axis_codes": [],
+     "fake_closure": false,
+     "gate_ok": true
+    },
+    "provisions": {
+     "closed": true,
+     "label": "정상",
+     "residual_won": 0,
+     "residual_pct": 0.0,
+     "bal_both": true,
+     "flows_matched": 4,
+     "unmatched_codes": [],
+     "note_title": "22. 충당부채 (연결)",
+     "has_bs_crosscheck": false,
+     "bs_present": false,
+     "mismatch": null,
+     "off_axis_codes": [],
+     "fake_closure": false,
+     "gate_ok": true
+    },
+    "investment_property": {
+     "closed": false,
+     "label": "판정 유보",
+     "residual_won": 8908809000,
+     "residual_pct": 0.8648,
+     "bal_both": true,
+     "flows_matched": 0,
+     "unmatched_codes": [
+      "ifrs-full_Revenue"
+     ],
+     "note_title": "37. 부문정보 (연결)",
+     "has_bs_crosscheck": true,
+     "bs_present": true,
+     "mismatch": null,
+     "off_axis_codes": [],
+     "fake_closure": false,
+     "gate_ok": true
+    }
+   }
+  },
+  {
+   "name": "한일시멘트",
+   "tier": "small",
+   "status": "measured",
+   "items": {
+    "intangible": {
+     "closed": true,
+     "label": "정상",
+     "residual_won": 0,
+     "residual_pct": 0.0,
+     "bal_both": true,
+     "flows_matched": 3,
+     "unmatched_codes": [],
+     "note_title": "14. 무형자산 (연결)",
+     "has_bs_crosscheck": true,
+     "bs_present": true,
+     "mismatch": null,
+     "off_axis_codes": [],
+     "fake_closure": false,
+     "gate_ok": true
+    },
+    "provisions": {
+     "closed": true,
+     "label": "정상",
+     "residual_won": 0,
+     "residual_pct": 0.0,
+     "bal_both": true,
+     "flows_matched": 3,
+     "unmatched_codes": [],
+     "note_title": "20. 충당부채 (연결)",
+     "has_bs_crosscheck": false,
+     "bs_present": false,
+     "mismatch": null,
+     "off_axis_codes": [],
+     "fake_closure": false,
+     "gate_ok": true
+    },
+    "investment_property": {
+     "closed": false,
+     "label": "판정 유보",
+     "residual_won": -2389265000,
+     "residual_pct": 6.7768,
+     "bal_both": true,
+     "flows_matched": 2,
+     "unmatched_codes": [],
+     "note_title": "15. 투자부동산 (연결)",
+     "has_bs_crosscheck": true,
+     "bs_present": true,
+     "mismatch": null,
+     "off_axis_codes": [],
+     "fake_closure": false,
+     "gate_ok": true
+    }
+   }
+  },
+  {
+   "name": "롯데칠성음료",
+   "tier": "mid",
+   "status": "measured",
+   "items": {
+    "intangible": {
+     "closed": true,
+     "label": "정상",
+     "residual_won": 0,
+     "residual_pct": 0.0,
+     "bal_both": true,
+     "flows_matched": 7,
+     "unmatched_codes": [],
+     "note_title": "주석 - 19. 무형자산 - 연결 (연결)",
+     "has_bs_crosscheck": true,
+     "bs_present": true,
+     "mismatch": null,
+     "off_axis_codes": [],
+     "fake_closure": false,
+     "gate_ok": true
+    },
+    "provisions": {
+     "closed": true,
+     "label": "정상",
+     "residual_won": 0,
+     "residual_pct": 0.0,
+     "bal_both": true,
+     "flows_matched": 1,
+     "unmatched_codes": [],
+     "note_title": "주석 - 25. 충당부채 - 연결 (연결)",
+     "has_bs_crosscheck": false,
+     "bs_present": false,
+     "mismatch": null,
+     "off_axis_codes": [],
+     "fake_closure": false,
+     "gate_ok": true
+    },
+    "investment_property": {
+     "closed": false,
+     "label": "판정 유보",
+     "residual_won": -46340000000,
+     "residual_pct": 33.0062,
+     "bal_both": true,
+     "flows_matched": 3,
+     "unmatched_codes": [],
+     "note_title": "주석 - 18. 투자부동산 - 연결 (연결)",
+     "has_bs_crosscheck": true,
+     "bs_present": true,
+     "mismatch": null,
+     "off_axis_codes": [],
+     "fake_closure": false,
+     "gate_ok": true
+    }
+   }
+  },
+  {
+   "name": "하이트진로",
+   "tier": "mid",
+   "status": "measured",
+   "items": {
+    "intangible": {
+     "closed": false,
+     "label": "판정 유보",
+     "residual_won": 66004764580,
+     "residual_pct": 196.4237,
+     "bal_both": true,
+     "flows_matched": 5,
+     "unmatched_codes": [],
+     "note_title": "16. 무형자산 - 연결 (연결)",
+     "has_bs_crosscheck": true,
+     "bs_present": true,
+     "mismatch": null,
+     "off_axis_codes": [],
+     "fake_closure": false,
+     "gate_ok": true
+    },
+    "provisions": {
+     "closed": true,
+     "label": "정상",
+     "residual_won": 0,
+     "residual_pct": 0.0,
+     "bal_both": true,
+     "flows_matched": 2,
+     "unmatched_codes": [],
+     "note_title": "20. 충당부채 - 연결 (연결)",
+     "has_bs_crosscheck": false,
+     "bs_present": false,
+     "mismatch": null,
+     "off_axis_codes": [],
+     "fake_closure": false,
+     "gate_ok": true
+    },
+    "investment_property": {
+     "closed": false,
+     "label": "판정 유보",
+     "residual_won": 5123070213,
+     "residual_pct": 10.2634,
+     "bal_both": true,
+     "flows_matched": 4,
+     "unmatched_codes": [],
+     "note_title": "14. 투자부동산 - 연결 (연결)",
+     "has_bs_crosscheck": true,
+     "bs_present": true,
+     "mismatch": null,
+     "off_axis_codes": [],
+     "fake_closure": false,
+     "gate_ok": true
+    }
+   }
+  },
+  {
+   "name": "팬오션",
+   "tier": "mid",
+   "status": "measured",
+   "items": {
+    "intangible": {
+     "closed": false,
+     "label": "판정 유보",
+     "residual_won": null,
+     "residual_pct": null,
+     "bal_both": false,
+     "flows_matched": 0,
+     "unmatched_codes": [],
+     "note_title": "",
+     "has_bs_crosscheck": true,
+     "bs_present": false,
+     "mismatch": null,
+     "off_axis_codes": [],
+     "fake_closure": false,
+     "gate_ok": true
+    },
+    "provisions": {
+     "closed": true,
+     "label": "정상",
+     "residual_won": 0,
+     "residual_pct": 0.0,
+     "bal_both": true,
+     "flows_matched": 3,
+     "unmatched_codes": [],
+     "note_title": "20. 충당부채 (연결)",
+     "has_bs_crosscheck": false,
+     "bs_present": false,
+     "mismatch": null,
+     "off_axis_codes": [],
+     "fake_closure": false,
+     "gate_ok": true
+    },
+    "investment_property": {
+     "closed": false,
+     "label": "판정 유보",
+     "residual_won": null,
+     "residual_pct": null,
+     "bal_both": false,
+     "flows_matched": 0,
+     "unmatched_codes": [],
+     "note_title": "",
+     "has_bs_crosscheck": true,
+     "bs_present": false,
+     "mismatch": null,
+     "off_axis_codes": [],
+     "fake_closure": false,
+     "gate_ok": true
+    }
+   }
+  },
+  {
+   "name": "제주항공",
+   "tier": "small",
+   "status": "err",
+   "err": "document.xml 응답이 ZIP 아님(인증/파라미터 확인): b'<?xml version=\"1.0\" e"
+  },
+  {
+   "name": "한국가스공사",
+   "tier": "mid",
+   "status": "measured",
+   "items": {
+    "intangible": {
+     "closed": true,
+     "label": "정상",
+     "residual_won": 0,
+     "residual_pct": 0.0,
+     "bal_both": true,
+     "flows_matched": 1,
+     "unmatched_codes": [],
+     "note_title": "17. 영업권 (연결)",
+     "has_bs_crosscheck": true,
+     "bs_present": false,
+     "mismatch": null,
+     "off_axis_codes": [],
+     "fake_closure": false,
+     "gate_ok": true
+    },
+    "provisions": {
+     "closed": true,
+     "label": "정상",
+     "residual_won": 0,
+     "residual_pct": 0.0,
+     "bal_both": true,
+     "flows_matched": 4,
+     "unmatched_codes": [],
+     "note_title": "23. 충당부채 (연결)",
+     "has_bs_crosscheck": false,
+     "bs_present": false,
+     "mismatch": null,
+     "off_axis_codes": [],
+     "fake_closure": false,
+     "gate_ok": true
+    },
+    "investment_property": {
+     "closed": false,
+     "label": "판정 유보",
+     "residual_won": null,
+     "residual_pct": null,
+     "bal_both": false,
+     "flows_matched": 0,
+     "unmatched_codes": [],
+     "note_title": "",
+     "has_bs_crosscheck": true,
+     "bs_present": false,
+     "mismatch": null,
+     "off_axis_codes": [],
+     "fake_closure": false,
+     "gate_ok": true
+    }
+   }
+  },
+  {
+   "name": "E1",
+   "tier": "small",
+   "status": "measured",
+   "items": {
+    "intangible": {
+     "closed": false,
+     "label": "판정 유보",
+     "residual_won": -3000,
+     "residual_pct": 0.0,
+     "bal_both": true,
+     "flows_matched": 5,
+     "unmatched_codes": [
+      "ifrs-full_PurchaseOfIntangibleAssetsClassifiedAsInvestingActivities",
+      "ifrs-full_IncreaseDecreaseThroughTransfersAndOtherChangesIntangibleAssetsOtherThanGoodwill",
+      "ifrs-full_ImpairmentLossRecognisedInProfitOrLossIntangibleAssetsOtherThanGoodwill"
+     ],
+     "note_title": "14. 무형자산 (연결)",
+     "has_bs_crosscheck": true,
+     "bs_present": true,
+     "mismatch": null,
+     "off_axis_codes": [],
+     "fake_closure": false,
+     "gate_ok": true
+    },
+    "provisions": {
+     "closed": false,
+     "label": "판정 유보",
+     "residual_won": 27537000,
+     "residual_pct": 0.1982,
+     "bal_both": true,
+     "flows_matched": 3,
+     "unmatched_codes": [],
+     "note_title": "21. 기타부채 (연결)",
+     "has_bs_crosscheck": false,
+     "bs_present": false,
+     "mismatch": null,
+     "off_axis_codes": [],
+     "fake_closure": false,
+     "gate_ok": true
+    },
+    "investment_property": {
+     "closed": true,
+     "label": "정상",
+     "residual_won": 0,
+     "residual_pct": 0.0,
+     "bal_both": true,
+     "flows_matched": 3,
+     "unmatched_codes": [],
+     "note_title": "13. 투자부동산 (연결)",
+     "has_bs_crosscheck": true,
+     "bs_present": true,
+     "mismatch": null,
+     "off_axis_codes": [],
+     "fake_closure": false,
+     "gate_ok": true
+    }
+   }
+  },
+  {
+   "name": "삼천리",
+   "tier": "small",
+   "status": "measured",
+   "items": {
+    "intangible": {
+     "closed": false,
+     "label": "판정 유보",
+     "residual_won": -711136000,
+     "residual_pct": 2.8278,
+     "bal_both": true,
+     "flows_matched": 4,
+     "unmatched_codes": [],
+     "note_title": "14. 무형자산 (연결)",
+     "has_bs_crosscheck": true,
+     "bs_present": true,
+     "mismatch": null,
+     "off_axis_codes": [],
+     "fake_closure": false,
+     "gate_ok": true
+    },
+    "provisions": {
+     "closed": true,
+     "label": "정상",
+     "residual_won": 0,
+     "residual_pct": 0.0,
+     "bal_both": true,
+     "flows_matched": 4,
+     "unmatched_codes": [],
+     "note_title": "22. 충당부채 (연결)",
+     "has_bs_crosscheck": false,
+     "bs_present": false,
+     "mismatch": null,
+     "off_axis_codes": [],
+     "fake_closure": false,
+     "gate_ok": true
+    },
+    "investment_property": {
+     "closed": false,
+     "label": "판정 유보",
+     "residual_won": -3509973000,
+     "residual_pct": 3.0533,
+     "bal_both": true,
+     "flows_matched": 4,
+     "unmatched_codes": [],
+     "note_title": "13. 투자부동산 (연결)",
+     "has_bs_crosscheck": true,
+     "bs_present": true,
+     "mismatch": null,
+     "off_axis_codes": [],
+     "fake_closure": false,
+     "gate_ok": true
+    }
+   }
+  },
+  {
+   "name": "한화에어로스페이스",
+   "tier": "mid",
+   "status": "err",
+   "err": "document.xml 응답이 ZIP 아님(인증/파라미터 확인): b'<?xml version=\"1.0\" e"
+  },
+  {
+   "name": "현대로템",
+   "tier": "mid",
+   "status": "measured",
+   "items": {
+    "intangible": {
+     "closed": false,
+     "label": "판정 유보",
+     "residual_won": null,
+     "residual_pct": null,
+     "bal_both": false,
+     "flows_matched": 0,
+     "unmatched_codes": [],
+     "note_title": "",
+     "has_bs_crosscheck": true,
+     "bs_present": false,
+     "mismatch": null,
+     "off_axis_codes": [],
+     "fake_closure": false,
+     "gate_ok": true
+    },
+    "provisions": {
+     "closed": false,
+     "label": "판정 유보",
+     "residual_won": -27192086000,
+     "residual_pct": 10.5356,
+     "bal_both": true,
+     "flows_matched": 4,
+     "unmatched_codes": [],
+     "note_title": "19. 충당부채 (연결)",
+     "has_bs_crosscheck": false,
+     "bs_present": false,
+     "mismatch": null,
+     "off_axis_codes": [],
+     "fake_closure": false,
+     "gate_ok": true
+    },
+    "investment_property": {
+     "closed": false,
+     "label": "판정 유보",
+     "residual_won": 9974553000,
+     "residual_pct": 62.9136,
+     "bal_both": true,
+     "flows_matched": 5,
+     "unmatched_codes": [],
+     "note_title": "11. 투자부동산 (연결)",
+     "has_bs_crosscheck": true,
+     "bs_present": true,
+     "mismatch": null,
+     "off_axis_codes": [],
+     "fake_closure": false,
+     "gate_ok": true
+    }
+   }
+  },
+  {
+   "name": "두산밥캣",
+   "tier": "mid",
+   "status": "measured",
+   "items": {
+    "intangible": {
+     "closed": false,
+     "label": "판정 유보",
+     "residual_won": null,
+     "residual_pct": null,
+     "bal_both": false,
+     "flows_matched": 0,
+     "unmatched_codes": [],
+     "note_title": "",
+     "has_bs_crosscheck": true,
+     "bs_present": true,
+     "mismatch": null,
+     "off_axis_codes": [],
+     "fake_closure": false,
+     "gate_ok": true
+    },
+    "provisions": {
+     "closed": false,
+     "label": "판정 유보",
+     "residual_won": null,
+     "residual_pct": null,
+     "bal_both": false,
+     "flows_matched": 0,
+     "unmatched_codes": [],
+     "note_title": "",
+     "has_bs_crosscheck": false,
+     "bs_present": false,
+     "mismatch": null,
+     "off_axis_codes": [],
+     "fake_closure": false,
+     "gate_ok": true
+    },
+    "investment_property": {
+     "closed": false,
+     "label": "판정 유보",
+     "residual_won": null,
+     "residual_pct": null,
+     "bal_both": false,
+     "flows_matched": 0,
+     "unmatched_codes": [],
+     "note_title": "",
+     "has_bs_crosscheck": true,
+     "bs_present": true,
+     "mismatch": null,
+     "off_axis_codes": [],
+     "fake_closure": false,
+     "gate_ok": true
+    }
+   }
+  },
+  {
+   "name": "태영건설",
+   "tier": "gap",
+   "status": "measured",
+   "items": {
+    "intangible": {
+     "closed": true,
+     "label": "정상",
+     "residual_won": 0,
+     "residual_pct": 0.0,
+     "bal_both": true,
+     "flows_matched": 4,
+     "unmatched_codes": [],
+     "note_title": "15. 무형자산 (연결)",
+     "has_bs_crosscheck": true,
+     "bs_present": true,
+     "mismatch": null,
+     "off_axis_codes": [],
+     "fake_closure": false,
+     "gate_ok": true
+    },
+    "provisions": {
+     "closed": false,
+     "label": "판정 유보",
+     "residual_won": 121509175000,
+     "residual_pct": 15.1013,
+     "bal_both": true,
+     "flows_matched": 0,
+     "unmatched_codes": [],
+     "note_title": "20. 충당부채 (연결)",
+     "has_bs_crosscheck": false,
+     "bs_present": false,
+     "mismatch": null,
+     "off_axis_codes": [],
+     "fake_closure": false,
+     "gate_ok": true
+    },
+    "investment_property": {
+     "closed": true,
+     "label": "정상",
+     "residual_won": 0,
+     "residual_pct": 0.0,
+     "bal_both": true,
+     "flows_matched": 4,
+     "unmatched_codes": [],
+     "note_title": "14. 투자부동산 (연결)",
+     "has_bs_crosscheck": true,
+     "bs_present": true,
+     "mismatch": null,
+     "off_axis_codes": [],
+     "fake_closure": false,
+     "gate_ok": true
+    }
+   }
+  },
+  {
+   "name": "금호타이어",
+   "tier": "gap",
+   "status": "measured",
+   "items": {
+    "intangible": {
+     "closed": true,
+     "label": "정상",
+     "residual_won": 0,
+     "residual_pct": 0.0,
+     "bal_both": true,
+     "flows_matched": 4,
+     "unmatched_codes": [],
+     "note_title": "12. 무형자산 (연결)",
+     "has_bs_crosscheck": true,
+     "bs_present": true,
+     "mismatch": null,
+     "off_axis_codes": [],
+     "fake_closure": false,
+     "gate_ok": true
+    },
+    "provisions": {
+     "closed": true,
+     "label": "정상",
+     "residual_won": 0,
+     "residual_pct": 0.0,
+     "bal_both": true,
+     "flows_matched": 4,
+     "unmatched_codes": [],
+     "note_title": "20. 충당부채 (연결)",
+     "has_bs_crosscheck": false,
+     "bs_present": false,
+     "mismatch": null,
+     "off_axis_codes": [],
+     "fake_closure": false,
+     "gate_ok": true
+    },
+    "investment_property": {
+     "closed": true,
+     "label": "정상",
+     "residual_won": 0,
+     "residual_pct": 0.0,
+     "bal_both": true,
+     "flows_matched": 2,
+     "unmatched_codes": [],
+     "note_title": "13. 투자부동산 (연결)",
+     "has_bs_crosscheck": true,
+     "bs_present": true,
+     "mismatch": null,
+     "off_axis_codes": [],
+     "fake_closure": false,
+     "gate_ok": true
+    }
+   }
+  },
+  {
+   "name": "아시아나항공",
+   "tier": "gap",
+   "status": "measured",
+   "items": {
+    "intangible": {
+     "closed": false,
+     "label": "판정 유보",
+     "residual_won": 789333000,
+     "residual_pct": 1.6619,
+     "bal_both": true,
+     "flows_matched": 3,
+     "unmatched_codes": [],
+     "note_title": "12. 무형자산 (연결)",
+     "has_bs_crosscheck": true,
+     "bs_present": true,
+     "mismatch": null,
+     "off_axis_codes": [],
+     "fake_closure": false,
+     "gate_ok": true
+    },
+    "provisions": {
+     "closed": false,
+     "label": "판정 유보",
+     "residual_won": 55500360000,
+     "residual_pct": 4.5381,
+     "bal_both": true,
+     "flows_matched": 0,
+     "unmatched_codes": [],
+     "note_title": "19. 충당부채 (연결)",
+     "has_bs_crosscheck": false,
+     "bs_present": false,
+     "mismatch": null,
+     "off_axis_codes": [],
+     "fake_closure": false,
+     "gate_ok": true
+    },
+    "investment_property": {
+     "closed": false,
+     "label": "판정 유보",
+     "residual_won": null,
+     "residual_pct": null,
+     "bal_both": false,
+     "flows_matched": 0,
+     "unmatched_codes": [],
+     "note_title": "",
+     "has_bs_crosscheck": true,
+     "bs_present": false,
+     "mismatch": null,
+     "off_axis_codes": [],
+     "fake_closure": false,
+     "gate_ok": true
+    }
+   }
+  },
+  {
+   "name": "롯데관광개발",
+   "tier": "gap",
+   "status": "measured",
+   "items": {
+    "intangible": {
+     "closed": true,
+     "label": "정상",
+     "residual_won": 0,
+     "residual_pct": 0.0,
+     "bal_both": true,
+     "flows_matched": 4,
+     "unmatched_codes": [],
+     "note_title": "12. 무형자산 (연결)",
+     "has_bs_crosscheck": true,
+     "bs_present": true,
+     "mismatch": null,
+     "off_axis_codes": [],
+     "fake_closure": false,
+     "gate_ok": true
+    },
+    "provisions": {
+     "closed": false,
+     "label": "판정 유보",
+     "residual_won": -630323000,
+     "residual_pct": 100.0,
+     "bal_both": true,
+     "flows_matched": 2,
+     "unmatched_codes": [],
+     "note_title": "18. 충당부채 (연결)",
+     "has_bs_crosscheck": false,
+     "bs_present": false,
+     "mismatch": null,
+     "off_axis_codes": [],
+     "fake_closure": false,
+     "gate_ok": true
+    },
+    "investment_property": {
+     "closed": false,
+     "label": "판정 유보",
+     "residual_won": null,
+     "residual_pct": null,
+     "bal_both": false,
+     "flows_matched": 0,
+     "unmatched_codes": [],
+     "note_title": "",
+     "has_bs_crosscheck": true,
+     "bs_present": false,
+     "mismatch": null,
+     "off_axis_codes": [],
+     "fake_closure": false,
+     "gate_ok": true
+    }
+   }
+  },
+  {
+   "name": "CJ CGV",
+   "tier": "gap",
+   "status": "measured",
+   "items": {
+    "intangible": {
+     "closed": false,
+     "label": "판정 유보",
+     "residual_won": -27979532000,
+     "residual_pct": 5.2309,
+     "bal_both": true,
+     "flows_matched": 7,
+     "unmatched_codes": [],
+     "note_title": "17. 무형자산 (연결)",
+     "has_bs_crosscheck": true,
+     "bs_present": true,
+     "mismatch": null,
+     "off_axis_codes": [],
+     "fake_closure": false,
+     "gate_ok": true
+    },
+    "provisions": {
+     "closed": false,
+     "label": "판정 유보",
+     "residual_won": null,
+     "residual_pct": null,
+     "bal_both": false,
+     "flows_matched": 0,
+     "unmatched_codes": [],
+     "note_title": "",
+     "has_bs_crosscheck": false,
+     "bs_present": false,
+     "mismatch": null,
+     "off_axis_codes": [],
+     "fake_closure": false,
+     "gate_ok": true
+    },
+    "investment_property": {
+     "closed": false,
+     "label": "판정 유보",
+     "residual_won": null,
+     "residual_pct": null,
+     "bal_both": false,
+     "flows_matched": 0,
+     "unmatched_codes": [],
+     "note_title": "",
+     "has_bs_crosscheck": true,
+     "bs_present": false,
+     "mismatch": null,
+     "off_axis_codes": [],
+     "fake_closure": false,
+     "gate_ok": true
+    }
+   }
+  },
+  {
+   "name": "대한전선",
+   "tier": "gap",
+   "status": "measured",
+   "items": {
+    "intangible": {
+     "closed": false,
+     "label": "판정 유보",
+     "residual_won": -4290661000,
+     "residual_pct": 19.7039,
+     "bal_both": true,
+     "flows_matched": 2,
+     "unmatched_codes": [],
+     "note_title": "15. 무형자산 (연결)",
+     "has_bs_crosscheck": true,
+     "bs_present": false,
+     "mismatch": null,
+     "off_axis_codes": [],
+     "fake_closure": false,
+     "gate_ok": true
+    },
+    "provisions": {
+     "closed": true,
+     "label": "정상",
+     "residual_won": 0,
+     "residual_pct": 0.0,
+     "bal_both": true,
+     "flows_matched": 4,
+     "unmatched_codes": [],
+     "note_title": "21. 충당부채 (연결)",
+     "has_bs_crosscheck": false,
+     "bs_present": false,
+     "mismatch": null,
+     "off_axis_codes": [],
+     "fake_closure": false,
+     "gate_ok": true
+    },
+    "investment_property": {
+     "closed": true,
+     "label": "정상",
+     "residual_won": 0,
+     "residual_pct": 0.0,
+     "bal_both": true,
+     "flows_matched": 2,
+     "unmatched_codes": [],
+     "note_title": "16. 투자부동산 (연결)",
+     "has_bs_crosscheck": true,
+     "bs_present": true,
+     "mismatch": null,
+     "off_axis_codes": [],
+     "fake_closure": false,
+     "gate_ok": true
+    }
+   }
+  },
+  {
+   "name": "동국홀딩스",
+   "tier": "gap",
+   "status": "measured",
+   "items": {
+    "intangible": {
+     "closed": true,
+     "label": "정상",
+     "residual_won": 0,
+     "residual_pct": 0.0,
+     "bal_both": true,
+     "flows_matched": 6,
+     "unmatched_codes": [],
+     "note_title": "13. 무형자산 (연결)",
+     "has_bs_crosscheck": true,
+     "bs_present": true,
+     "mismatch": null,
+     "off_axis_codes": [],
+     "fake_closure": false,
+     "gate_ok": true
+    },
+    "provisions": {
+     "closed": true,
+     "label": "정상",
+     "residual_won": 0,
+     "residual_pct": 0.0,
+     "bal_both": true,
+     "flows_matched": 4,
+     "unmatched_codes": [],
+     "note_title": "19. 충당부채 (연결)",
+     "has_bs_crosscheck": false,
+     "bs_present": false,
+     "mismatch": null,
+     "off_axis_codes": [],
+     "fake_closure": false,
+     "gate_ok": true
+    },
+    "investment_property": {
+     "closed": true,
+     "label": "정상",
+     "residual_won": 0,
+     "residual_pct": 0.0,
+     "bal_both": true,
+     "flows_matched": 5,
+     "unmatched_codes": [],
+     "note_title": "11. 투자부동산 (연결)",
+     "has_bs_crosscheck": true,
+     "bs_present": true,
+     "mismatch": null,
+     "off_axis_codes": [],
+     "fake_closure": false,
+     "gate_ok": true
+    }
+   }
+  },
+  {
+   "name": "동국제강",
+   "tier": "gap",
+   "status": "empty"
+  },
+  {
+   "name": "신세계건설",
+   "tier": "gap",
+   "status": "empty"
+  },
+  {
+   "name": "코오롱글로벌",
+   "tier": "gap",
+   "status": "measured",
+   "items": {
+    "intangible": {
+     "closed": false,
+     "label": "판정 유보",
+     "residual_won": 1181000000,
+     "residual_pct": 14.1032,
+     "bal_both": true,
+     "flows_matched": 4,
+     "unmatched_codes": [],
+     "note_title": "15. 무형자산 (연결)",
+     "has_bs_crosscheck": true,
+     "bs_present": true,
+     "mismatch": null,
+     "off_axis_codes": [],
+     "fake_closure": false,
+     "gate_ok": true
+    },
+    "provisions": {
+     "closed": true,
+     "label": "정상",
+     "residual_won": 0,
+     "residual_pct": 0.0,
+     "bal_both": true,
+     "flows_matched": 4,
+     "unmatched_codes": [],
+     "note_title": "22. 충당부채 (연결)",
+     "has_bs_crosscheck": false,
+     "bs_present": false,
+     "mismatch": null,
+     "off_axis_codes": [],
+     "fake_closure": false,
+     "gate_ok": true
+    },
+    "investment_property": {
+     "closed": true,
+     "label": "정상",
+     "residual_won": 0,
+     "residual_pct": 0.0,
+     "bal_both": true,
+     "flows_matched": 4,
+     "unmatched_codes": [],
+     "note_title": "14. 투자부동산 (연결)",
+     "has_bs_crosscheck": true,
+     "bs_present": true,
+     "mismatch": null,
+     "off_axis_codes": [],
+     "fake_closure": false,
+     "gate_ok": true
+    }
+   }
+  },
+  {
+   "name": "한진칼",
+   "tier": "gap",
+   "status": "measured",
+   "items": {
+    "intangible": {
+     "closed": false,
+     "label": "판정 유보",
+     "residual_won": null,
+     "residual_pct": null,
+     "bal_both": false,
+     "flows_matched": 0,
+     "unmatched_codes": [],
+     "note_title": "",
+     "has_bs_crosscheck": true,
+     "bs_present": false,
+     "mismatch": null,
+     "off_axis_codes": [],
+     "fake_closure": false,
+     "gate_ok": true
+    },
+    "provisions": {
+     "closed": false,
+     "label": "판정 유보",
+     "residual_won": null,
+     "residual_pct": null,
+     "bal_both": false,
+     "flows_matched": 0,
+     "unmatched_codes": [],
+     "note_title": "",
+     "has_bs_crosscheck": false,
+     "bs_present": false,
+     "mismatch": null,
+     "off_axis_codes": [],
+     "fake_closure": false,
+     "gate_ok": true
+    },
+    "investment_property": {
+     "closed": false,
+     "label": "판정 유보",
+     "residual_won": -161569249000,
+     "residual_pct": 46.2264,
+     "bal_both": true,
+     "flows_matched": 3,
+     "unmatched_codes": [],
+     "note_title": "12. 투자부동산 (연결)",
+     "has_bs_crosscheck": true,
+     "bs_present": true,
+     "mismatch": null,
+     "off_axis_codes": [],
+     "fake_closure": false,
+     "gate_ok": true
+    }
+   }
+  },
+  {
+   "name": "두산건설",
+   "tier": "gap",
+   "status": "err",
+   "err": "corp_code 00115852 사업보고서(A001) 없음 — 대상 부적격. (STOP)"
+  },
+  {
+   "name": "AJ네트웍스",
+   "tier": "gap",
+   "status": "measured",
+   "items": {
+    "intangible": {
+     "closed": false,
+     "label": "판정 유보",
+     "residual_won": -1000,
+     "residual_pct": 0.0,
+     "bal_both": true,
+     "flows_matched": 8,
+     "unmatched_codes": [],
+     "note_title": "13-1. 무형자산 (연결)",
+     "has_bs_crosscheck": true,
+     "bs_present": true,
+     "mismatch": null,
+     "off_axis_codes": [],
+     "fake_closure": false,
+     "gate_ok": true
+    },
+    "provisions": {
+     "closed": false,
+     "label": "판정 유보",
+     "residual_won": null,
+     "residual_pct": null,
+     "bal_both": false,
+     "flows_matched": 0,
+     "unmatched_codes": [],
+     "note_title": "",
+     "has_bs_crosscheck": false,
+     "bs_present": false,
+     "mismatch": null,
+     "off_axis_codes": [],
+     "fake_closure": false,
+     "gate_ok": true
+    },
+    "investment_property": {
+     "closed": true,
+     "label": "정상",
+     "residual_won": 0,
+     "residual_pct": 0.0,
+     "bal_both": true,
+     "flows_matched": 4,
+     "unmatched_codes": [],
+     "note_title": "14. 투자부동산 (연결)",
+     "has_bs_crosscheck": true,
+     "bs_present": true,
+     "mismatch": null,
+     "off_axis_codes": [],
+     "fake_closure": false,
+     "gate_ok": true
+    }
+   }
+  },
+  {
+   "name": "한신공영",
+   "tier": "gap",
+   "status": "measured",
+   "items": {
+    "intangible": {
+     "closed": true,
+     "label": "정상",
+     "residual_won": 0,
+     "residual_pct": 0.0,
+     "bal_both": true,
+     "flows_matched": 3,
+     "unmatched_codes": [
+      "ifrs-full_DisposalsIntangibleAssetsOtherThanGoodwill"
+     ],
+     "note_title": "15. 무형자산 (연결)",
+     "has_bs_crosscheck": true,
+     "bs_present": true,
+     "mismatch": null,
+     "off_axis_codes": [],
+     "fake_closure": false,
+     "gate_ok": true
+    },
+    "provisions": {
+     "closed": false,
+     "label": "판정 유보",
+     "residual_won": -23021000000,
+     "residual_pct": 46.0945,
+     "bal_both": true,
+     "flows_matched": 4,
+     "unmatched_codes": [],
+     "note_title": "22. 충당부채 (연결)",
+     "has_bs_crosscheck": false,
+     "bs_present": false,
+     "mismatch": null,
+     "off_axis_codes": [],
+     "fake_closure": false,
+     "gate_ok": true
+    },
+    "investment_property": {
+     "closed": false,
+     "label": "판정 유보",
+     "residual_won": -400000000,
+     "residual_pct": 0.0785,
+     "bal_both": true,
+     "flows_matched": 4,
+     "unmatched_codes": [],
+     "note_title": "16. 투자부동산 (연결)",
+     "has_bs_crosscheck": true,
+     "bs_present": true,
+     "mismatch": null,
+     "off_axis_codes": [],
+     "fake_closure": false,
+     "gate_ok": true
+    }
+   }
+  },
+  {
+   "name": "이랜드리테일",
+   "tier": "gap",
+   "status": "err",
+   "err": "corp_code 00108418 사업보고서(A001) 없음 — 대상 부적격. (STOP)"
+  },
+  {
+   "name": "폴라리스쉬핑",
+   "tier": "gap",
+   "status": "err",
+   "err": "corp_code 00520753 사업보고서(A001) 없음 — 대상 부적격. (STOP)"
+  },
+  {
+   "name": "한창",
+   "tier": "gap",
+   "status": "empty"
+  },
+  {
+   "name": "쌍용씨앤이",
+   "tier": "gap",
+   "status": "empty"
+  },
+  {
+   "name": "롯데건설",
+   "tier": "gap",
+   "status": "empty"
+  },
+  {
+   "name": "SK증권",
+   "tier": "gap",
+   "status": "empty"
+  },
+  {
+   "name": "KG모빌리티",
+   "tier": "gap",
+   "status": "measured",
+   "items": {
+    "intangible": {
+     "closed": false,
+     "label": "판정 유보",
+     "residual_won": 50296697000,
+     "residual_pct": 17.274,
+     "bal_both": true,
+     "flows_matched": 4,
+     "unmatched_codes": [
+      "ifrs-full_AmortisationExpense",
+      "dart_ProceedsFromSalesOfIntangibleAssetsOtherThanGoodwill"
+     ],
+     "note_title": "12. 무형자산 (연결)",
+     "has_bs_crosscheck": true,
+     "bs_present": true,
+     "mismatch": null,
+     "off_axis_codes": [],
+     "fake_closure": false,
+     "gate_ok": true
+    },
+    "provisions": {
+     "closed": true,
+     "label": "정상",
+     "residual_won": 0,
+     "residual_pct": 0.0,
+     "bal_both": true,
+     "flows_matched": 2,
+     "unmatched_codes": [],
+     "note_title": "19. 우발부채와 약정사항 (연결)",
+     "has_bs_crosscheck": false,
+     "bs_present": false,
+     "mismatch": null,
+     "off_axis_codes": [],
+     "fake_closure": false,
+     "gate_ok": true
+    },
+    "investment_property": {
+     "closed": false,
+     "label": "판정 유보",
+     "residual_won": null,
+     "residual_pct": null,
+     "bal_both": false,
+     "flows_matched": 0,
+     "unmatched_codes": [],
+     "note_title": "",
+     "has_bs_crosscheck": true,
+     "bs_present": false,
+     "mismatch": null,
+     "off_axis_codes": [],
+     "fake_closure": false,
+     "gate_ok": true
+    }
+   }
+  },
+  {
+   "name": "지엔코",
+   "tier": "gap",
+   "status": "empty"
+  },
+  {
+   "name": "카프로",
+   "tier": "gap",
+   "status": "empty"
+  },
+  {
+   "name": "한솔홈데코",
+   "tier": "gap",
+   "status": "measured",
+   "items": {
+    "intangible": {
+     "closed": false,
+     "label": "판정 유보",
+     "residual_won": null,
+     "residual_pct": null,
+     "bal_both": false,
+     "flows_matched": 0,
+     "unmatched_codes": [],
+     "note_title": "",
+     "has_bs_crosscheck": true,
+     "bs_present": false,
+     "mismatch": null,
+     "off_axis_codes": [],
+     "fake_closure": false,
+     "gate_ok": true
+    },
+    "provisions": {
+     "closed": true,
+     "label": "정상",
+     "residual_won": 0,
+     "residual_pct": 0.0,
+     "bal_both": true,
+     "flows_matched": 3,
+     "unmatched_codes": [],
+     "note_title": "23. 기타충당부채 (연결)",
+     "has_bs_crosscheck": false,
+     "bs_present": false,
+     "mismatch": null,
+     "off_axis_codes": [],
+     "fake_closure": false,
+     "gate_ok": true
+    },
+    "investment_property": {
+     "closed": true,
+     "label": "정상",
+     "residual_won": 0,
+     "residual_pct": 0.0,
+     "bal_both": true,
+     "flows_matched": 1,
+     "unmatched_codes": [],
+     "note_title": "11. 투자부동산 (연결)",
+     "has_bs_crosscheck": true,
+     "bs_present": true,
+     "mismatch": null,
+     "off_axis_codes": [],
+     "fake_closure": false,
+     "gate_ok": true
+    }
+   }
+  }
+ ],
+ "tagging": {
+  "intangible": {
+   "both": 79,
+   "n": 80
+  },
+  "provisions": {
+   "both": 77,
+   "n": 80
+  },
+  "investment_property": {
+   "both": 65,
+   "n": 80
+  }
+ }
+}

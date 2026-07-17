@@ -1,0 +1,43 @@
+# ── secrets — 절대 커밋 금지 ─────────────────────────────────
+.env
+.env.*
+!.env.example
+*.key
+*_secret*
+**/credentials*
+
+# ── DART 원문 캐시 (키로 받은 실데이터: 용량·저작권·재수집 대상) ──
+out/_raw/
+out/**/manifest.jsonl
+out/manifest.jsonl
+
+# ── out/ 큐레이션 공개 ──────────────────────────────────────
+#   기본은 전부 제외(대용량 중간산출·로그·원본 캐시). 공개하는 것만 명시적으로 되살린다:
+#   (1) out/results/ = 사람이 볼 데모, (2) grade_loop12 가 '키 없이' 재현되는 데 필요한 입력 캐시(4개).
+#   이 4개는 공개 DART 공시의 파생 발췌(원문값·주석제목·개념코드)로 키·비밀 없음(검증됨).
+out/*
+!out/results/
+!out/.gitkeep
+!out/loop3_judgments.json
+!out/loop10_judgments.json
+!out/loop10_expansion_census.json
+!out/loop11_judgments.json
+
+# ── python ───────────────────────────────────────────────────
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+.pytest_cache/
+*.log
+
+# ── claude 로컬 상태 (기계·세션 종속) ────────────────────────
+.claude/scheduled_tasks.lock
+.claude/settings.local.json
+
+# ── OS / 편집기 ──────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
