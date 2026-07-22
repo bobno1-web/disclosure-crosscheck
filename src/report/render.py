@@ -154,6 +154,16 @@ def queue_entry(company: str, view: dict) -> dict | None:
     # horizontal(bond): recon 닫힘 + CF 발행 존재(D45) → 개별 대사 불가 유보
     cf = view.get("cf_issuance") or []
     if cf:
+        # 발행 근거 외부공시(loop16) — 있으면 '무엇을 확인하면 되는지'를 회차·발행일까지 구체화(판정·큐 자격 불변).
+        ev = view.get("external_evidence") or {}
+        n_iss = ev.get("n_current") or 0
+        extra = ""
+        if n_iss:
+            pp = ev.get("fta_private_won")
+            mix = "공모" + ("+사모" if pp else "")
+            rc = f" · 상환 표시 {ev.get('n_redemptions')}회(참고)" if ev.get("n_redemptions") else ""
+            extra = (f" [발행 근거] DART 공시(발행실적·증권신고서)에 당기 회사채 발행 {n_iss}회({mix}, 발행일·권면총액){rc}"
+                     f" → 사람이 이 회차가 명세표에 있는지 대조하면 5분 내 확인. 발행만 확인이고 상환·잔액 완독은 커버리지 한계로 불가.")
         return {
             "company": company, "item_id": iid, "reason_kind": "사채_개별대사불가",
             "residual_won": None, "note_title": None,
@@ -161,7 +171,8 @@ def queue_entry(company: str, view: dict) -> dict | None:
             "cf_issuance": cf, "candidate_cells": [],
             "what_untagged": "개별 사채가 발행일과 함께 열거된 닫힌 표 부재(완독이 총계분해 recon 수준)",
             "what_to_check": (f"명세표 완독이 총계분해(recon) 수준이라 개별 사채 열거를 다 못 읽음. CF 사채발행 {len(cf)}건"
-                              f" 실재 → 원문 사채명세표에서 당기 발행 개별사채가 있는지 확인(있으면 정상, 없으면 단일출처)."),
+                              f" 실재 → 원문 사채명세표에서 당기 발행 개별사채가 있는지 확인(있으면 정상, 없으면 단일출처).{extra}"),
+            "external_evidence": ev or None,
             "source_tr_spans": [],
         }
     return None
@@ -324,5 +335,18 @@ def render_queue(entries: list) -> str:
         if e.get("cf_issuance"):
             L.append("- CF 사채발행 인용: "
                      + ", ".join(f"`{c.get('code')}`={_won(c.get('value_won'))}" for c in e["cf_issuance"][:4]))
+        ev = e.get("external_evidence")
+        if ev and ev.get("n_current"):
+            pp = ev.get("fta_private_won")
+            L.append(f"- 발행 근거(DART 공시 · 회사채 {ev.get('n_current')}회 · 권면합 {_won(ev.get('fta_sum_won'))}"
+                     + (f" · 공모 {_won(ev.get('fta_public_won'))}+사모 {_won(pp)}" if pp else "") + "):")
+            for r in (ev.get("issues") or [])[:8]:
+                L.append(f"  - {r.get('date')} {r.get('knd')} {r.get('offer')} 권면 {_won(r.get('facvalu_won'))} "
+                         f"만기 {r.get('mtd')} [{r.get('source')}]")
+            if ev.get("n_redemptions"):
+                L.append(f"  - 상환 표시 {ev.get('n_redemptions')}회(참고 — 커버리지 창 내, 판정·등식 무참조): "
+                         + ", ".join(f"{r.get('date')} {_won(r.get('facvalu_won'))}" for r in (ev.get("redemptions") or [])[:4]))
+            if (ev.get("outstanding") or {}).get("total_won"):
+                L.append(f"  - 미상환 사채 잔액(참고): {_won(ev['outstanding']['total_won'])} (잔액 완독 불가, 판정 무참조)")
         L.append("")
     return "\n".join(L)

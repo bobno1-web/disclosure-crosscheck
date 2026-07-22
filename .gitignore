@@ -22,6 +22,8 @@ out/*
 !out/loop10_judgments.json
 !out/loop10_expansion_census.json
 !out/loop11_judgments.json
+!out/loop16_bond_evidence.json
+!out/loop16_prospectus_census.json
 
 # ── python ───────────────────────────────────────────────────
 __pycache__/

@@ -1,7 +1,20 @@
 #!/usr/bin/env bash
-# disclosure-crosscheck — 키 없이 재현되는 채점 실행(경로 A). macOS/Linux/Git Bash.
-# 저장된 판정 캐시(out/loop*_judgments.json, 공개 DART 파생)에서 결정론 재파생 — API 키 불필요.
-# 원본 라이브 실행(경로 B)은 README 참고(.env 의 OPENDART_API_KEY 만 필요 — 배관은 저장소에 편입돼 있다).
+# disclosure-crosscheck 웹 실행기 — 실행하면 브라우저에서 회사 교차검증(재무제표·주석). macOS/Linux/Git Bash.
+# 미리 돌려둔 캐시 회사는 키 없이 즉시. 새 회사만 OPENDART 키를 화면에서 입력.
 set -euo pipefail
 cd "$(dirname "$0")"
-python harness/grade_loop12.py
+
+if command -v python3 >/dev/null 2>&1; then PY=python3
+elif command -v python >/dev/null 2>&1; then PY=python
+else
+  echo "[!] Python 이 필요합니다. https://www.python.org/downloads/ 에서 설치 후 다시 실행하세요."; exit 1
+fi
+
+if ! "$PY" -c "import flask" >/dev/null 2>&1; then
+  echo "[*] Flask 를 설치합니다 (최초 1회)..."
+  "$PY" -m pip install flask
+fi
+
+echo "[*] 빈 포트를 자동으로 찾아 서버를 시작합니다(5000 충돌 없음). 브라우저가 자동으로 열립니다."
+echo "    열리지 않으면 콘솔에 표시된 http://127.0.0.1:포트 주소를 직접 여세요. Ctrl+C 로 종료."
+exec "$PY" app.py

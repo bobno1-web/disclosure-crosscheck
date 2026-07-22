@@ -36,14 +36,18 @@
 ```
 "사채 주석을 찾아라"라고 하지 않는다. **"이 개념코드 셀을 가진 출처를 채워라"**라고 한다.
 
-## LLM 의 자리 — 아직 필요한지도 모른다
+## LLM 의 자리 — 탐색(후보 제시)만, 확정은 언제나 코드 (루프15, D60)
 주석 셀은 XBRL 태깅돼 있다: `<TE ACODE="ifrs-full_..." ACONTEXT="CFY2025dFY">1,234</TE>`
 편입 배관(`src/fetch/_opendart/da_notes.py`)이 이 방식으로 셀·단위·기간을 LLM 없이 결정론 파싱한다.
 
-- **기본 설계: LLM 0.**
-- LLM 도입은 루프 0 태깅률이 낮을 때만 검토. 도입해도 표 한 장 단위로만 준다(주석 전체 컨텍스트 금지 —
-  qoe surface 토큰 폭증의 원인). 반복 실행(repeat N)도 안 한다.
-- `src/closure/`, `src/crosscheck/` 에는 LLM 호출이 단 한 줄도 없다. **훅이 강제한다.**
+- **판정 엔진은 LLM 0.** `src/closure/`·`src/crosscheck/`·`src/report/`·`app.py`·`templates/` 에 LLM 호출이 단
+  한 줄도 없다. **pre-commit [1] 훅이 강제한다.**
+- **탐색 계층에만 LLM(루프15, `src/locate/`).** 코드(XBRL 태깅)가 못 찾아 '판정 유보'된 건을, 표 한 장 단위 LLM
+  (Haiku 급)이 뒤져 후보 행을 지목한다 — **분류·국소화까지만**. 그 후보를 **코드가** 원문대조·등식(0 닫힘)·동축
+  (axis_family)으로 재확인해 닫히면 승격한다. LLM 답이 틀려도 이 코드 게이트가 막아 오탐을 못 만든다(승격 실패=유보
+  유지). LLM 호출은 `src/locate/classify.py` 한 곳에만 산다.
+- **경제성([[efficient-resources]]):** 표 한 장 단위(문서 전체 금지)·(회사×표×질문) 캐시(재호출 0)·저가 모델·repeat
+  N 금지·호출 상한 로그. 연결(CFS) 스코프는 문서구조 앵커로 결정론 유지(LLM 으로 연결/별도 판단 금지).
 
 ## 출력 라벨 — 이 4종만 존재한다
 | 라벨 | 조건 |
@@ -71,6 +75,7 @@
 - `closure-before-absence.md` · `precision-over-recall.md` · `no-keyword-heuristics.md`
 - `no-hardcoding.md` · `citations-mandatory.md` · `golden-set-integrity.md` · `codes-from-observation.md`(Loop 0 추가)
 - `no-scorecard-tampering.md`(Loop 5 추가 — 하네스 채점을 상수로 무력화 금지, 미달은 ❌)
+- `efficient-resources.md`(Loop 15 추가 — Subagent·LLM 적극 활용하되 낭비 금지: LLM 은 탐색만·표 단위·캐시·저가 모델)
 
 ## 배관 편입 (자기완결 — 루프12 공개 준비)
 OpenDART 수집·주석 슬라이싱·셀 수확 배관은 **`src/fetch/_opendart/` 에 편입**돼 있다(외부 저장소 의존 0,
@@ -182,6 +187,101 @@ OpenDART 수집·주석 슬라이싱·셀 수확 배관은 **`src/fetch/_opendar
   '독립 재계산'은 같은 item_view 필드를 써 **구현 충실도만** 증명(준-동어반복), 술어 정당성은 원문 대조로만 — 리포트에 병기.
   회귀: loop3·loop10 판정 완전 재현, 오탐 0(엔진 미변경, 채점은 루프11 실측 결정론 재파생). 통과기준 전 ✅.
   → `out/loop12_report.md`·`loop12_capabilities.md`·`loop12_demo.md`, `harness/grade_loop12.py`. 규약 D57.
+- **Loop 13 (완료 — 웹 UI 실행기: 표현 계층, 판정 엔진 불변)**: 새 판정 로직·항목·축 0. 진입점이 grade 채점
+  스크립트뿐(콘솔·한글깨짐)이라 사람이 못 쓰던 것을, audit-tracker 처럼 `.bat` 더블클릭 → 브라우저 → 회사 입력 →
+  6항목+사채 판정으로 전환. **`app.py`(Flask)·`templates/`** 신설(표현 계층) — item_view 를 화면 카드·closure 등식·
+  삼각대사(주석↔BS↔CF)·사람확인 큐로 **옮기기만**(라벨 왜곡 0). 판정 엔진(closure·crosscheck·judge)·산출(report)
+  **수정 0**, `app.measure_live` 는 grade_loop11.measure 와 동일 순서로 엔진 호출만(재정의 0, 하네스가 구조 확인).
+  **캐시 우선**: 미리 돌린 80사는 저장된 엔진 raw 판정(out/loop11_judgments.json)을 **키 없이 즉시**(네트워크 0),
+  새 회사만 화면 입력 키로 라이브 1회. **키 안전**: 메모리만 — 파일·로그·매니페스트에 안 남김(request_hash 가
+  crtfc_key 제외 + 라우트 즉시 폐기 + 캐시경로 키 미사용을 실측). **정직성 UI**: 유보=실패 아님("사람확인 필요"),
+  발화 0="이 표본 공시 갭 없음", 헤드라인=검증(닫힘)률(태깅률≠검증률 2층 유지). 한글 웹(UTF-8)로 콘솔 인코딩 원천
+  해소. **엔진 불변(실측)**: 웹 판정==loop12 raw(항목별 분포·큐 **265**·발화 **0** 완전 재현), 게이트·오탐 0.
+  pre-commit [1] LLM 봉인에 `app.py`·`templates/*` 추가. → `app.py`, `templates/`, `harness/grade_loop13.py`,
+  `out/loop13_report.md`. 규약 D58.
+- **Loop 14 (완료 — UI 디자인 통일 + 다중 회사 실행, 표현 계층 엔진 불변)**: 새 판정 로직 0. (a) **디자인 통일**:
+  계열 프로젝트 audit-issue-tracker 의 `src/web/templates/base.html` 을 실측해 그 디자인 언어(라이트 팔레트
+  `--accent:#2b5f93`·`--bg:#f4f6f9`, 반경 14px, 상단 브랜드바 `.topbar`/`.brand-mark`, 흰 카드+미묘한 그림자,
+  system-ui/Pretendard, `.sitefoot`)를 `templates/` 에 전면 채용. 도구 고유요소(판정 4종 배지·삼각 대사·사람확인 큐)는
+  그 톤 안에서, **태깅률≠검증률 2층은 그들의 `.termrow`/`.termlabel` 관용구로** 표현. (b) **다중 회사**: `split_queries`
+  가 줄바꿈·쉼표·전각쉼표 균일 분리(순서 보존·누락 0), `process` 순차 처리(캐시 우선), **실패도 카드로 사유 표시**(조용한
+  스킵 0). 6사 혼합입력 스모크 통과. (c) **엔진 불변(실측)**: 배치 판정 == 개별 판정 == loop12 raw(항목별 분포·큐 **265**·
+  발화 **0** 완전 재현). app 변경은 입력 파싱 + 존재층(present) 요약 파생뿐, 판정 라벨·수치 불변. 키 안전·LLM 0·pre-commit
+  봉인 불변. → `app.py`, `templates/`, `harness/grade_loop14.py`, `out/loop14_report.md`. 규약 D59.
+- **Loop 15 (완료 — LLM 탐색 폴백(확정은 코드) + UI 사람언어 재설계, 판정 엔진 불변)**: 두 축을 한 루프로. (A) **LLM
+  탐색 폴백** — 코드가 못 찾아 '판정 유보'된 잔차_미완독 건을 표 한 장 단위 LLM(Haiku)이 뒤져 후보 행을 지목하고,
+  **코드가** 원문대조·등식(0 닫힘)·동축(axis_family) **3중 게이트**로 재확인해 승격(D60). 신설 탐색 계층 `src/locate/`
+  (catalog=물리표 카탈로그·후보추출 LLM0 · classify=Haiku 분류기 캐시·표단위·호출로그 · fallback=오케스트레이터). 판정
+  엔진(closure·crosscheck·report) **수정 0** — 승격 판정은 검증된 judge 가 닫힌 등식 위에서 낸다. LLM 은 classify.py
+  한 곳에만(라이브=stdlib urllib, 새 의존성 0; 오프라인=기록 캐시). **실측(80사)**: 사람확인 큐 **265→254**(11건 lease
+  유보→정상 승격, 전건 정상=새 발화 0=오탐 0). 승격 근거 전건 사람확인 가능(LLM 표+원문+닫힘 증명). **LLM load-bearing**:
+  arithmetic 상한 24 중 실 Haiku 는 11만 승격(총계/집계 행 후보 13 거부=정밀도 우선). **LLM 단독 승격 0**(4중 게이트
+  전부 통과, fixture 로 거짓·위조 폐기 실증). (B) **UI 사람언어 재설계**(D61) — 단일 회사·억원·연결(CFS) 기준. 항목
+  카드=이동표 등식 요약+대사표[무엇을|어디서|금액|원문버튼]+판정 배지+쉬운 한 줄. 출처별 원문보기(물리표 발췌·재구성
+  +판정셀 노란 하이라이트, 하이라이트==판정셀 하네스 확인), 개념코드·tr좌표는 '기술 정보' 토글에만(기본 숨김). 표현
+  계층이라 판정 회귀 0(항목별 분포·큐 265·발화 0 == loop12 raw). 비용: 표 단위(assert_table_unit)·캐시 히트율 100%·
+  Haiku·문서 전체 호출 0. 키 안전·판정 구역 LLM 0(훅) 불변. Step0: `efficient-resources.md` 규칙 신설 + DECISIONS
+  D60·D61(지시서 'D59'는 D59 중복이라 정정 채번). → `src/locate/`, `app.py`, `templates/`, `harness/grade_loop15.py`·
+  `probe_loop15_locate.py`, `out/loop15_report.md`·`loop15_locate_cache.json`. 규약 D60·D61.
+- **Loop 16 (완료 — 사채 발행 근거 보강: 큐·UI, 판정 엔진 불변)**: 새 판정 로직·항목·축 0. '사채는 주석 이동표가 드물어
+  유보 많음 → 외부공시로 삼각대사 보강'이라는 스펙을 **census 가 반증**(가정 위에 안 짓는다): (a) 잔액등식(기초+발행−
+  상환=기말) 재구성은 **2/30(7%)만 닫힘** — BS 유동성 사채 분리 미태깅(현재분 재분류 불가시), (b) 현대건설은 **이미
+  정상**(loop7 해결, 스펙 전제 outdated). **상환 정정**: 수시공시 0/30이나 발행실적 `repy_at='상환'` **부분 존재 6/30**
+  (커버리지 창 유계·단기물 편중 → 당기 상환 완독 불가 확증). → closure 재구성 = **데이터 파생 no-go**([[closure-before-
+  absence]]). **사용자 결정=옵션1(발행 근거 보강+유보 유지)**: 3 DART 구조화 공시 union 을 '발행 근거'로만 부착 — 발행실적
+  `detScritsIsuAcmslt`(회사채 **공모+사모**·발행일·권면·repy_at) + 증권신고서 `bdRs`(공모, 발행실적 회사채 누락 보완 —
+  케이씨씨=CP 323행뿐→bdRs 2회) + 미상환잔액 `cprndNrdmpBlce`(참고). `src/fetch/prospectus.py`(★계열A 5번째 near-miss:
+  bdRs 초기 top-level `list` misparse=0/30 가짜천장, census 확정 전 원문검증으로 `group[].list[]` 중첩 발견·정정) + 커밋
+  캐시 `out/loop16_bond_evidence.json`(95사·당기발행 **59**·사모 37·상환참고 19, 키 없이 오프라인). **발행만 '존재' 확인
+  (공모+사모), 상환·잔액은 '참고'(판정·등식 무참조)**. 판정 엔진(closure/crosscheck/judge)은 `external_evidence`·
+  `repy_at` 를 **참조조차 안 함**(구조적 판정 불변, 하네스 확인). **판정 라벨·closed·게이트 불변 7/7, 큐 265 불변(사채
+  유보 8건 보강), 새 발화 0, 승격 0.** '부재(단일출처)'는 여전히 사업보고서 내 perbond 완독만·D45. 이 루프 **LLM 호출 0**
+  (외부근거는 순수 fetch), census=결정론 subprocess(LLM subagent 0=낭비 회피, [[efficient-resources]]). 규약 D62.
+  → `src/fetch/prospectus.py`, `harness/{probe_loop16_prospectus,build_loop16_evidence,grade_loop16}.py`,
+  `out/loop16_{prospectus_census,report}.md`·`loop16_bond_evidence.json`.
+- **Loop 17 (완료 — UI 가독성 전면 개선: 표현 계층, 판정 엔진 불변)**: 새 판정 로직·항목·축 0. 실사용 검증서 나온
+  "만든 사람만 아는 화면" 문제 7건을 한 루프로 고쳤다 — app·templates 만 변경, closure·crosscheck·cells·scope **워킹트리
+  diff 0**(하네스 확인). (1) **단위 억원 전면 통일**: 원문 표 셀 내부까지. 셀 변환의 진실원천은 **엔진 판정 셀의 unit_mult**
+  (physical_tables detect_unit 은 표 밖 '(단위:백만원)' 놓쳐 1 로 오검출 → 기초·기말 배수로 변환) → 같은 사실이 대사표·등식·
+  원문 표서 같은 억원(육안 대조 100%), 원단위는 title·기술토글에만, 날짜·이자율 미변환. (2) **원문 표 `<THEAD><TH>` 헤더
+  복원**(취득원가·감가상각누계액…, 원문 실재분만·지어내기 0) + 판정 줄±맥락 **발췌**('전체 N줄 보기' 토글) + 출처 라벨.
+  (3) **상단 지표 쉬운 문장**(데이터 파생: "N개 중 M개 자동 확인 완료·K개 사람 확인 필요·이상 신호 없음") + 태깅≠검증 2층은
+  '있는지 vs 맞는지'로. **화면 가시 텍스트 금지어(닫힘·태깅·스코프·발화·flow·axis·개념족) 0**(80사 렌더 스캔). (4) **대사표↔
+  원문 번호 연결(①②③)** — 대사표 행 ↔ 소스뷰 판정 셀 같은 번호, note 는 tr_span 정합 100%(기말 행이 별도 요약표라 표에
+  없는 건 정직 집계). (5) **유보 카드 = '읽은 것/남은 것/어디를 볼지' 행동 지시**(내부어 제거, 판정은 그대로 유보). (6) **하이
+  라이트 단일색**(+승격 초록 1색). (7) **카드 라벨 사람 말**('차입금·사채', '리스'). **회귀(grade_loop17)**: 엔진 분포·큐
+  **== loop12 raw**, 승격 후 **새 발화 0**, 판정 구역 LLM 0(pre-commit 봉인), loop12·15·16 그레이더 재통과(승격 11·큐 265
+  불변). → `app.py`, `templates/{base,results}.html`, `harness/grade_loop17.py`, `out/loop17_report.md`. 규약 D63.
+- **Loop 18 (완료 — UI 정밀 수정 + 후보 지목 + 규칙 갭 census: 판정 엔진·RULES 불변)**: 루프17 실렌더 검수 결함 정정.
+  (A) **이동표 세부행 밀림 = colspan·rowspan 격자 정본 수정**(루프17 재구성이 `<TH>`·colspan·rowspan 무시 → 부모 rowspan
+  아래 자식행 밀림; HTML 표 격자 모델로 ncol 정렬 → **80사 전 원문표 tr 셀수 균일·밀림 0**, 자식 부모라벨 1회·세부행 0은 —).
+  (B) **후보 줄 자동 지목(표시용, 판정 아님)**: 유보 카드에서 |잔차|≈원문 줄 합계(원문단위 1 이하=반올림)면 **파란 강조+
+  콜아웃**(현대건설 차입금 현재가치할인차금상각·충당 사용및환입 표적) — '답이 보이는데 못 짚는' 해소, **판정은 유보 유지**.
+  (★) **규칙 갭 census(가설 0)로 스펙 §3 기전 반증**: 조정셀은 태깅됐으나 **회사별 `entity{corp}_` 고유 코드**(차입금
+  현할차상각 닫는 5사 전부 다른 entity 코드·공유 ifrs-full 0; 충당 사용및환입=표준 2코드 결합 커스텀) → RULES 추가 =
+  하드코딩([[no-hardcoding]])/의미매칭([[no-keyword-heuristics]]) → **no-go, RULES·유보 불변**(loop16 처럼 census 가 스펙
+  낙관 실측 반증). 발화 대신 (B) 후보 지목으로 사람에게 넘김. (C) 정보용 대사행 회색·'참고' 배지, CF 시차 사람말, 사채
+  3숫자 비교(명세 N건·CF·DART 발행)+발행일 표, role 언더스코어 humanize, 배지 '승격'→'자동탐색 확인', 헤더 ⇄. **원문 셀
+  원문 언더스코어(사용권자산_항공기)는 정직 보존**([[citations-mandatory]]). **회귀(grade_loop18)**: 엔진 분포·큐 == loop12,
+  새 발화 0, closure·crosscheck·cells·scope·**RULES.yaml diff 0**, LLM 0. loop12·15·16·17 재통과. → `app.py`,
+  `templates/{base,results,_form}.html`, `harness/grade_loop18.py`, `out/loop18_report.md`. 규약 D64.
+- **Loop 19 (완료 — DARTCross 디자인 시스템 실구현 + 6계정 묶기: 표현 계층, 판정 엔진 불변)**: 새 판정 로직·항목·축 0.
+  UI 목업을 **DARTCross 디자인**으로 확정 + **2페이지(랜딩+폼→결과) → 4페이지 흐름**: 랜딩(/)→인증키(/key)→회사·연도
+  (/company)→결과(/result), 각 단계표시(1 인증키›2 회사·연도›3 결과). `base.html` CSS **전면 교체**(스펙 전문 토큰:
+  크림 #fcfbf9·앰버 신호색 #854f0b/#fdf7ec·중립 #f2f0eb·세이지 체크 #a8b5a0·Pretendard 400/600/700·사방 0.5px·부드러운
+  그림자) — **초록·빨강 판정색 제거**(정상=무채색, 위험=앰버), 카드 왼쪽 세로선·회색 꽉찬배경 0. 검정 로고박스+흰 돋보기·
+  상태 아이콘은 **인라인 SVG**(CDN 의존 0=오프라인 안전, Pretendard 만 CDN). 키/회사 페이지 **보안문구·예시칸 제거**
+  (실무=키 받아 사용). 사업연도=최신 사업보고서 기준(엔진이 base_year 결정, 셀렉터는 2025 고정 — 억지 연도선택 안 함).
+  (★) **6계정 묶기**: borrowings+bond_schedule 두 축을 화면에서 '차입금·사채' **한 계정**으로 묶어 두 하위박스(재무활동
+  부채 변동/사채 명세)로 — 요약 카운트 6계정 기준, **계정 상태 규칙**(하위 하나라도 유보→사람확인·발화→이상신호)을 코드로
+  명확히(`_account_status`·`build_accounts`). **flat cards(7)·raw summary.fires·판정 라벨 불변**(그레이더 하위호환), accounts/
+  acc_* 는 파생 집계만. 루프17·18 기능(원문 **앰버** 하이라이트·①②③ 대사표·THEAD 복원·억원·후보 지목·발행 근거) 전부
+  유지(합성 sourceview 렌더로 실증). **회귀(grade_loop19)**: per_item 분포·큐 **265 == loop12 raw**(7축 전건 일치), raw
+  발화 **0**, closure·crosscheck·cells·scope·report·RULES.yaml 워킹트리 diff **0**, 판정 구역(+templates) LLM 0(pre-commit
+  [1] 봉인). 값 정합 847셀: 화면 won==엔진 raw(억원 변환만)·eok==_eok(won)·인용(원문값·tr_span) 결손 0. 통과기준 전 ✅.
+  (한계: 라이브 sourceview/후보 지목은 유효 키·연결주석 재수집 필요 — 오프라인선 캐시 판정만, 원문 하이라이트는 합성 렌더로 검증.)
+  → `templates/{base,index,key,company,results,_steps}.html`·`_{check,info,alert}.svg`, `app.py`, `harness/grade_loop19.py`,
+  `out/loop19_report.md`. 규약 D65.
 - **Loop 12 이후 (사람 결정 몫)**: 마무리 루프 종료. 능력 확장은 사람 지시 시 — (a) **닫힘률↑**: 확장 3종 유보(무형 48·
   충당 46·투자부동산 37)를 스코프/변형코드 census 로 파고들어 정합 검증 폭↑(유보 완화 아님, 닫힘률 상승으로만). (b) **CF
   방향 census 후 단일출처 편입**(무형 취득 CF↔주석 이동표 발생≥현금 census 후 cf_to_note 활성화 — D56 규율 확장). (c)

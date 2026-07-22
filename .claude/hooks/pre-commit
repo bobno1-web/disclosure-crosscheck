@@ -3,14 +3,15 @@ set -u
 fail=0
 staged=$(git diff --cached --name-only --diff-filter=ACM)
 
-# [1] 엔진·산출 구역 LLM 차단 — "LLM은 추출만, 판정은 코드"를 구조로 강제
+# [1] 엔진·산출·웹 구역 LLM 차단 — "LLM은 추출만, 판정은 코드"를 구조로 강제
 #   closure/crosscheck = 판정 엔진. report = 판정 결과·근거를 렌더(판정 인접) — 루프12에서 방어봉인 추가.
-#   report 는 판정하지 않으나(judge 결과만 옮김) LLM 으로 '요약·해석'을 끼우면 인용 위조·서사 오염의 문이 된다.
+#   app.py/templates = 웹 표현 계층(루프13) — 판정 결과를 화면에 옮길 뿐. 셋 다 LLM 으로 '요약·해석'을 끼우면
+#   인용 위조·서사 오염의 문이 된다(app.py 도 회사명·계정명 하드코딩 금지는 사람 리뷰·[2] 와 함께).
 for f in $staged; do
   case "$f" in
-    src/closure/*|src/crosscheck/*|src/report/*)
+    src/closure/*|src/crosscheck/*|src/report/*|app.py|templates/*)
       if grep -nE 'anthropic|api\.anthropic\.com|openai|messages\.create|claude-' "$f" >/dev/null 2>&1; then
-        echo "BLOCK [engine-no-llm] $f : 판정 엔진·산출 렌더에 LLM 호출. 판정·렌더는 코드가 한다."; fail=1
+        echo "BLOCK [engine-no-llm] $f : 판정 엔진·산출·웹 렌더에 LLM 호출. 판정·렌더는 코드가 한다."; fail=1
       fi ;;
   esac
 done

@@ -1,0 +1,9148 @@
+{
+ "00126380": {
+  "name": "삼성전자",
+  "base_year": 2025,
+  "n_current": 0,
+  "issues": [],
+  "fta_sum_won": null,
+  "fta_public_won": null,
+  "fta_private_won": null,
+  "n_redemptions": 0,
+  "redemptions": [],
+  "outstanding": {
+   "total_won": 14349000000,
+   "public_won": 14349000000,
+   "private_won": null
+  },
+  "sources": "발행실적(정기보고서)·증권신고서(채무증권)·미상환잔액 — DART 구조화 공시",
+  "coverage_note": "발행은 DART 공시로 확인. 상환·잔액 완독은 커버리지 창(회사별 상이·단기물 편중)으로 불가 → 상환은 '참고'로만, 잔액 완독은 사람 확인."
+ },
+ "00164779": {
+  "name": "SK하이닉스",
+  "base_year": 2025,
+  "n_current": 4,
+  "issues": [
+   {
+    "date": "2025-01-20",
+    "facvalu_won": 440000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2028-01-20",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-01-20",
+    "facvalu_won": 190000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2030-01-20",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-01-20",
+    "facvalu_won": 70000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2032-01-20",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-09-11",
+    "facvalu_won": 860940000000,
+    "offer": "사모",
+    "knd": "회사채",
+    "mtd": "2030-09-11",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   }
+  ],
+  "fta_sum_won": 1560940000000,
+  "fta_public_won": 700000000000,
+  "fta_private_won": 860940000000,
+  "n_redemptions": 0,
+  "redemptions": [],
+  "outstanding": {
+   "total_won": 15760810000000,
+   "public_won": 4200000000000,
+   "private_won": 11560810000000
+  },
+  "sources": "발행실적(정기보고서)·증권신고서(채무증권)·미상환잔액 — DART 구조화 공시",
+  "coverage_note": "발행은 DART 공시로 확인. 상환·잔액 완독은 커버리지 창(회사별 상이·단기물 편중)으로 불가 → 상환은 '참고'로만, 잔액 완독은 사람 확인."
+ },
+ "00164742": {
+  "name": "현대자동차",
+  "base_year": 2025,
+  "n_current": 245,
+  "issues": [
+   {
+    "date": "2025-01-08",
+    "facvalu_won": 1219665000000,
+    "offer": "사모",
+    "knd": "회사채",
+    "mtd": "2028-01-07",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-01-08",
+    "facvalu_won": 1147920000000,
+    "offer": "사모",
+    "knd": "회사채",
+    "mtd": "2030-01-08",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-01-08",
+    "facvalu_won": 502215000000,
+    "offer": "사모",
+    "knd": "회사채",
+    "mtd": "2028-01-07",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-01-09",
+    "facvalu_won": 150000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2029-01-09",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-01-09",
+    "facvalu_won": 60000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2030-01-09",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-01-09",
+    "facvalu_won": 50000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2027-01-13",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-01-09",
+    "facvalu_won": 30000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2030-07-09",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-01-09",
+    "facvalu_won": 10000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2027-01-12",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-01-15",
+    "facvalu_won": 160000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2029-01-15",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-01-15",
+    "facvalu_won": 30000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2030-01-15",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-01-15",
+    "facvalu_won": 10000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2029-01-12",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-01-16",
+    "facvalu_won": 80000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2028-01-14",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-01-16",
+    "facvalu_won": 50000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2031-01-16",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-01-16",
+    "facvalu_won": 40000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2027-07-16",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-01-16",
+    "facvalu_won": 30000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2030-07-16",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-01-16",
+    "facvalu_won": 20000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2028-01-13",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-01-22",
+    "facvalu_won": 828253000000,
+    "offer": "사모",
+    "knd": "회사채",
+    "mtd": "2028-01-18",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-01-22",
+    "facvalu_won": 732500000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2028-01-22",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-01-22",
+    "facvalu_won": 455179000000,
+    "offer": "사모",
+    "knd": "회사채",
+    "mtd": "2027-06-15",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-01-22",
+    "facvalu_won": 373074000000,
+    "offer": "사모",
+    "knd": "회사채",
+    "mtd": "2027-06-15",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-01-22",
+    "facvalu_won": 256775000000,
+    "offer": "사모",
+    "knd": "회사채",
+    "mtd": "2026-01-15",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "상환"
+   },
+   {
+    "date": "2025-01-22",
+    "facvalu_won": 124291000000,
+    "offer": "사모",
+    "knd": "회사채",
+    "mtd": "2029-01-16",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-01-22",
+    "facvalu_won": 115911000000,
+    "offer": "사모",
+    "knd": "회사채",
+    "mtd": "2029-06-15",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-01-23",
+    "facvalu_won": 80000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2030-06-20",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-01-23",
+    "facvalu_won": 40000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2028-01-23",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-01-23",
+    "facvalu_won": 30000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2030-07-23",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-02-06",
+    "facvalu_won": 50000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2028-02-04",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-02-06",
+    "facvalu_won": 30000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2030-02-06",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-02-06",
+    "facvalu_won": 10000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2028-02-03",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-02-07",
+    "facvalu_won": 200000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2028-02-07",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-02-13",
+    "facvalu_won": 50000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2028-02-11",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-02-18",
+    "facvalu_won": 120000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2028-02-18",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-02-18",
+    "facvalu_won": 70000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2030-02-18",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-02-18",
+    "facvalu_won": 50000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2027-02-18",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-02-18",
+    "facvalu_won": 40000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2030-08-16",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-02-18",
+    "facvalu_won": 30000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2031-02-18",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-02-18",
+    "facvalu_won": 10000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2029-02-16",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-02-24",
+    "facvalu_won": 50000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2027-11-24",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-03-07",
+    "facvalu_won": 70000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2030-03-07",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-03-07",
+    "facvalu_won": 20000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2028-03-07",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-03-07",
+    "facvalu_won": 10000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2030-03-06",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-03-12",
+    "facvalu_won": 986709000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2029-10-15",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-03-12",
+    "facvalu_won": 620881000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2026-03-16",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "상환"
+   },
+   {
+    "date": "2025-03-12",
+    "facvalu_won": 493354000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2027-12-15",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-03-12",
+    "facvalu_won": 141381000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2031-04-15",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-03-12",
+    "facvalu_won": 88533000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2032-06-15",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-03-12",
+    "facvalu_won": 53120000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2031-04-15",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-03-19",
+    "facvalu_won": 50000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2030-03-19",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-03-19",
+    "facvalu_won": 20000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2029-03-19",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-03-21",
+    "facvalu_won": 72175000000,
+    "offer": "사모",
+    "knd": "회사채",
+    "mtd": "2027-03-19",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-03-25",
+    "facvalu_won": 1147920000000,
+    "offer": "사모",
+    "knd": "회사채",
+    "mtd": "2027-03-25",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-03-25",
+    "facvalu_won": 1076175000000,
+    "offer": "사모",
+    "knd": "회사채",
+    "mtd": "2030-03-27",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-03-25",
+    "facvalu_won": 932685000000,
+    "offer": "사모",
+    "knd": "회사채",
+    "mtd": "2027-03-25",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-03-25",
+    "facvalu_won": 645705000000,
+    "offer": "사모",
+    "knd": "회사채",
+    "mtd": "2030-03-27",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-03-25",
+    "facvalu_won": 502215000000,
+    "offer": "사모",
+    "knd": "회사채",
+    "mtd": "2032-03-29",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-03-26",
+    "facvalu_won": 73365000000,
+    "offer": "사모",
+    "knd": "회사채",
+    "mtd": "2028-03-26",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-03-27",
+    "facvalu_won": 60000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2030-03-27",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-03-27",
+    "facvalu_won": 50000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2027-09-27",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-04-07",
+    "facvalu_won": 100000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2028-04-07",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-04-07",
+    "facvalu_won": 80000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2030-04-05",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-04-07",
+    "facvalu_won": 10000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2030-04-04",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-04-15",
+    "facvalu_won": 100000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2028-04-14",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-04-15",
+    "facvalu_won": 80000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2030-04-15",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-04-15",
+    "facvalu_won": 50000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2030-10-15",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-04-15",
+    "facvalu_won": 40000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2028-04-14",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-04-15",
+    "facvalu_won": 20000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2028-04-14",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-04-15",
+    "facvalu_won": 10000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2028-04-13",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-04-23",
+    "facvalu_won": 200000000000,
+    "offer": "공모",
+    "knd": "회사채(녹색채권)",
+    "mtd": "2030-04-23",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-04-23",
+    "facvalu_won": 160000000000,
+    "offer": "공모",
+    "knd": "회사채(녹색채권)",
+    "mtd": "2028-04-21",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-04-23",
+    "facvalu_won": 50000000000,
+    "offer": "공모",
+    "knd": "회사채(녹색채권)",
+    "mtd": "2028-04-20",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-04-23",
+    "facvalu_won": 10000000000,
+    "offer": "공모",
+    "knd": "회사채(녹색채권)",
+    "mtd": "2030-06-21",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-04-29",
+    "facvalu_won": 85800000000,
+    "offer": "사모",
+    "knd": "회사채",
+    "mtd": "2028-04-28",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-04-30",
+    "facvalu_won": 836174000000,
+    "offer": "사모",
+    "knd": "회사채",
+    "mtd": "2028-04-17",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-04-30",
+    "facvalu_won": 588309000000,
+    "offer": "사모",
+    "knd": "회사채",
+    "mtd": "2027-09-15",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-04-30",
+    "facvalu_won": 256790000000,
+    "offer": "사모",
+    "knd": "회사채",
+    "mtd": "2027-09-15",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-04-30",
+    "facvalu_won": 256661000000,
+    "offer": "사모",
+    "knd": "회사채",
+    "mtd": "2026-05-15",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "상환"
+   },
+   {
+    "date": "2025-04-30",
+    "facvalu_won": 116370000000,
+    "offer": "사모",
+    "knd": "회사채",
+    "mtd": "2029-08-15",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-04-30",
+    "facvalu_won": 107661000000,
+    "offer": "사모",
+    "knd": "회사채",
+    "mtd": "2029-04-16",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-05-09",
+    "facvalu_won": 50000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2030-05-08",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-05-09",
+    "facvalu_won": 40000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2028-05-09",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-05-09",
+    "facvalu_won": 30000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2030-06-21",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-05-12",
+    "facvalu_won": 100000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2028-05-12",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-05-12",
+    "facvalu_won": 90000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2030-11-12",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-05-12",
+    "facvalu_won": 30000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2030-05-10",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-05-12",
+    "facvalu_won": 20000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2030-06-20",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-05-12",
+    "facvalu_won": 10000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2029-05-11",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-05-21",
+    "facvalu_won": 140100000000,
+    "offer": "사모",
+    "knd": "회사채",
+    "mtd": "2027-05-21",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-05-22",
+    "facvalu_won": 523860000000,
+    "offer": "사모",
+    "knd": "회사채",
+    "mtd": "2027-11-22",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-05-22",
+    "facvalu_won": 70000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2030-11-22",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-05-22",
+    "facvalu_won": 50000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2029-05-22",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-05-22",
+    "facvalu_won": 20000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2030-06-20",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-05-22",
+    "facvalu_won": 10000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2030-05-21",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-05-23",
+    "facvalu_won": 80000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2030-05-23",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-05-23",
+    "facvalu_won": 70000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2028-05-23",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-05-29",
+    "facvalu_won": 30000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2030-05-29",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-06-05",
+    "facvalu_won": 100000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2026-06-05",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-06-05",
+    "facvalu_won": 50000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2028-06-05",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-06-09",
+    "facvalu_won": 130000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2028-06-09",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-06-09",
+    "facvalu_won": 70000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2027-06-09",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-06-11",
+    "facvalu_won": 937277000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2029-12-17",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-06-11",
+    "facvalu_won": 642835000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2026-06-15",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-06-11",
+    "facvalu_won": 626764000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2028-08-15",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-06-11",
+    "facvalu_won": 358725000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2028-08-15",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-06-11",
+    "facvalu_won": 193224000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2030-06-17",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-06-11",
+    "facvalu_won": 89294000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2032-07-15",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-06-11",
+    "facvalu_won": 53579000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2030-07-15",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-06-12",
+    "facvalu_won": 52050000000,
+    "offer": "사모",
+    "knd": "회사채",
+    "mtd": "2028-06-12",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-06-13",
+    "facvalu_won": 50000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2030-06-13",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-06-18",
+    "facvalu_won": 50000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2030-06-18",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-06-18",
+    "facvalu_won": 40000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2030-06-18",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-06-18",
+    "facvalu_won": 20000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2029-06-18",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-06-18",
+    "facvalu_won": 10000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2030-06-20",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-06-23",
+    "facvalu_won": 1434900000000,
+    "offer": "사모",
+    "knd": "회사채",
+    "mtd": "2028-06-23",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-06-23",
+    "facvalu_won": 860940000000,
+    "offer": "사모",
+    "knd": "회사채",
+    "mtd": "2030-06-24",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-06-23",
+    "facvalu_won": 717450000000,
+    "offer": "사모",
+    "knd": "회사채",
+    "mtd": "2032-06-23",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-06-23",
+    "facvalu_won": 573960000000,
+    "offer": "사모",
+    "knd": "회사채",
+    "mtd": "2027-06-23",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-06-23",
+    "facvalu_won": 100000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2026-06-23",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-06-23",
+    "facvalu_won": 20000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2030-06-21",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-06-26",
+    "facvalu_won": 1011432000000,
+    "offer": "사모",
+    "knd": "회사채",
+    "mtd": "2031-06-26",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-06-26",
+    "facvalu_won": 40000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2030-06-26",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-06-26",
+    "facvalu_won": 20000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2028-06-26",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-06-27",
+    "facvalu_won": 50000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2028-06-27",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-07-03",
+    "facvalu_won": 50000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2027-12-29",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-07-04",
+    "facvalu_won": 140000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2027-07-02",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-07-04",
+    "facvalu_won": 20000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2030-07-04",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-07-07",
+    "facvalu_won": 20000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2029-07-06",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-07-09",
+    "facvalu_won": 50000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2028-07-07",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-07-11",
+    "facvalu_won": 60000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2030-07-11",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-07-11",
+    "facvalu_won": 40000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2028-07-11",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-07-11",
+    "facvalu_won": 20000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2027-07-09",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-07-17",
+    "facvalu_won": 180000000000,
+    "offer": "공모",
+    "knd": "회사채(녹색채권)",
+    "mtd": "2030-07-17",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-07-17",
+    "facvalu_won": 50000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2030-07-17",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-07-17",
+    "facvalu_won": 30000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2027-07-16",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-07-17",
+    "facvalu_won": 20000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2028-07-17",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-07-18",
+    "facvalu_won": 200000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2028-07-18",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-07-25",
+    "facvalu_won": 40000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2030-07-25",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-07-30",
+    "facvalu_won": 825713000000,
+    "offer": "사모",
+    "knd": "회사채",
+    "mtd": "2028-07-17",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-07-30",
+    "facvalu_won": 495686000000,
+    "offer": "사모",
+    "knd": "회사채",
+    "mtd": "2028-01-18",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-07-30",
+    "facvalu_won": 330027000000,
+    "offer": "사모",
+    "knd": "회사채",
+    "mtd": "2028-01-18",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-07-30",
+    "facvalu_won": 256331000000,
+    "offer": "사모",
+    "knd": "회사채",
+    "mtd": "2026-08-17",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-07-30",
+    "facvalu_won": 126931000000,
+    "offer": "사모",
+    "knd": "회사채",
+    "mtd": "2029-06-15",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-07-30",
+    "facvalu_won": 115739000000,
+    "offer": "사모",
+    "knd": "회사채",
+    "mtd": "2029-11-15",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-07-31",
+    "facvalu_won": 30000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2030-12-20",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-07-31",
+    "facvalu_won": 10000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2027-07-30",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-08-06",
+    "facvalu_won": 30000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2032-08-06",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-08-06",
+    "facvalu_won": 10000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2030-08-06",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-08-08",
+    "facvalu_won": 100000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2026-08-06",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-08-12",
+    "facvalu_won": 50000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2026-08-12",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-08-14",
+    "facvalu_won": 624600000000,
+    "offer": "사모",
+    "knd": "회사채",
+    "mtd": "2031-05-19",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-08-14",
+    "facvalu_won": 347000000000,
+    "offer": "사모",
+    "knd": "회사채",
+    "mtd": "2031-05-19",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-08-22",
+    "facvalu_won": 70000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2030-08-22",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-08-22",
+    "facvalu_won": 50000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2031-02-21",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-08-22",
+    "facvalu_won": 40000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2030-08-21",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-08-22",
+    "facvalu_won": 30000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2030-08-22",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-08-22",
+    "facvalu_won": 20000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2032-08-20",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-08-22",
+    "facvalu_won": 10000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2028-08-21",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-08-27",
+    "facvalu_won": 40000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2028-08-25",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-08-27",
+    "facvalu_won": 30000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2029-08-27",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-08-27",
+    "facvalu_won": 10000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2028-08-24",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-08-28",
+    "facvalu_won": 150000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2028-08-28",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-08-28",
+    "facvalu_won": 110000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2030-08-28",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-08-28",
+    "facvalu_won": 20000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2028-08-25",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-09-04",
+    "facvalu_won": 392895000000,
+    "offer": "사모",
+    "knd": "회사채",
+    "mtd": "2028-09-05",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-09-05",
+    "facvalu_won": 150000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2030-09-05",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-09-05",
+    "facvalu_won": 50000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2028-09-05",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-09-05",
+    "facvalu_won": 20000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2030-09-04",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-09-11",
+    "facvalu_won": 50000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2030-09-10",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-09-17",
+    "facvalu_won": 990081000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2030-04-15",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-09-17",
+    "facvalu_won": 604093000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2028-07-17",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-09-17",
+    "facvalu_won": 588309000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2026-09-15",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-09-17",
+    "facvalu_won": 385988000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2028-07-17",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-09-17",
+    "facvalu_won": 143476000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2032-01-15",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-09-17",
+    "facvalu_won": 110000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2027-09-17",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-09-17",
+    "facvalu_won": 87758000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2033-01-18",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-09-17",
+    "facvalu_won": 52661000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2032-01-15",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-09-18",
+    "facvalu_won": 1004430000000,
+    "offer": "사모",
+    "knd": "회사채",
+    "mtd": "2030-09-18",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-09-18",
+    "facvalu_won": 430470000000,
+    "offer": "사모",
+    "knd": "회사채",
+    "mtd": "2030-09-18",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-09-22",
+    "facvalu_won": 40000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2030-09-20",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-09-22",
+    "facvalu_won": 20000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2030-12-17",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-09-26",
+    "facvalu_won": 130000000000,
+    "offer": "공모",
+    "knd": "회사채(사회적채권)",
+    "mtd": "2028-09-26",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-09-26",
+    "facvalu_won": 70000000000,
+    "offer": "공모",
+    "knd": "회사채(사회적채권)",
+    "mtd": "2030-09-26",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-09-26",
+    "facvalu_won": 50000000000,
+    "offer": "공모",
+    "knd": "회사채(사회적채권)",
+    "mtd": "2028-09-26",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-10-01",
+    "facvalu_won": 41268000000,
+    "offer": "사모",
+    "knd": "회사채",
+    "mtd": "2027-10-01",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-10-02",
+    "facvalu_won": 50000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2027-09-30",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-10-02",
+    "facvalu_won": 30000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2030-10-02",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-10-02",
+    "facvalu_won": 20000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2029-10-02",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-10-02",
+    "facvalu_won": 10000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2030-10-01",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-10-20",
+    "facvalu_won": 170000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2028-10-20",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-10-20",
+    "facvalu_won": 40000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2027-10-20",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-10-20",
+    "facvalu_won": 30000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2027-03-19",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-10-20",
+    "facvalu_won": 10000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2027-10-19",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-10-22",
+    "facvalu_won": 70000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2028-10-20",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-10-22",
+    "facvalu_won": 50000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2030-10-22",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-10-22",
+    "facvalu_won": 30000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2029-01-22",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-10-22",
+    "facvalu_won": 20000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2028-10-19",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-10-30",
+    "facvalu_won": 80000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2028-10-30",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-10-30",
+    "facvalu_won": 60000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2030-10-30",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-10-30",
+    "facvalu_won": 50000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2029-10-30",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-10-30",
+    "facvalu_won": 40000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2030-10-30",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-10-30",
+    "facvalu_won": 10000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2028-04-28",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-11-04",
+    "facvalu_won": 25000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2028-11-03",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-11-05",
+    "facvalu_won": 1004430000000,
+    "offer": "사모",
+    "knd": "회사채",
+    "mtd": "2028-10-15",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-11-12",
+    "facvalu_won": 988273000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2030-09-16",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-11-12",
+    "facvalu_won": 595484000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2026-11-16",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-11-12",
+    "facvalu_won": 593676000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2028-11-15",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-11-12",
+    "facvalu_won": 394598000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2028-11-15",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-11-12",
+    "facvalu_won": 152846000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2032-03-15",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-11-12",
+    "facvalu_won": 88189000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2033-03-15",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-11-12",
+    "facvalu_won": 52905000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2032-03-15",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-11-13",
+    "facvalu_won": 60000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2028-11-13",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-11-13",
+    "facvalu_won": 40000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2027-11-12",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-11-13",
+    "facvalu_won": 20000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2027-11-12",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-11-13",
+    "facvalu_won": 10000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2030-12-20",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-11-21",
+    "facvalu_won": 100000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2028-11-21",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-11-21",
+    "facvalu_won": 70000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2030-11-21",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-11-21",
+    "facvalu_won": 10000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2028-11-20",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-11-26",
+    "facvalu_won": 110000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2027-11-26",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-11-26",
+    "facvalu_won": 100000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2028-11-24",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-11-26",
+    "facvalu_won": 90000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2028-11-24",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-11-26",
+    "facvalu_won": 50000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2027-11-26",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-11-26",
+    "facvalu_won": 40000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2030-11-26",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-11-26",
+    "facvalu_won": 10000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2028-11-23",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-12-03",
+    "facvalu_won": 200000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2028-12-01",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-12-04",
+    "facvalu_won": 236000000000,
+    "offer": "사모",
+    "knd": "회사채",
+    "mtd": "2030-02-26",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-12-04",
+    "facvalu_won": 221250000000,
+    "offer": "사모",
+    "knd": "회사채",
+    "mtd": "2030-02-26",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-12-04",
+    "facvalu_won": 205170000000,
+    "offer": "사모",
+    "knd": "회사채",
+    "mtd": "2028-12-04",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-12-10",
+    "facvalu_won": 140000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2028-12-08",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-12-10",
+    "facvalu_won": 70000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2030-12-10",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-12-10",
+    "facvalu_won": 20000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2029-12-10",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-12-11",
+    "facvalu_won": 180000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2027-12-10",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-12-11",
+    "facvalu_won": 20000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2027-12-09",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-12-11",
+    "facvalu_won": 10000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2028-12-11",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-12-12",
+    "facvalu_won": 79422000000,
+    "offer": "사모",
+    "knd": "회사채",
+    "mtd": "2027-12-12",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-12-17",
+    "facvalu_won": 100000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2028-12-15",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-12-17",
+    "facvalu_won": 40000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2030-12-17",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-12-17",
+    "facvalu_won": 20000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2030-12-17",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-12-17",
+    "facvalu_won": 10000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2031-06-20",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-12-19",
+    "facvalu_won": 120000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2028-12-19",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-12-19",
+    "facvalu_won": 50000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2031-02-19",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-12-19",
+    "facvalu_won": 40000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2030-12-20",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-12-19",
+    "facvalu_won": 20000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2029-12-19",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-12-19",
+    "facvalu_won": 10000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2030-12-19",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-12-24",
+    "facvalu_won": 100000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2026-12-24",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-12-24",
+    "facvalu_won": 50000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2027-12-24",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-12-30",
+    "facvalu_won": 100000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2027-12-30",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   }
+  ],
+  "fta_sum_won": 44954855000000,
+  "fta_public_won": 21181513000000,
+  "fta_private_won": 23773342000000,
+  "n_redemptions": 3,
+  "redemptions": [
+   {
+    "date": "2025-03-12",
+    "facvalu_won": 620881000000,
+    "offer": "공모",
+    "mtd": "2026-03-16",
+    "knd": "회사채"
+   },
+   {
+    "date": "2025-01-22",
+    "facvalu_won": 256775000000,
+    "offer": "사모",
+    "mtd": "2026-01-15",
+    "knd": "회사채"
+   },
+   {
+    "date": "2025-04-30",
+    "facvalu_won": 256661000000,
+    "offer": "사모",
+    "mtd": "2026-05-15",
+    "knd": "회사채"
+   }
+  ],
+  "outstanding": {
+   "total_won": 133397165000000,
+   "public_won": 56389944000000,
+   "private_won": 77007221000000
+  },
+  "sources": "발행실적(정기보고서)·증권신고서(채무증권)·미상환잔액 — DART 구조화 공시",
+  "coverage_note": "발행은 DART 공시로 확인. 상환·잔액 완독은 커버리지 창(회사별 상이·단기물 편중)으로 불가 → 상환은 '참고'로만, 잔액 완독은 사람 확인."
+ },
+ "00155319": {
+  "name": "POSCO홀딩스",
+  "base_year": 2025,
+  "n_current": 2,
+  "issues": [
+   {
+    "date": "2025-05-07",
+    "facvalu_won": 570640000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2030-05-07",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-05-07",
+    "facvalu_won": 427980000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2035-05-07",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   }
+  ],
+  "fta_sum_won": 998620000000,
+  "fta_public_won": 998620000000,
+  "fta_private_won": null,
+  "n_redemptions": 0,
+  "redemptions": [],
+  "outstanding": {
+   "total_won": 1048939000000,
+   "public_won": 1048939000000,
+   "private_won": null
+  },
+  "sources": "발행실적(정기보고서)·증권신고서(채무증권)·미상환잔액 — DART 구조화 공시",
+  "coverage_note": "발행은 DART 공시로 확인. 상환·잔액 완독은 커버리지 창(회사별 상이·단기물 편중)으로 불가 → 상환은 '참고'로만, 잔액 완독은 사람 확인."
+ },
+ "00356361": {
+  "name": "LG화학",
+  "base_year": 2025,
+  "n_current": 12,
+  "issues": [
+   {
+    "date": "2025-01-24",
+    "facvalu_won": 380000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2028-01-24",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-01-24",
+    "facvalu_won": 130000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2030-01-24",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-01-24",
+    "facvalu_won": 90000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2032-01-23",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-02-14",
+    "facvalu_won": 640000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2027-02-14",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-02-14",
+    "facvalu_won": 590000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2028-02-14",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-02-14",
+    "facvalu_won": 310000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2030-02-14",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-02-14",
+    "facvalu_won": 60000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2032-02-14",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-04-02",
+    "facvalu_won": 1004430000000,
+    "offer": "사모",
+    "knd": "회사채(녹색채권)",
+    "mtd": "2035-04-02",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-04-02",
+    "facvalu_won": 860940000000,
+    "offer": "사모",
+    "knd": "회사채",
+    "mtd": "2030-04-02",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-04-02",
+    "facvalu_won": 573960000000,
+    "offer": "사모",
+    "knd": "회사채",
+    "mtd": "2028-04-02",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-04-02",
+    "facvalu_won": 430470000000,
+    "offer": "사모",
+    "knd": "회사채",
+    "mtd": "2030-04-02",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-06-16",
+    "facvalu_won": 1434039000000,
+    "offer": "사모",
+    "knd": "회사채",
+    "mtd": "2028-06-16",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   }
+  ],
+  "fta_sum_won": 6503839000000,
+  "fta_public_won": 2200000000000,
+  "fta_private_won": 4303839000000,
+  "n_redemptions": 12,
+  "redemptions": [
+   {
+    "date": "2017-05-19",
+    "facvalu_won": null,
+    "offer": "공모",
+    "mtd": "2024-05-19",
+    "knd": "회사채"
+   },
+   {
+    "date": "2018-02-20",
+    "facvalu_won": null,
+    "offer": "공모",
+    "mtd": "2025-02-20",
+    "knd": "회사채"
+   },
+   {
+    "date": "2019-03-13",
+    "facvalu_won": null,
+    "offer": "공모",
+    "mtd": "2024-03-13",
+    "knd": "회사채"
+   },
+   {
+    "date": "2020-02-19",
+    "facvalu_won": null,
+    "offer": "공모",
+    "mtd": "2025-02-19",
+    "knd": "회사채"
+   },
+   {
+    "date": "2021-02-19",
+    "facvalu_won": null,
+    "offer": "공모",
+    "mtd": "2024-02-19",
+    "knd": "회사채(지속가능채권)"
+   },
+   {
+    "date": "2022-07-14",
+    "facvalu_won": null,
+    "offer": "사모",
+    "mtd": "2025-07-14",
+    "knd": "회사채(녹색채권)"
+   },
+   {
+    "date": "2023-01-27",
+    "facvalu_won": null,
+    "offer": "공모",
+    "mtd": "2025-01-27",
+    "knd": "회사채"
+   },
+   {
+    "date": "2019-04-15",
+    "facvalu_won": null,
+    "offer": "사모",
+    "mtd": "2024-10-15",
+    "knd": "회사채(녹색채권)"
+   },
+   {
+    "date": "2023-06-29",
+    "facvalu_won": null,
+    "offer": "공모",
+    "mtd": "2025-06-29",
+    "knd": "회사채(녹색채권)"
+   },
+   {
+    "date": "2020-02-14",
+    "facvalu_won": null,
+    "offer": "공모",
+    "mtd": "2025-02-14",
+    "knd": "회사채"
+   },
+   {
+    "date": "2021-02-10",
+    "facvalu_won": null,
+    "offer": "공모",
+    "mtd": "2024-02-08",
+    "knd": "회사채"
+   },
+   {
+    "date": "2023-01-30",
+    "facvalu_won": null,
+    "offer": "사모",
+    "mtd": "2024-07-30",
+    "knd": "회사채"
+   }
+  ],
+  "outstanding": {
+   "total_won": 20828968000000,
+   "public_won": 8475000000000,
+   "private_won": 12353968000000
+  },
+  "sources": "발행실적(정기보고서)·증권신고서(채무증권)·미상환잔액 — DART 구조화 공시",
+  "coverage_note": "발행은 DART 공시로 확인. 상환·잔액 완독은 커버리지 창(회사별 상이·단기물 편중)으로 불가 → 상환은 '참고'로만, 잔액 완독은 사람 확인."
+ },
+ "00266961": {
+  "name": "NAVER",
+  "base_year": 2025,
+  "n_current": 0,
+  "issues": [],
+  "fta_sum_won": null,
+  "fta_public_won": null,
+  "fta_private_won": null,
+  "n_redemptions": 0,
+  "redemptions": [],
+  "outstanding": {
+   "total_won": 1995445000000,
+   "public_won": 1981445000000,
+   "private_won": 14000000000
+  },
+  "sources": "발행실적(정기보고서)·증권신고서(채무증권)·미상환잔액 — DART 구조화 공시",
+  "coverage_note": "발행은 DART 공시로 확인. 상환·잔액 완독은 커버리지 창(회사별 상이·단기물 편중)으로 불가 → 상환은 '참고'로만, 잔액 완독은 사람 확인."
+ },
+ "00164788": {
+  "name": "현대모비스",
+  "base_year": 2025,
+  "n_current": 0,
+  "issues": [],
+  "fta_sum_won": null,
+  "fta_public_won": null,
+  "fta_private_won": null,
+  "n_redemptions": 1,
+  "redemptions": [
+   {
+    "date": "2021-07-09",
+    "facvalu_won": 150000000000,
+    "offer": "공모",
+    "mtd": "2024-07-09",
+    "knd": "회사채(녹색채권)"
+   }
+  ],
+  "outstanding": {
+   "total_won": 200000000000,
+   "public_won": 200000000000,
+   "private_won": null
+  },
+  "sources": "발행실적(정기보고서)·증권신고서(채무증권)·미상환잔액 — DART 구조화 공시",
+  "coverage_note": "발행은 DART 공시로 확인. 상환·잔액 완독은 커버리지 창(회사별 상이·단기물 편중)으로 불가 → 상환은 '참고'로만, 잔액 완독은 사람 확인."
+ },
+ "00159193": {
+  "name": "한국전력공사",
+  "base_year": 2025,
+  "n_current": 73,
+  "issues": [
+   {
+    "date": "2025-01-06",
+    "facvalu_won": 200000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2028-01-06",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-01-06",
+    "facvalu_won": 100000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2030-01-06",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-01-14",
+    "facvalu_won": 200000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2028-01-14",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-01-14",
+    "facvalu_won": 100000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2030-01-14",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-01-22",
+    "facvalu_won": 200000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2028-01-22",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-01-22",
+    "facvalu_won": 100000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2030-01-22",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-02-06",
+    "facvalu_won": 300000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2028-02-06",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-02-06",
+    "facvalu_won": 210000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2030-02-06",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-02-06",
+    "facvalu_won": 190000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2027-02-06",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-02-12",
+    "facvalu_won": 300000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2027-02-12",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-02-12",
+    "facvalu_won": 200000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2030-02-12",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-02-17",
+    "facvalu_won": 200000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2028-02-17",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-02-17",
+    "facvalu_won": 100000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2030-02-17",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-02-24",
+    "facvalu_won": 300000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2028-02-24",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-02-24",
+    "facvalu_won": 100000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2030-02-24",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-03-06",
+    "facvalu_won": 200000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2028-03-06",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-03-06",
+    "facvalu_won": 100000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2030-03-06",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-03-12",
+    "facvalu_won": 220000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2027-03-12",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-03-12",
+    "facvalu_won": 180000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2028-03-10",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-03-12",
+    "facvalu_won": 100000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2030-03-12",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-03-17",
+    "facvalu_won": 200000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2028-03-17",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-03-17",
+    "facvalu_won": 100000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2030-03-15",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-03-27",
+    "facvalu_won": 210000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2030-03-27",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-03-27",
+    "facvalu_won": 190000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2028-03-27",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-03-27",
+    "facvalu_won": 100000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2027-03-26",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-04-03",
+    "facvalu_won": 300000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2027-04-02",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-04-03",
+    "facvalu_won": 200000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2028-04-03",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-04-03",
+    "facvalu_won": 100000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2030-04-03",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-04-11",
+    "facvalu_won": 200000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2028-04-11",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-04-11",
+    "facvalu_won": 100000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2030-04-11",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-04-16",
+    "facvalu_won": 200000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2028-04-14",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-04-16",
+    "facvalu_won": 190000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2027-04-16",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-04-16",
+    "facvalu_won": 110000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2030-04-16",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-05-08",
+    "facvalu_won": 200000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2030-05-08",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-05-08",
+    "facvalu_won": 100000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2027-05-07",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-05-13",
+    "facvalu_won": 210000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2028-05-12",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-05-13",
+    "facvalu_won": 190000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2030-05-13",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-05-13",
+    "facvalu_won": 100000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2027-05-13",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-05-21",
+    "facvalu_won": 220000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2028-05-19",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-05-21",
+    "facvalu_won": 180000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2030-05-21",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-05-21",
+    "facvalu_won": 100000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2027-05-21",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-06-04",
+    "facvalu_won": 210000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2028-06-02",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-06-04",
+    "facvalu_won": 180000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2027-06-04",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-06-04",
+    "facvalu_won": 110000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2030-06-04",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-06-12",
+    "facvalu_won": 200000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2028-06-12",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-06-12",
+    "facvalu_won": 150000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2030-06-12",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-06-16",
+    "facvalu_won": 200000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2028-06-16",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-06-16",
+    "facvalu_won": 170000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2030-06-14",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-06-16",
+    "facvalu_won": 130000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2027-06-16",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-07-04",
+    "facvalu_won": 200000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2028-07-04",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-07-04",
+    "facvalu_won": 150000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2030-07-04",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-07-11",
+    "facvalu_won": 190000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2028-07-11",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-07-11",
+    "facvalu_won": 160000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2030-07-11",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-07-11",
+    "facvalu_won": 150000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2027-07-09",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-08-05",
+    "facvalu_won": 210000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2028-08-04",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-08-05",
+    "facvalu_won": 100000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2027-08-05",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-08-05",
+    "facvalu_won": 90000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2030-08-05",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-08-12",
+    "facvalu_won": 210000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2028-08-11",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-08-12",
+    "facvalu_won": 100000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2030-08-12",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-08-12",
+    "facvalu_won": 90000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2027-08-12",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-09-04",
+    "facvalu_won": 230000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2028-09-04",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-09-04",
+    "facvalu_won": 100000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2030-09-04",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-09-04",
+    "facvalu_won": 70000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2027-09-03",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-09-11",
+    "facvalu_won": 210000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2028-09-11",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-09-11",
+    "facvalu_won": 100000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2027-09-10",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-09-11",
+    "facvalu_won": 90000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2030-09-10",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-10-01",
+    "facvalu_won": 260000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2028-09-29",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-10-01",
+    "facvalu_won": 160000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2027-10-01",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-10-01",
+    "facvalu_won": 80000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2030-10-01",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-10-13",
+    "facvalu_won": 200000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2028-10-13",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-10-13",
+    "facvalu_won": 100000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2030-10-11",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-11-06",
+    "facvalu_won": 270000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2028-11-06",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-11-06",
+    "facvalu_won": 220000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2030-11-06",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   }
+  ],
+  "fta_sum_won": 12190000000000,
+  "fta_public_won": 12190000000000,
+  "fta_private_won": null,
+  "n_redemptions": 0,
+  "redemptions": [],
+  "outstanding": {
+   "total_won": 59850000000000,
+   "public_won": 59850000000000,
+   "private_won": null
+  },
+  "sources": "발행실적(정기보고서)·증권신고서(채무증권)·미상환잔액 — DART 구조화 공시",
+  "coverage_note": "발행은 DART 공시로 확인. 상환·잔액 완독은 커버리지 창(회사별 상이·단기물 편중)으로 불가 → 상환은 '참고'로만, 잔액 완독은 사람 확인."
+ },
+ "00113526": {
+  "name": "대한항공",
+  "base_year": 2025,
+  "n_current": 14,
+  "issues": [
+   {
+    "date": "2025-01-24",
+    "facvalu_won": 275289000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2028-01-24",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-01-31",
+    "facvalu_won": 287000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2028-01-31",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-01-31",
+    "facvalu_won": 63000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2030-01-31",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-02-25",
+    "facvalu_won": 50000000000,
+    "offer": "사모",
+    "knd": "회사채",
+    "mtd": "2026-12-24",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-05-28",
+    "facvalu_won": 230000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2028-05-26",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-05-28",
+    "facvalu_won": 100000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2030-05-28",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-05-28",
+    "facvalu_won": 20000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2027-05-28",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-09-30",
+    "facvalu_won": 430470000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2030-09-30",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-09-30",
+    "facvalu_won": 185000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2028-09-29",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-09-30",
+    "facvalu_won": 85000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2030-09-30",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-09-30",
+    "facvalu_won": 30000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2032-09-30",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-11-13",
+    "facvalu_won": 181197000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2028-11-13",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-11-20",
+    "facvalu_won": 40000000000,
+    "offer": "사모",
+    "knd": "회사채",
+    "mtd": "2026-11-20",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-11-25",
+    "facvalu_won": 20000000000,
+    "offer": "사모",
+    "knd": "회사채",
+    "mtd": "2026-11-25",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   }
+  ],
+  "fta_sum_won": 1996956000000,
+  "fta_public_won": 1886956000000,
+  "fta_private_won": 110000000000,
+  "n_redemptions": 2,
+  "redemptions": [
+   {
+    "date": "2023-04-24",
+    "facvalu_won": 170000000000,
+    "offer": "공모",
+    "mtd": "2025-04-24",
+    "knd": "회사채"
+   },
+   {
+    "date": "2023-11-10",
+    "facvalu_won": 130000000000,
+    "offer": "공모",
+    "mtd": "2025-11-10",
+    "knd": "회사채"
+   }
+  ],
+  "outstanding": {
+   "total_won": 3362300000000,
+   "public_won": 3270537000000,
+   "private_won": 91763000000
+  },
+  "sources": "발행실적(정기보고서)·증권신고서(채무증권)·미상환잔액 — DART 구조화 공시",
+  "coverage_note": "발행은 DART 공시로 확인. 상환·잔액 완독은 커버리지 창(회사별 상이·단기물 편중)으로 불가 → 상환은 '참고'로만, 잔액 완독은 사람 확인."
+ },
+ "00165413": {
+  "name": "롯데케미칼",
+  "base_year": 2025,
+  "n_current": 0,
+  "issues": [],
+  "fta_sum_won": null,
+  "fta_public_won": null,
+  "fta_private_won": null,
+  "n_redemptions": 0,
+  "redemptions": [],
+  "outstanding": {
+   "total_won": 1370000000000,
+   "public_won": 1370000000000,
+   "private_won": null
+  },
+  "sources": "발행실적(정기보고서)·증권신고서(채무증권)·미상환잔액 — DART 구조화 공시",
+  "coverage_note": "발행은 DART 공시로 확인. 상환·잔액 완독은 커버리지 창(회사별 상이·단기물 편중)으로 불가 → 상환은 '참고'로만, 잔액 완독은 사람 확인."
+ },
+ "00159616": {
+  "name": "두산에너빌리티",
+  "base_year": 2025,
+  "n_current": 8,
+  "issues": [
+   {
+    "date": "2025-03-07",
+    "facvalu_won": 36000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2028-03-07",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-03-07",
+    "facvalu_won": 20000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2027-03-05",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-06-17",
+    "facvalu_won": 82000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2028-06-16",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-06-17",
+    "facvalu_won": 46000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2027-06-17",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-08-27",
+    "facvalu_won": 42000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2028-08-25",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-08-27",
+    "facvalu_won": 20000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2027-08-27",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-10-30",
+    "facvalu_won": 10000000000,
+    "offer": "사모",
+    "knd": "회사채",
+    "mtd": "2027-10-29",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-12-24",
+    "facvalu_won": 30133000000,
+    "offer": "사모",
+    "knd": "회사채",
+    "mtd": "2028-12-22",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   }
+  ],
+  "fta_sum_won": 286133000000,
+  "fta_public_won": 246000000000,
+  "fta_private_won": 40133000000,
+  "n_redemptions": 0,
+  "redemptions": [],
+  "outstanding": {
+   "total_won": 808470000000,
+   "public_won": 808470000000,
+   "private_won": null
+  },
+  "sources": "발행실적(정기보고서)·증권신고서(채무증권)·미상환잔액 — DART 구조화 공시",
+  "coverage_note": "발행은 DART 공시로 확인. 상환·잔액 완독은 커버리지 창(회사별 상이·단기물 편중)으로 불가 → 상환은 '참고'로만, 잔액 완독은 사람 확인."
+ },
+ "00164645": {
+  "name": "HMM",
+  "base_year": 2025,
+  "n_current": 0,
+  "issues": [],
+  "fta_sum_won": null,
+  "fta_public_won": null,
+  "fta_private_won": null,
+  "n_redemptions": 0,
+  "redemptions": [],
+  "outstanding": {
+   "total_won": 59171009458,
+   "public_won": null,
+   "private_won": 59171009458
+  },
+  "sources": "발행실적(정기보고서)·증권신고서(채무증권)·미상환잔액 — DART 구조화 공시",
+  "coverage_note": "발행은 DART 공시로 확인. 상환·잔액 완독은 커버리지 창(회사별 상이·단기물 편중)으로 불가 → 상환은 '참고'로만, 잔액 완독은 사람 확인."
+ },
+ "00635134": {
+  "name": "CJ제일제당",
+  "base_year": 2025,
+  "n_current": 5,
+  "issues": [
+   {
+    "date": "2025-04-16",
+    "facvalu_won": 480000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2028-04-14",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-04-16",
+    "facvalu_won": 120000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2030-04-16",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-04-23",
+    "facvalu_won": 240000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2028-04-21",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-04-23",
+    "facvalu_won": 110000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2030-04-23",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-04-23",
+    "facvalu_won": 50000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2027-04-23",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   }
+  ],
+  "fta_sum_won": 1000000000000,
+  "fta_public_won": 1000000000000,
+  "fta_private_won": null,
+  "n_redemptions": 7,
+  "redemptions": [
+   {
+    "date": "2022-01-20",
+    "facvalu_won": 293300000000,
+    "offer": "사모",
+    "mtd": "2025-01-17",
+    "knd": "회사채"
+   },
+   {
+    "date": "2022-01-26",
+    "facvalu_won": 240000000000,
+    "offer": "공모",
+    "mtd": "2025-01-24",
+    "knd": "회사채"
+   },
+   {
+    "date": "2022-10-05",
+    "facvalu_won": 125000000000,
+    "offer": "공모",
+    "mtd": "2025-10-02",
+    "knd": "회사채"
+   },
+   {
+    "date": "2018-06-08",
+    "facvalu_won": 100000000000,
+    "offer": "공모",
+    "mtd": "2025-06-08",
+    "knd": "회사채"
+   },
+   {
+    "date": "2020-09-10",
+    "facvalu_won": 80000000000,
+    "offer": "사모",
+    "mtd": "2025-09-10",
+    "knd": "회사채"
+   },
+   {
+    "date": "2022-04-27",
+    "facvalu_won": 150000000000,
+    "offer": "공모",
+    "mtd": "2025-04-25",
+    "knd": "회사채"
+   },
+   {
+    "date": "2023-02-15",
+    "facvalu_won": 30000000000,
+    "offer": "공모",
+    "mtd": "2025-02-14",
+    "knd": "회사채"
+   }
+  ],
+  "outstanding": {
+   "total_won": 2670000000000,
+   "public_won": 2570000000000,
+   "private_won": 100000000000
+  },
+  "sources": "발행실적(정기보고서)·증권신고서(채무증권)·미상환잔액 — DART 구조화 공시",
+  "coverage_note": "발행은 DART 공시로 확인. 상환·잔액 완독은 커버리지 창(회사별 상이·단기물 편중)으로 불가 → 상환은 '참고'로만, 잔액 완독은 사람 확인."
+ },
+ "00164478": {
+  "name": "현대건설",
+  "base_year": 2025,
+  "n_current": 6,
+  "issues": [
+   {
+    "date": "2025-02-27",
+    "facvalu_won": 180000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2028-02-25",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-02-27",
+    "facvalu_won": 70000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2027-02-26",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-02-27",
+    "facvalu_won": 50000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2030-02-27",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-09-03",
+    "facvalu_won": 120000000000,
+    "offer": "공모",
+    "knd": "회사채(녹색채권)",
+    "mtd": "2027-09-03",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-09-03",
+    "facvalu_won": 110000000000,
+    "offer": "공모",
+    "knd": "회사채(녹색채권)",
+    "mtd": "2028-09-01",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-09-03",
+    "facvalu_won": 80000000000,
+    "offer": "공모",
+    "knd": "회사채(녹색채권)",
+    "mtd": "2030-09-03",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   }
+  ],
+  "fta_sum_won": 610000000000,
+  "fta_public_won": 610000000000,
+  "fta_private_won": null,
+  "n_redemptions": 0,
+  "redemptions": [],
+  "outstanding": {
+   "total_won": 1540000000000,
+   "public_won": 1540000000000,
+   "private_won": null
+  },
+  "sources": "발행실적(정기보고서)·증권신고서(채무증권)·미상환잔액 — DART 구조화 공시",
+  "coverage_note": "발행은 DART 공시로 확인. 상환·잔액 완독은 커버리지 창(회사별 상이·단기물 편중)으로 불가 → 상환은 '참고'로만, 잔액 완독은 사람 확인."
+ },
+ "00170558": {
+  "name": "코웨이",
+  "base_year": 2025,
+  "n_current": 4,
+  "issues": [
+   {
+    "date": "2025-01-23",
+    "facvalu_won": 230000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2028-01-23",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-01-23",
+    "facvalu_won": 70000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2030-01-23",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-09-08",
+    "facvalu_won": 150000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2028-09-08",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-09-08",
+    "facvalu_won": 80000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2030-09-08",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   }
+  ],
+  "fta_sum_won": 530000000000,
+  "fta_public_won": 530000000000,
+  "fta_private_won": null,
+  "n_redemptions": 0,
+  "redemptions": [],
+  "outstanding": {
+   "total_won": 1030000000000,
+   "public_won": 1030000000000,
+   "private_won": null
+  },
+  "sources": "발행실적(정기보고서)·증권신고서(채무증권)·미상환잔액 — DART 구조화 공시",
+  "coverage_note": "발행은 DART 공시로 확인. 상환·잔액 완독은 커버리지 창(회사별 상이·단기물 편중)으로 불가 → 상환은 '참고'로만, 잔액 완독은 사람 확인."
+ },
+ "01238169": {
+  "name": "오리온",
+  "base_year": 2025,
+  "n_current": 0,
+  "issues": [],
+  "fta_sum_won": null,
+  "fta_public_won": null,
+  "fta_private_won": null,
+  "n_redemptions": 0,
+  "redemptions": [],
+  "outstanding": null,
+  "sources": "발행실적(정기보고서)·증권신고서(채무증권)·미상환잔액 — DART 구조화 공시",
+  "coverage_note": "발행은 DART 공시로 확인. 상환·잔액 완독은 커버리지 창(회사별 상이·단기물 편중)으로 불가 → 상환은 '참고'로만, 잔액 완독은 사람 확인."
+ },
+ "00828497": {
+  "name": "한미약품",
+  "base_year": 2025,
+  "n_current": 0,
+  "issues": [],
+  "fta_sum_won": null,
+  "fta_public_won": null,
+  "fta_private_won": null,
+  "n_redemptions": 0,
+  "redemptions": [],
+  "outstanding": null,
+  "sources": "발행실적(정기보고서)·증권신고서(채무증권)·미상환잔액 — DART 구조화 공시",
+  "coverage_note": "발행은 DART 공시로 확인. 상환·잔액 완독은 커버리지 창(회사별 상이·단기물 편중)으로 불가 → 상환은 '참고'로만, 잔액 완독은 사람 확인."
+ },
+ "00102858": {
+  "name": "고려아연",
+  "base_year": 2025,
+  "n_current": 5,
+  "issues": [
+   {
+    "date": "2025-04-11",
+    "facvalu_won": 390000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2027-04-09",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-04-11",
+    "facvalu_won": 310000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2028-04-11",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-09-22",
+    "facvalu_won": 100000000000,
+    "offer": "사모",
+    "knd": "회사채",
+    "mtd": "2028-09-22",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-09-22",
+    "facvalu_won": 50000000000,
+    "offer": "사모",
+    "knd": "회사채",
+    "mtd": "2030-09-22",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-10-29",
+    "facvalu_won": 350000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2030-10-29",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   }
+  ],
+  "fta_sum_won": 1200000000000,
+  "fta_public_won": 1050000000000,
+  "fta_private_won": 150000000000,
+  "n_redemptions": 0,
+  "redemptions": [],
+  "outstanding": {
+   "total_won": 1600000000000,
+   "public_won": 1400000000000,
+   "private_won": 200000000000
+  },
+  "sources": "발행실적(정기보고서)·증권신고서(채무증권)·미상환잔액 — DART 구조화 공시",
+  "coverage_note": "발행은 DART 공시로 확인. 상환·잔액 완독은 커버리지 창(회사별 상이·단기물 편중)으로 불가 → 상환은 '참고'로만, 잔액 완독은 사람 확인."
+ },
+ "00126371": {
+  "name": "삼성전기",
+  "base_year": 2025,
+  "n_current": 0,
+  "issues": [],
+  "fta_sum_won": null,
+  "fta_public_won": null,
+  "fta_private_won": null,
+  "n_redemptions": 0,
+  "redemptions": [],
+  "outstanding": null,
+  "sources": "발행실적(정기보고서)·증권신고서(채무증권)·미상환잔액 — DART 구조화 공시",
+  "coverage_note": "발행은 DART 공시로 확인. 상환·잔액 완독은 커버리지 창(회사별 상이·단기물 편중)으로 불가 → 상환은 '참고'로만, 잔액 완독은 사람 확인."
+ },
+ "00111704": {
+  "name": "한화오션",
+  "base_year": 2025,
+  "n_current": 10,
+  "issues": [
+   {
+    "date": "2025-01-08",
+    "facvalu_won": 28000,
+    "offer": "사모",
+    "knd": "회사채",
+    "mtd": "2026-01-08",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-01-08",
+    "facvalu_won": 22000,
+    "offer": "사모",
+    "knd": "회사채",
+    "mtd": "2027-01-08",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-02-19",
+    "facvalu_won": 71000000000,
+    "offer": "공모",
+    "knd": "무보증사채",
+    "mtd": "2028-02-18",
+    "intr": "-",
+    "source": "증권신고서",
+    "repy": null
+   },
+   {
+    "date": "2025-02-19",
+    "facvalu_won": 41000000000,
+    "offer": "공모",
+    "knd": "무보증사채",
+    "mtd": "2027-02-19",
+    "intr": "-",
+    "source": "증권신고서",
+    "repy": null
+   },
+   {
+    "date": "2025-02-19",
+    "facvalu_won": 71000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2028-02-18",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-02-19",
+    "facvalu_won": 41000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2027-02-19",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-07-24",
+    "facvalu_won": 81000000000,
+    "offer": "공모",
+    "knd": "무보증사채",
+    "mtd": "2028-07-24",
+    "intr": "-",
+    "source": "증권신고서",
+    "repy": null
+   },
+   {
+    "date": "2025-07-24",
+    "facvalu_won": 39000000000,
+    "offer": "공모",
+    "knd": "무보증사채",
+    "mtd": "2027-07-23",
+    "intr": "-",
+    "source": "증권신고서",
+    "repy": null
+   },
+   {
+    "date": "2025-07-24",
+    "facvalu_won": 81000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2028-07-24",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-07-24",
+    "facvalu_won": 39000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2027-07-23",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   }
+  ],
+  "fta_sum_won": 232000282000,
+  "fta_public_won": 232000232000,
+  "fta_private_won": 50000,
+  "n_redemptions": 0,
+  "redemptions": [],
+  "outstanding": {
+   "total_won": 382000000000,
+   "public_won": 332000000000,
+   "private_won": 50000000000
+  },
+  "sources": "발행실적(정기보고서)·증권신고서(채무증권)·미상환잔액 — DART 구조화 공시",
+  "coverage_note": "발행은 DART 공시로 확인. 상환·잔액 완독은 커버리지 창(회사별 상이·단기물 편중)으로 불가 → 상환은 '참고'로만, 잔액 완독은 사람 확인."
+ },
+ "01160363": {
+  "name": "에코프로비엠",
+  "base_year": 2025,
+  "n_current": 0,
+  "issues": [],
+  "fta_sum_won": null,
+  "fta_public_won": null,
+  "fta_private_won": null,
+  "n_redemptions": 0,
+  "redemptions": [],
+  "outstanding": {
+   "total_won": 91000000000,
+   "public_won": 91000000000,
+   "private_won": null
+  },
+  "sources": "발행실적(정기보고서)·증권신고서(채무증권)·미상환잔액 — DART 구조화 공시",
+  "coverage_note": "발행은 DART 공시로 확인. 상환·잔액 완독은 커버리지 창(회사별 상이·단기물 편중)으로 불가 → 상환은 '참고'로만, 잔액 완독은 사람 확인."
+ },
+ "01152470": {
+  "name": "펄어비스",
+  "base_year": 2025,
+  "n_current": 0,
+  "issues": [],
+  "fta_sum_won": null,
+  "fta_public_won": null,
+  "fta_private_won": null,
+  "n_redemptions": 0,
+  "redemptions": [],
+  "outstanding": null,
+  "sources": "발행실적(정기보고서)·증권신고서(채무증권)·미상환잔액 — DART 구조화 공시",
+  "coverage_note": "발행은 DART 공시로 확인. 상환·잔액 완독은 커버리지 창(회사별 상이·단기물 편중)으로 불가 → 상환은 '참고'로만, 잔액 완독은 사람 확인."
+ },
+ "01168684": {
+  "name": "스튜디오드래곤",
+  "base_year": 2025,
+  "n_current": 0,
+  "issues": [],
+  "fta_sum_won": null,
+  "fta_public_won": null,
+  "fta_private_won": null,
+  "n_redemptions": 0,
+  "redemptions": [],
+  "outstanding": null,
+  "sources": "발행실적(정기보고서)·증권신고서(채무증권)·미상환잔액 — DART 구조화 공시",
+  "coverage_note": "발행은 DART 공시로 확인. 상환·잔액 완독은 커버리지 창(회사별 상이·단기물 편중)으로 불가 → 상환은 '참고'로만, 잔액 완독은 사람 확인."
+ },
+ "00369657": {
+  "name": "리노공업",
+  "base_year": 2025,
+  "n_current": 0,
+  "issues": [],
+  "fta_sum_won": null,
+  "fta_public_won": null,
+  "fta_private_won": null,
+  "n_redemptions": 0,
+  "redemptions": [],
+  "outstanding": null,
+  "sources": "발행실적(정기보고서)·증권신고서(채무증권)·미상환잔액 — DART 구조화 공시",
+  "coverage_note": "발행은 DART 공시로 확인. 상환·잔액 완독은 커버리지 창(회사별 상이·단기물 편중)으로 불가 → 상환은 '참고'로만, 잔액 완독은 사람 확인."
+ },
+ "01061327": {
+  "name": "클래시스",
+  "base_year": 2025,
+  "n_current": 0,
+  "issues": [],
+  "fta_sum_won": null,
+  "fta_public_won": null,
+  "fta_private_won": null,
+  "n_redemptions": 0,
+  "redemptions": [],
+  "outstanding": null,
+  "sources": "발행실적(정기보고서)·증권신고서(채무증권)·미상환잔액 — DART 구조화 공시",
+  "coverage_note": "발행은 DART 공시로 확인. 상환·잔액 완독은 커버리지 창(회사별 상이·단기물 편중)으로 불가 → 상환은 '참고'로만, 잔액 완독은 사람 확인."
+ },
+ "01489648": {
+  "name": "솔브레인",
+  "base_year": 2025,
+  "n_current": 0,
+  "issues": [],
+  "fta_sum_won": null,
+  "fta_public_won": null,
+  "fta_private_won": null,
+  "n_redemptions": 0,
+  "redemptions": [],
+  "outstanding": null,
+  "sources": "발행실적(정기보고서)·증권신고서(채무증권)·미상환잔액 — DART 구조화 공시",
+  "coverage_note": "발행은 DART 공시로 확인. 상환·잔액 완독은 커버리지 창(회사별 상이·단기물 편중)으로 불가 → 상환은 '참고'로만, 잔액 완독은 사람 확인."
+ },
+ "00171265": {
+  "name": "파라다이스",
+  "base_year": 2025,
+  "n_current": 2,
+  "issues": [
+   {
+    "date": "2025-10-21",
+    "facvalu_won": 60000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2027-10-21",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-10-21",
+    "facvalu_won": 40000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2028-10-20",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   }
+  ],
+  "fta_sum_won": 100000000000,
+  "fta_public_won": 100000000000,
+  "fta_private_won": null,
+  "n_redemptions": 0,
+  "redemptions": [],
+  "outstanding": {
+   "total_won": 106950000000,
+   "public_won": 100000000000,
+   "private_won": 6950000000
+  },
+  "sources": "발행실적(정기보고서)·증권신고서(채무증권)·미상환잔액 — DART 구조화 공시",
+  "coverage_note": "발행은 DART 공시로 확인. 상환·잔액 완독은 커버리지 창(회사별 상이·단기물 편중)으로 불가 → 상환은 '참고'로만, 잔액 완독은 사람 확인."
+ },
+ "01032404": {
+  "name": "콜마비앤에이치",
+  "base_year": 2025,
+  "n_current": 0,
+  "issues": [],
+  "fta_sum_won": null,
+  "fta_public_won": null,
+  "fta_private_won": null,
+  "n_redemptions": 0,
+  "redemptions": [],
+  "outstanding": null,
+  "sources": "발행실적(정기보고서)·증권신고서(채무증권)·미상환잔액 — DART 구조화 공시",
+  "coverage_note": "발행은 DART 공시로 확인. 상환·잔액 완독은 커버리지 창(회사별 상이·단기물 편중)으로 불가 → 상환은 '참고'로만, 잔액 완독은 사람 확인."
+ },
+ "00445054": {
+  "name": "하나마이크론",
+  "base_year": 2025,
+  "n_current": 0,
+  "issues": [],
+  "fta_sum_won": null,
+  "fta_public_won": null,
+  "fta_private_won": null,
+  "n_redemptions": 0,
+  "redemptions": [],
+  "outstanding": {
+   "total_won": 149500000000,
+   "public_won": null,
+   "private_won": 149500000000
+  },
+  "sources": "발행실적(정기보고서)·증권신고서(채무증권)·미상환잔액 — DART 구조화 공시",
+  "coverage_note": "발행은 DART 공시로 확인. 상환·잔액 완독은 커버리지 창(회사별 상이·단기물 편중)으로 불가 → 상환은 '참고'로만, 잔액 완독은 사람 확인."
+ },
+ "01135941": {
+  "name": "원익IPS",
+  "base_year": 2025,
+  "n_current": 0,
+  "issues": [],
+  "fta_sum_won": null,
+  "fta_public_won": null,
+  "fta_private_won": null,
+  "n_redemptions": 0,
+  "redemptions": [],
+  "outstanding": null,
+  "sources": "발행실적(정기보고서)·증권신고서(채무증권)·미상환잔액 — DART 구조화 공시",
+  "coverage_note": "발행은 DART 공시로 확인. 상환·잔액 완독은 커버리지 창(회사별 상이·단기물 편중)으로 불가 → 상환은 '참고'로만, 잔액 완독은 사람 확인."
+ },
+ "00162461": {
+  "name": "한화솔루션",
+  "base_year": 2025,
+  "n_current": 8,
+  "issues": [
+   {
+    "date": "2025-01-16",
+    "facvalu_won": 94948000000,
+    "offer": "사모",
+    "knd": "회사채",
+    "mtd": "2028-01-16",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-02-21",
+    "facvalu_won": 150000000000,
+    "offer": "-",
+    "knd": "회사채",
+    "mtd": "2027-02-19",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-02-21",
+    "facvalu_won": 50000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2028-02-21",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-04-30",
+    "facvalu_won": 67820000000,
+    "offer": "사모",
+    "knd": "회사채",
+    "mtd": "2028-04-28",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-05-07",
+    "facvalu_won": 108512000000,
+    "offer": "사모",
+    "knd": "회사채",
+    "mtd": "2028-05-04",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-05-13",
+    "facvalu_won": 67820000000,
+    "offer": "사모",
+    "knd": "회사채",
+    "mtd": "2028-05-15",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-10-14",
+    "facvalu_won": 143490000000,
+    "offer": "사모",
+    "knd": "회사채",
+    "mtd": "2028-10-13",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-10-17",
+    "facvalu_won": 71745000000,
+    "offer": "사모",
+    "knd": "회사채",
+    "mtd": "2028-10-17",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   }
+  ],
+  "fta_sum_won": 754335000000,
+  "fta_public_won": 50000000000,
+  "fta_private_won": 554335000000,
+  "n_redemptions": 0,
+  "redemptions": [],
+  "outstanding": {
+   "total_won": 1937532000000,
+   "public_won": 1105000000000,
+   "private_won": 832532000000
+  },
+  "sources": "발행실적(정기보고서)·증권신고서(채무증권)·미상환잔액 — DART 구조화 공시",
+  "coverage_note": "발행은 DART 공시로 확인. 상환·잔액 완독은 커버리지 창(회사별 상이·단기물 편중)으로 불가 → 상환은 '참고'로만, 잔액 완독은 사람 확인."
+ },
+ "00120562": {
+  "name": "롯데지주",
+  "base_year": 2025,
+  "n_current": 3,
+  "issues": [
+   {
+    "date": "2025-02-04",
+    "facvalu_won": 50000000000,
+    "offer": "공모",
+    "knd": "기업어음증권(일반CP)",
+    "mtd": "2027-05-12",
+    "intr": "3.740",
+    "source": "증권신고서",
+    "repy": null
+   },
+   {
+    "date": "2025-02-04",
+    "facvalu_won": 10000000000,
+    "offer": "공모",
+    "knd": "기업어음증권(일반CP)",
+    "mtd": "2026-05-14",
+    "intr": "3.560",
+    "source": "증권신고서",
+    "repy": null
+   },
+   {
+    "date": "2025-07-28",
+    "facvalu_won": 206100000000,
+    "offer": "사모",
+    "knd": "회사채",
+    "mtd": "2028-07-28",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   }
+  ],
+  "fta_sum_won": 266100000000,
+  "fta_public_won": 60000000000,
+  "fta_private_won": 206100000000,
+  "n_redemptions": 0,
+  "redemptions": [],
+  "outstanding": {
+   "total_won": 1470470000000,
+   "public_won": 990000000000,
+   "private_won": 480470000000
+  },
+  "sources": "발행실적(정기보고서)·증권신고서(채무증권)·미상환잔액 — DART 구조화 공시",
+  "coverage_note": "발행은 DART 공시로 확인. 상환·잔액 완독은 커버리지 창(회사별 상이·단기물 편중)으로 불가 → 상환은 '참고'로만, 잔액 완독은 사람 확인."
+ },
+ "00121941": {
+  "name": "대상",
+  "base_year": 2025,
+  "n_current": 2,
+  "issues": [
+   {
+    "date": "2025-01-16",
+    "facvalu_won": 190000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2028-01-14",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-01-16",
+    "facvalu_won": 30000000000,
+    "offer": "공모",
+    "knd": "회사채(사회적채권)",
+    "mtd": "2027-01-17",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   }
+  ],
+  "fta_sum_won": 220000000000,
+  "fta_public_won": 220000000000,
+  "fta_private_won": null,
+  "n_redemptions": 3,
+  "redemptions": [
+   {
+    "date": "2020-01-21",
+    "facvalu_won": 80000000000,
+    "offer": "공모",
+    "mtd": "2025-01-21",
+    "knd": "회사채"
+   },
+   {
+    "date": "2022-01-28",
+    "facvalu_won": 70000000000,
+    "offer": "공모",
+    "mtd": "2025-01-27",
+    "knd": "회사채"
+   },
+   {
+    "date": "2023-01-18",
+    "facvalu_won": 70000000000,
+    "offer": "공모",
+    "mtd": "2025-01-17",
+    "knd": "회사채"
+   }
+  ],
+  "outstanding": {
+   "total_won": 690000000000,
+   "public_won": 690000000000,
+   "private_won": null
+  },
+  "sources": "발행실적(정기보고서)·증권신고서(채무증권)·미상환잔액 — DART 구조화 공시",
+  "coverage_note": "발행은 DART 공시로 확인. 상환·잔액 완독은 커버리지 창(회사별 상이·단기물 편중)으로 불가 → 상환은 '참고'로만, 잔액 완독은 사람 확인."
+ },
+ "00428251": {
+  "name": "현대백화점",
+  "base_year": 2025,
+  "n_current": 2,
+  "issues": [
+   {
+    "date": "2025-04-30",
+    "facvalu_won": 150000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2027-04-30",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-04-30",
+    "facvalu_won": 90000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2028-04-28",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   }
+  ],
+  "fta_sum_won": 240000000000,
+  "fta_public_won": 240000000000,
+  "fta_private_won": null,
+  "n_redemptions": 0,
+  "redemptions": [],
+  "outstanding": {
+   "total_won": 760000000000,
+   "public_won": 760000000000,
+   "private_won": null
+  },
+  "sources": "발행실적(정기보고서)·증권신고서(채무증권)·미상환잔액 — DART 구조화 공시",
+  "coverage_note": "발행은 DART 공시로 확인. 상환·잔액 완독은 커버리지 창(회사별 상이·단기물 편중)으로 불가 → 상환은 '참고'로만, 잔액 완독은 사람 확인."
+ },
+ "00105952": {
+  "name": "LS",
+  "base_year": 2025,
+  "n_current": 12,
+  "issues": [
+   {
+    "date": "2025-02-13",
+    "facvalu_won": 60000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2027-02-12",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-02-13",
+    "facvalu_won": 50000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2028-02-11",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-02-20",
+    "facvalu_won": 140000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2028-02-18",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-02-20",
+    "facvalu_won": 70000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2030-02-20",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-02-21",
+    "facvalu_won": 60000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2027-02-19",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-02-21",
+    "facvalu_won": 30000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2028-02-21",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-06-02",
+    "facvalu_won": 65000000000,
+    "offer": "사모",
+    "knd": "회사채",
+    "mtd": "2030-06-02",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-06-26",
+    "facvalu_won": 35000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2028-06-26",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-10-31",
+    "facvalu_won": 100000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2030-10-31",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-10-31",
+    "facvalu_won": 90000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2028-10-31",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-11-27",
+    "facvalu_won": 200000000000,
+    "offer": "사모",
+    "knd": "회사채",
+    "mtd": "2030-11-27",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-12-17",
+    "facvalu_won": 37415000000,
+    "offer": "사모",
+    "knd": "회사채",
+    "mtd": "2029-06-17",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   }
+  ],
+  "fta_sum_won": 937415000000,
+  "fta_public_won": 635000000000,
+  "fta_private_won": 302415000000,
+  "n_redemptions": 0,
+  "redemptions": [],
+  "outstanding": {
+   "total_won": 443000000000,
+   "public_won": 378000000000,
+   "private_won": 65000000000
+  },
+  "sources": "발행실적(정기보고서)·증권신고서(채무증권)·미상환잔액 — DART 구조화 공시",
+  "coverage_note": "발행은 DART 공시로 확인. 상환·잔액 완독은 커버리지 창(회사별 상이·단기물 편중)으로 불가 → 상환은 '참고'로만, 잔액 완독은 사람 확인."
+ },
+ "00131780": {
+  "name": "SK네트웍스",
+  "base_year": 2025,
+  "n_current": 3,
+  "issues": [
+   {
+    "date": "2025-04-17",
+    "facvalu_won": 120000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2027-04-16",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-04-17",
+    "facvalu_won": 90000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2028-04-17",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-04-17",
+    "facvalu_won": 40000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2030-04-17",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   }
+  ],
+  "fta_sum_won": 250000000000,
+  "fta_public_won": 250000000000,
+  "fta_private_won": null,
+  "n_redemptions": 0,
+  "redemptions": [],
+  "outstanding": {
+   "total_won": 830000000000,
+   "public_won": 830000000000,
+   "private_won": null
+  },
+  "sources": "발행실적(정기보고서)·증권신고서(채무증권)·미상환잔액 — DART 구조화 공시",
+  "coverage_note": "발행은 DART 공시로 확인. 상환·잔액 완독은 커버리지 창(회사별 상이·단기물 편중)으로 불가 → 상환은 '참고'로만, 잔액 완독은 사람 확인."
+ },
+ "00113410": {
+  "name": "CJ대한통운",
+  "base_year": 2025,
+  "n_current": 3,
+  "issues": [
+   {
+    "date": "2025-04-23",
+    "facvalu_won": 240000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2028-04-21",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-04-23",
+    "facvalu_won": 110000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2030-04-23",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-04-23",
+    "facvalu_won": 50000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2027-04-23",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   }
+  ],
+  "fta_sum_won": 400000000000,
+  "fta_public_won": 400000000000,
+  "fta_private_won": null,
+  "n_redemptions": 4,
+  "redemptions": [
+   {
+    "date": "2018-06-08",
+    "facvalu_won": 100000000000,
+    "offer": "공모",
+    "mtd": "2025-06-08",
+    "knd": "회사채"
+   },
+   {
+    "date": "2020-09-10",
+    "facvalu_won": 80000000000,
+    "offer": "사모",
+    "mtd": "2025-09-10",
+    "knd": "회사채"
+   },
+   {
+    "date": "2022-04-27",
+    "facvalu_won": 150000000000,
+    "offer": "공모",
+    "mtd": "2025-04-25",
+    "knd": "회사채"
+   },
+   {
+    "date": "2023-02-15",
+    "facvalu_won": 30000000000,
+    "offer": "공모",
+    "mtd": "2025-02-14",
+    "knd": "회사채"
+   }
+  ],
+  "outstanding": {
+   "total_won": 980000000000,
+   "public_won": 980000000000,
+   "private_won": 0
+  },
+  "sources": "발행실적(정기보고서)·증권신고서(채무증권)·미상환잔액 — DART 구조화 공시",
+  "coverage_note": "발행은 DART 공시로 확인. 상환·잔액 완독은 커버리지 창(회사별 상이·단기물 편중)으로 불가 → 상환은 '참고'로만, 잔액 완독은 사람 확인."
+ },
+ "00117212": {
+  "name": "두산",
+  "base_year": 2025,
+  "n_current": 10,
+  "issues": [
+   {
+    "date": "2025-01-22",
+    "facvalu_won": 56000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2028-01-22",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-01-22",
+    "facvalu_won": 21000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2027-01-22",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-03-07",
+    "facvalu_won": 36000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2028-03-07",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-03-07",
+    "facvalu_won": 20000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2027-03-05",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-06-17",
+    "facvalu_won": 82000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2028-06-16",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-06-17",
+    "facvalu_won": 46000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2027-06-17",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-08-27",
+    "facvalu_won": 42000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2028-08-25",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-08-27",
+    "facvalu_won": 20000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2027-08-27",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-10-30",
+    "facvalu_won": 10000000000,
+    "offer": "사모",
+    "knd": "회사채",
+    "mtd": "2027-10-29",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-12-24",
+    "facvalu_won": 30133000000,
+    "offer": "사모",
+    "knd": "회사채",
+    "mtd": "2028-12-22",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   }
+  ],
+  "fta_sum_won": 363133000000,
+  "fta_public_won": 323000000000,
+  "fta_private_won": 40133000000,
+  "n_redemptions": 0,
+  "redemptions": [],
+  "outstanding": {
+   "total_won": 1445439000000,
+   "public_won": 1280470000000,
+   "private_won": 164969000000
+  },
+  "sources": "발행실적(정기보고서)·증권신고서(채무증권)·미상환잔액 — DART 구조화 공시",
+  "coverage_note": "발행은 DART 공시로 확인. 상환·잔액 완독은 커버리지 창(회사별 상이·단기물 편중)으로 불가 → 상환은 '참고'로만, 잔액 완독은 사람 확인."
+ },
+ "00124197": {
+  "name": "세아베스틸지주",
+  "base_year": 2025,
+  "n_current": 3,
+  "issues": [
+   {
+    "date": "2025-04-17",
+    "facvalu_won": 100000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2028-04-17",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-04-17",
+    "facvalu_won": 60000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2027-04-16",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-10-17",
+    "facvalu_won": 19341000000,
+    "offer": "사모",
+    "knd": "회사채",
+    "mtd": "2030-10-17",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   }
+  ],
+  "fta_sum_won": 179341000000,
+  "fta_public_won": 160000000000,
+  "fta_private_won": 19341000000,
+  "n_redemptions": 0,
+  "redemptions": [],
+  "outstanding": {
+   "total_won": 319341000000,
+   "public_won": 300000000000,
+   "private_won": 19341000000
+  },
+  "sources": "발행실적(정기보고서)·증권신고서(채무증권)·미상환잔액 — DART 구조화 공시",
+  "coverage_note": "발행은 DART 공시로 확인. 상환·잔액 완독은 커버리지 창(회사별 상이·단기물 편중)으로 불가 → 상환은 '참고'로만, 잔액 완독은 사람 확인."
+ },
+ "00161125": {
+  "name": "한온시스템",
+  "base_year": 2025,
+  "n_current": 0,
+  "issues": [],
+  "fta_sum_won": null,
+  "fta_public_won": null,
+  "fta_private_won": null,
+  "n_redemptions": 4,
+  "redemptions": [
+   {
+    "date": "2018-11-28",
+    "facvalu_won": 80000000000,
+    "offer": "공모",
+    "mtd": "2025-11-28",
+    "knd": "회사채"
+   },
+   {
+    "date": "2020-09-09",
+    "facvalu_won": 80000000000,
+    "offer": "공모",
+    "mtd": "2025-09-09",
+    "knd": "회사채"
+   },
+   {
+    "date": "2022-10-27",
+    "facvalu_won": 250000000000,
+    "offer": "공모",
+    "mtd": "2025-10-27",
+    "knd": "회사채"
+   },
+   {
+    "date": "2023-10-06",
+    "facvalu_won": 71745000000,
+    "offer": "사모",
+    "mtd": "2025-10-02",
+    "knd": "회사채"
+   }
+  ],
+  "outstanding": {
+   "total_won": 1340000000000,
+   "public_won": 1340000000000,
+   "private_won": null
+  },
+  "sources": "발행실적(정기보고서)·증권신고서(채무증권)·미상환잔액 — DART 구조화 공시",
+  "coverage_note": "발행은 DART 공시로 확인. 상환·잔액 완독은 커버리지 창(회사별 상이·단기물 편중)으로 불가 → 상환은 '참고'로만, 잔액 완독은 사람 확인."
+ },
+ "00120526": {
+  "name": "롯데쇼핑",
+  "base_year": 2025,
+  "n_current": 8,
+  "issues": [
+   {
+    "date": "2025-01-24",
+    "facvalu_won": 71745000000,
+    "offer": "사모",
+    "knd": "회사채",
+    "mtd": "2028-01-24",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-03-25",
+    "facvalu_won": 229584000000,
+    "offer": "사모",
+    "knd": "회사채",
+    "mtd": "2028-03-24",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-04-30",
+    "facvalu_won": 160000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2028-04-28",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-04-30",
+    "facvalu_won": 90000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2027-04-30",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-09-19",
+    "facvalu_won": 240000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2028-09-19",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-09-19",
+    "facvalu_won": 60000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2027-09-17",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-10-31",
+    "facvalu_won": 200000000000,
+    "offer": "공모",
+    "knd": "기업어음증권(일반CP)",
+    "mtd": "2027-04-30",
+    "intr": "3.00",
+    "source": "증권신고서",
+    "repy": null
+   },
+   {
+    "date": "2025-11-28",
+    "facvalu_won": 143490000000,
+    "offer": "사모",
+    "knd": "회사채",
+    "mtd": "2028-11-28",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   }
+  ],
+  "fta_sum_won": 1194819000000,
+  "fta_public_won": 750000000000,
+  "fta_private_won": 444819000000,
+  "n_redemptions": 0,
+  "redemptions": [],
+  "outstanding": {
+   "total_won": 4031632000000,
+   "public_won": 2570000000000,
+   "private_won": 1461632000000
+  },
+  "sources": "발행실적(정기보고서)·증권신고서(채무증권)·미상환잔액 — DART 구조화 공시",
+  "coverage_note": "발행은 DART 공시로 확인. 상환·잔액 완독은 커버리지 창(회사별 상이·단기물 편중)으로 불가 → 상환은 '참고'로만, 잔액 완독은 사람 확인."
+ },
+ "00872984": {
+  "name": "이마트",
+  "base_year": 2025,
+  "n_current": 4,
+  "issues": [
+   {
+    "date": "2025-02-26",
+    "facvalu_won": 130000000000,
+    "offer": "공모",
+    "knd": "무보증사채",
+    "mtd": "2027-02-26",
+    "intr": "-",
+    "source": "증권신고서",
+    "repy": null
+   },
+   {
+    "date": "2025-02-26",
+    "facvalu_won": 105000000000,
+    "offer": "공모",
+    "knd": "무보증사채",
+    "mtd": "2030-02-26",
+    "intr": "-",
+    "source": "증권신고서",
+    "repy": null
+   },
+   {
+    "date": "2025-02-26",
+    "facvalu_won": 60000000000,
+    "offer": "공모",
+    "knd": "무보증사채",
+    "mtd": "2028-02-26",
+    "intr": "-",
+    "source": "증권신고서",
+    "repy": null
+   },
+   {
+    "date": "2025-02-26",
+    "facvalu_won": 35000000000,
+    "offer": "공모",
+    "knd": "무보증사채",
+    "mtd": "2032-02-26",
+    "intr": "-",
+    "source": "증권신고서",
+    "repy": null
+   }
+  ],
+  "fta_sum_won": 330000000000,
+  "fta_public_won": 330000000000,
+  "fta_private_won": null,
+  "n_redemptions": 0,
+  "redemptions": [],
+  "outstanding": {
+   "total_won": 4124103000000,
+   "public_won": 2445000000000,
+   "private_won": 1679103000000
+  },
+  "sources": "발행실적(정기보고서)·증권신고서(채무증권)·미상환잔액 — DART 구조화 공시",
+  "coverage_note": "발행은 DART 공시로 확인. 상환·잔액 완독은 커버리지 창(회사별 상이·단기물 편중)으로 불가 → 상환은 '참고'로만, 잔액 완독은 사람 확인."
+ },
+ "00136378": {
+  "name": "신세계",
+  "base_year": 2025,
+  "n_current": 9,
+  "issues": [
+   {
+    "date": "2025-01-22",
+    "facvalu_won": 240000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2028-01-22",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-01-22",
+    "facvalu_won": 50000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2027-01-22",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-02-25",
+    "facvalu_won": 90000000000,
+    "offer": "사모",
+    "knd": "회사채",
+    "mtd": "2028-02-25",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-02-25",
+    "facvalu_won": 20000000000,
+    "offer": "사모",
+    "knd": "회사채",
+    "mtd": "2028-02-25",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-04-01",
+    "facvalu_won": 215235000000,
+    "offer": "사모",
+    "knd": "회사채",
+    "mtd": "2027-04-01",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-04-23",
+    "facvalu_won": 130000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2028-04-23",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-04-23",
+    "facvalu_won": 70000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2027-04-23",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-06-30",
+    "facvalu_won": 130000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2028-06-30",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-06-30",
+    "facvalu_won": 70000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2027-06-30",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   }
+  ],
+  "fta_sum_won": 1015235000000,
+  "fta_public_won": 690000000000,
+  "fta_private_won": 325235000000,
+  "n_redemptions": 0,
+  "redemptions": [],
+  "outstanding": {
+   "total_won": 3111108000000,
+   "public_won": 2530000000000,
+   "private_won": 581108000000
+  },
+  "sources": "발행실적(정기보고서)·증권신고서(채무증권)·미상환잔액 — DART 구조화 공시",
+  "coverage_note": "발행은 DART 공시로 확인. 상환·잔액 완독은 커버리지 창(회사별 상이·단기물 편중)으로 불가 → 상환은 '참고'로만, 잔액 완독은 사람 확인."
+ },
+ "00120030": {
+  "name": "GS건설",
+  "base_year": 2025,
+  "n_current": 3,
+  "issues": [
+   {
+    "date": "2025-03-26",
+    "facvalu_won": 43047000000,
+    "offer": "사모",
+    "knd": "회사채",
+    "mtd": "2028-03-24",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-03-27",
+    "facvalu_won": 57396000000,
+    "offer": "사모",
+    "knd": "회사채",
+    "mtd": "2028-03-27",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-04-28",
+    "facvalu_won": 71745000000,
+    "offer": "사모",
+    "knd": "회사채",
+    "mtd": "2028-04-28",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   }
+  ],
+  "fta_sum_won": 172188000000,
+  "fta_public_won": null,
+  "fta_private_won": 172188000000,
+  "n_redemptions": 0,
+  "redemptions": [],
+  "outstanding": {
+   "total_won": 552678000000,
+   "public_won": 50000000000,
+   "private_won": 502678000000
+  },
+  "sources": "발행실적(정기보고서)·증권신고서(채무증권)·미상환잔액 — DART 구조화 공시",
+  "coverage_note": "발행은 DART 공시로 확인. 상환·잔액 완독은 커버리지 창(회사별 상이·단기물 편중)으로 불가 → 상환은 '참고'로만, 잔액 완독은 사람 확인."
+ },
+ "00124540": {
+  "name": "대우건설",
+  "base_year": 2025,
+  "n_current": 2,
+  "issues": [
+   {
+    "date": "2025-01-22",
+    "facvalu_won": 83814000000,
+    "offer": "사모",
+    "knd": "회사채",
+    "mtd": "2028-01-24",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-04-28",
+    "facvalu_won": 351551000000,
+    "offer": "사모",
+    "knd": "회사채(녹색채권)",
+    "mtd": "2028-04-28",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   }
+  ],
+  "fta_sum_won": 435365000000,
+  "fta_public_won": null,
+  "fta_private_won": 435365000000,
+  "n_redemptions": 0,
+  "redemptions": [],
+  "outstanding": {
+   "total_won": 744738000000,
+   "public_won": null,
+   "private_won": 744738000000
+  },
+  "sources": "발행실적(정기보고서)·증권신고서(채무증권)·미상환잔액 — DART 구조화 공시",
+  "coverage_note": "발행은 DART 공시로 확인. 상환·잔액 완독은 커버리지 창(회사별 상이·단기물 편중)으로 불가 → 상환은 '참고'로만, 잔액 완독은 사람 확인."
+ },
+ "01524093": {
+  "name": "DL이앤씨",
+  "base_year": 2025,
+  "n_current": 0,
+  "issues": [],
+  "fta_sum_won": null,
+  "fta_public_won": null,
+  "fta_private_won": null,
+  "n_redemptions": 0,
+  "redemptions": [],
+  "outstanding": {
+   "total_won": 421462000000,
+   "public_won": 301859000000,
+   "private_won": 119603000000
+  },
+  "sources": "발행실적(정기보고서)·증권신고서(채무증권)·미상환잔액 — DART 구조화 공시",
+  "coverage_note": "발행은 DART 공시로 확인. 상환·잔액 완독은 커버리지 창(회사별 상이·단기물 편중)으로 불가 → 상환은 '참고'로만, 잔액 완독은 사람 확인."
+ },
+ "01310269": {
+  "name": "IPARK현대산업개발",
+  "base_year": 2025,
+  "n_current": 2,
+  "issues": [
+   {
+    "date": "2025-06-27",
+    "facvalu_won": 98000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2027-06-25",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-06-27",
+    "facvalu_won": 53000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2028-06-27",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   }
+  ],
+  "fta_sum_won": 151000000000,
+  "fta_public_won": 151000000000,
+  "fta_private_won": null,
+  "n_redemptions": 0,
+  "redemptions": [],
+  "outstanding": {
+   "total_won": 351000000000,
+   "public_won": 181000000000,
+   "private_won": 170000000000
+  },
+  "sources": "발행실적(정기보고서)·증권신고서(채무증권)·미상환잔액 — DART 구조화 공시",
+  "coverage_note": "발행은 DART 공시로 확인. 상환·잔액 완독은 커버리지 창(회사별 상이·단기물 편중)으로 불가 → 상환은 '참고'로만, 잔액 완독은 사람 확인."
+ },
+ "00160588": {
+  "name": "한화",
+  "base_year": 2025,
+  "n_current": 34,
+  "issues": [
+   {
+    "date": "2025-01-08",
+    "facvalu_won": 28000000000,
+    "offer": "사모",
+    "knd": "회사채",
+    "mtd": "2026-01-08",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-01-08",
+    "facvalu_won": 22000000000,
+    "offer": "사모",
+    "knd": "회사채",
+    "mtd": "2027-01-08",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-01-16",
+    "facvalu_won": 240000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2028-01-14",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-01-16",
+    "facvalu_won": 100000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2030-01-16",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-01-16",
+    "facvalu_won": 94948000000,
+    "offer": "사모",
+    "knd": "회사채",
+    "mtd": "2028-01-16",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-01-16",
+    "facvalu_won": 60000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2027-01-15",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-01-24",
+    "facvalu_won": 20000000000,
+    "offer": "사모",
+    "knd": "회사채",
+    "mtd": "2026-01-24",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-02-14",
+    "facvalu_won": 161000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2027-02-12",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-02-14",
+    "facvalu_won": 139000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2028-02-14",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-02-19",
+    "facvalu_won": 71000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2028-02-18",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-02-19",
+    "facvalu_won": 41000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2027-02-19",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-02-21",
+    "facvalu_won": 150000000000,
+    "offer": "-",
+    "knd": "회사채",
+    "mtd": "2027-02-19",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-02-21",
+    "facvalu_won": 50000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2028-02-21",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-04-11",
+    "facvalu_won": 50000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2026-10-08",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-04-11",
+    "facvalu_won": 40000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2027-04-09",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-04-29",
+    "facvalu_won": 170000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2028-04-28",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-04-29",
+    "facvalu_won": 70000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2030-04-29",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-04-29",
+    "facvalu_won": 60000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2027-04-29",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-04-30",
+    "facvalu_won": 67820000000,
+    "offer": "사모",
+    "knd": "회사채",
+    "mtd": "2028-04-28",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-05-07",
+    "facvalu_won": 108512000000,
+    "offer": "사모",
+    "knd": "회사채",
+    "mtd": "2028-05-04",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-05-13",
+    "facvalu_won": 67820000000,
+    "offer": "사모",
+    "knd": "회사채",
+    "mtd": "2028-05-15",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-05-29",
+    "facvalu_won": 10000000000,
+    "offer": "사모",
+    "knd": "회사채",
+    "mtd": "2026-05-29",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-06-27",
+    "facvalu_won": 30000000000,
+    "offer": "사모",
+    "knd": "회사채",
+    "mtd": "2026-06-26",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-07-24",
+    "facvalu_won": 81000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2028-07-24",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-07-24",
+    "facvalu_won": 39000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2027-07-23",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-09-09",
+    "facvalu_won": 175000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2028-09-08",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-09-09",
+    "facvalu_won": 63000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2030-09-09",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-09-09",
+    "facvalu_won": 62000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2027-09-09",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-10-14",
+    "facvalu_won": 143490000000,
+    "offer": "사모",
+    "knd": "회사채",
+    "mtd": "2028-10-13",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-10-17",
+    "facvalu_won": 71745000000,
+    "offer": "사모",
+    "knd": "회사채",
+    "mtd": "2028-10-17",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-10-29",
+    "facvalu_won": 190000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2028-10-27",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-10-29",
+    "facvalu_won": 120000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2030-10-29",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-10-29",
+    "facvalu_won": 90000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2027-10-29",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-11-20",
+    "facvalu_won": 10000000000,
+    "offer": "사모",
+    "knd": "회사채",
+    "mtd": "2027-05-20",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   }
+  ],
+  "fta_sum_won": 2896335000000,
+  "fta_public_won": 2072000000000,
+  "fta_private_won": 674335000000,
+  "n_redemptions": 4,
+  "redemptions": [
+   {
+    "date": "2022-02-08",
+    "facvalu_won": 100000000000,
+    "offer": "공모",
+    "mtd": "2025-02-07",
+    "knd": "회사채(녹색채권)"
+   },
+   {
+    "date": "2023-09-19",
+    "facvalu_won": 140000000000,
+    "offer": "공모",
+    "mtd": "2025-09-19",
+    "knd": "회사채(녹색채권)"
+   },
+   {
+    "date": "2021-02-18",
+    "facvalu_won": 10000000000,
+    "offer": "사모",
+    "mtd": "2022-02-18",
+    "knd": "회사채"
+   },
+   {
+    "date": "2024-04-04",
+    "facvalu_won": 30000000000,
+    "offer": "공모",
+    "mtd": "2025-10-02",
+    "knd": "회사채"
+   }
+  ],
+  "outstanding": {
+   "total_won": 1377047000000,
+   "public_won": 1334000000000,
+   "private_won": 43047000000
+  },
+  "sources": "발행실적(정기보고서)·증권신고서(채무증권)·미상환잔액 — DART 구조화 공시",
+  "coverage_note": "발행은 DART 공시로 확인. 상환·잔액 완독은 커버리지 창(회사별 상이·단기물 편중)으로 불가 → 상환은 '참고'로만, 잔액 완독은 사람 확인."
+ },
+ "00148540": {
+  "name": "CJ",
+  "base_year": 2025,
+  "n_current": 16,
+  "issues": [
+   {
+    "date": "2025-02-27",
+    "facvalu_won": 140000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2028-02-25",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-02-27",
+    "facvalu_won": 80000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2027-02-26",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-03-11",
+    "facvalu_won": 40000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2027-03-11",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-04-16",
+    "facvalu_won": 480000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2028-04-14",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-04-16",
+    "facvalu_won": 120000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2030-04-16",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-04-23",
+    "facvalu_won": 240000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2028-04-21",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-04-23",
+    "facvalu_won": 110000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2030-04-23",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-04-23",
+    "facvalu_won": 50000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2027-04-23",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-07-21",
+    "facvalu_won": 50000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2027-07-21",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-09-03",
+    "facvalu_won": 75000000000,
+    "offer": "사모",
+    "knd": "회사채",
+    "mtd": "2030-08-07",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-09-10",
+    "facvalu_won": 120000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2028-09-08",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-09-10",
+    "facvalu_won": 90000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2027-09-10",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-09-29",
+    "facvalu_won": 80000000000,
+    "offer": "사모",
+    "knd": "회사채",
+    "mtd": "2028-09-23",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-12-10",
+    "facvalu_won": 18000000000,
+    "offer": "사모",
+    "knd": "회사채",
+    "mtd": "2026-06-10",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-12-22",
+    "facvalu_won": 10000000000,
+    "offer": "사모",
+    "knd": "회사채",
+    "mtd": "2027-12-22",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-12-30",
+    "facvalu_won": 2000000000,
+    "offer": "사모",
+    "knd": "회사채",
+    "mtd": "2026-06-10",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   }
+  ],
+  "fta_sum_won": 1705000000000,
+  "fta_public_won": 1520000000000,
+  "fta_private_won": 185000000000,
+  "n_redemptions": 0,
+  "redemptions": [],
+  "outstanding": {
+   "total_won": 6208445000000,
+   "public_won": 5343678000000,
+   "private_won": 864767000000
+  },
+  "sources": "발행실적(정기보고서)·증권신고서(채무증권)·미상환잔액 — DART 구조화 공시",
+  "coverage_note": "발행은 DART 공시로 확인. 상환·잔액 완독은 커버리지 창(회사별 상이·단기물 편중)으로 불가 → 상환은 '참고'로만, 잔액 완독은 사람 확인."
+ },
+ "00500254": {
+  "name": "GS",
+  "base_year": 2025,
+  "n_current": 0,
+  "issues": [],
+  "fta_sum_won": null,
+  "fta_public_won": null,
+  "fta_private_won": null,
+  "n_redemptions": 0,
+  "redemptions": [],
+  "outstanding": {
+   "total_won": 4822145000000,
+   "public_won": 4645000000000,
+   "private_won": 177145000000
+  },
+  "sources": "발행실적(정기보고서)·증권신고서(채무증권)·미상환잔액 — DART 구조화 공시",
+  "coverage_note": "발행은 DART 공시로 확인. 상환·잔액 완독은 커버리지 창(회사별 상이·단기물 편중)으로 불가 → 상환은 '참고'로만, 잔액 완독은 사람 확인."
+ },
+ "00125080": {
+  "name": "AK홀딩스",
+  "base_year": 2025,
+  "n_current": 2,
+  "issues": [
+   {
+    "date": "2025-05-29",
+    "facvalu_won": 30000000000,
+    "offer": "사모",
+    "knd": "회사채",
+    "mtd": "2026-11-29",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-07-07",
+    "facvalu_won": 10000000000,
+    "offer": "사모",
+    "knd": "회사채",
+    "mtd": "2026-07-07",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   }
+  ],
+  "fta_sum_won": 40000000000,
+  "fta_public_won": null,
+  "fta_private_won": 40000000000,
+  "n_redemptions": 15,
+  "redemptions": [
+   {
+    "date": "2022-03-04",
+    "facvalu_won": 5000000000,
+    "offer": "사모",
+    "mtd": "2023-03-03",
+    "knd": "회사채"
+   },
+   {
+    "date": "2022-03-04",
+    "facvalu_won": 5000000000,
+    "offer": "사모",
+    "mtd": "2024-03-04",
+    "knd": "회사채"
+   },
+   {
+    "date": "2022-03-31",
+    "facvalu_won": 5000000000,
+    "offer": "사모",
+    "mtd": "2024-03-29",
+    "knd": "회사채"
+   },
+   {
+    "date": "2022-09-06",
+    "facvalu_won": 130000000000,
+    "offer": "사모",
+    "mtd": "2027-09-06",
+    "knd": "회사채"
+   },
+   {
+    "date": "2024-05-29",
+    "facvalu_won": 35000000000,
+    "offer": "사모",
+    "mtd": "2025-05-29",
+    "knd": "회사채"
+   },
+   {
+    "date": "2020-06-25",
+    "facvalu_won": 20000000000,
+    "offer": "사모",
+    "mtd": "2023-06-25",
+    "knd": "회사채"
+   },
+   {
+    "date": "2020-07-23",
+    "facvalu_won": 15000000000,
+    "offer": "사모",
+    "mtd": "2023-07-23",
+    "knd": "회사채"
+   },
+   {
+    "date": "2021-05-27",
+    "facvalu_won": 15000000000,
+    "offer": "사모",
+    "mtd": "2024-05-27",
+    "knd": "회사채"
+   },
+   {
+    "date": "2021-05-21",
+    "facvalu_won": 10000000000,
+    "offer": "사모",
+    "mtd": "2022-05-21",
+    "knd": "회사채"
+   },
+   {
+    "date": "2022-06-02",
+    "facvalu_won": 10000000000,
+    "offer": "사모",
+    "mtd": "2023-06-02",
+    "knd": "회사채"
+   },
+   {
+    "date": "2023-07-05",
+    "facvalu_won": 10000000000,
+    "offer": "사모",
+    "mtd": "2024-07-05",
+    "knd": "회사채"
+   },
+   {
+    "date": "2024-07-05",
+    "facvalu_won": 10000000000,
+    "offer": "사모",
+    "mtd": "2025-07-05",
+    "knd": "회사채"
+   }
+  ],
+  "outstanding": {
+   "total_won": 75500000000,
+   "public_won": null,
+   "private_won": 75500000000
+  },
+  "sources": "발행실적(정기보고서)·증권신고서(채무증권)·미상환잔액 — DART 구조화 공시",
+  "coverage_note": "발행은 DART 공시로 확인. 상환·잔액 완독은 커버리지 창(회사별 상이·단기물 편중)으로 불가 → 상환은 '참고'로만, 잔액 완독은 사람 확인."
+ },
+ "00152862": {
+  "name": "코오롱",
+  "base_year": 2025,
+  "n_current": 11,
+  "issues": [
+   {
+    "date": "2025-02-27",
+    "facvalu_won": 30000000000,
+    "offer": "사모",
+    "knd": "회사채",
+    "mtd": "2028-02-27",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-03-20",
+    "facvalu_won": 10000000000,
+    "offer": "사모",
+    "knd": "회사채",
+    "mtd": "2027-03-22",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-03-21",
+    "facvalu_won": 33000000000,
+    "offer": "사모",
+    "knd": "회사채",
+    "mtd": "2026-09-21",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-04-25",
+    "facvalu_won": 5000000000,
+    "offer": "사모",
+    "knd": "회사채",
+    "mtd": "2026-10-25",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-05-26",
+    "facvalu_won": 37000000000,
+    "offer": "사모",
+    "knd": "회사채",
+    "mtd": "2027-05-26",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-05-26",
+    "facvalu_won": 21000000000,
+    "offer": "사모",
+    "knd": "회사채",
+    "mtd": "2027-05-26",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-06-17",
+    "facvalu_won": 7000000000,
+    "offer": "사모",
+    "knd": "회사채",
+    "mtd": "2027-06-17",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-06-17",
+    "facvalu_won": 3000000000,
+    "offer": "사모",
+    "knd": "회사채",
+    "mtd": "2026-06-17",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-08-19",
+    "facvalu_won": 43047000000,
+    "offer": "사모",
+    "knd": "회사채",
+    "mtd": "2028-08-18",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-08-27",
+    "facvalu_won": 10000000000,
+    "offer": "사모",
+    "knd": "회사채",
+    "mtd": "2027-08-24",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-10-30",
+    "facvalu_won": 10000000000,
+    "offer": "사모",
+    "knd": "회사채",
+    "mtd": "2027-10-30",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   }
+  ],
+  "fta_sum_won": 209047000000,
+  "fta_public_won": null,
+  "fta_private_won": 209047000000,
+  "n_redemptions": 0,
+  "redemptions": [],
+  "outstanding": {
+   "total_won": 380443000000,
+   "public_won": null,
+   "private_won": 380443000000
+  },
+  "sources": "발행실적(정기보고서)·증권신고서(채무증권)·미상환잔액 — DART 구조화 공시",
+  "coverage_note": "발행은 DART 공시로 확인. 상환·잔액 완독은 커버리지 창(회사별 상이·단기물 편중)으로 불가 → 상환은 '참고'로만, 잔액 완독은 사람 확인."
+ },
+ "00795135": {
+  "name": "코오롱인더",
+  "base_year": 2025,
+  "n_current": 5,
+  "issues": [
+   {
+    "date": "2025-05-26",
+    "facvalu_won": 110000000000,
+    "offer": "사모",
+    "knd": "회사채",
+    "mtd": "2027-05-26",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-06-17",
+    "facvalu_won": 70000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2028-06-16",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-06-17",
+    "facvalu_won": 65000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2027-06-17",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-09-11",
+    "facvalu_won": 120000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2028-09-11",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-09-11",
+    "facvalu_won": 40000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2027-03-11",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   }
+  ],
+  "fta_sum_won": 405000000000,
+  "fta_public_won": 295000000000,
+  "fta_private_won": 110000000000,
+  "n_redemptions": 4,
+  "redemptions": [
+   {
+    "date": "2022-11-24",
+    "facvalu_won": 65000000000,
+    "offer": "사모",
+    "mtd": "2025-11-24",
+    "knd": "회사채"
+   },
+   {
+    "date": "2023-05-24",
+    "facvalu_won": 72000000000,
+    "offer": "사모",
+    "mtd": "2025-05-24",
+    "knd": "회사채"
+   },
+   {
+    "date": "2023-05-24",
+    "facvalu_won": 18000000000,
+    "offer": "사모",
+    "mtd": "2025-05-24",
+    "knd": "회사채"
+   },
+   {
+    "date": "2023-05-24",
+    "facvalu_won": 4000000000,
+    "offer": "사모",
+    "mtd": "2025-05-24",
+    "knd": "회사채"
+   }
+  ],
+  "outstanding": {
+   "total_won": 579885000000,
+   "public_won": 430000000000,
+   "private_won": 149885000000
+  },
+  "sources": "발행실적(정기보고서)·증권신고서(채무증권)·미상환잔액 — DART 구조화 공시",
+  "coverage_note": "발행은 DART 공시로 확인. 상환·잔액 완독은 커버리지 창(회사별 상이·단기물 편중)으로 불가 → 상환은 '참고'로만, 잔액 완독은 사람 확인."
+ },
+ "00106368": {
+  "name": "금호석유화학",
+  "base_year": 2025,
+  "n_current": 2,
+  "issues": [
+   {
+    "date": "2025-06-09",
+    "facvalu_won": 60000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2028-06-09",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-06-09",
+    "facvalu_won": 40000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2030-06-07",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   }
+  ],
+  "fta_sum_won": 100000000000,
+  "fta_public_won": 100000000000,
+  "fta_private_won": null,
+  "n_redemptions": 0,
+  "redemptions": [],
+  "outstanding": {
+   "total_won": 200000000000,
+   "public_won": 200000000000,
+   "private_won": null
+  },
+  "sources": "발행실적(정기보고서)·증권신고서(채무증권)·미상환잔액 — DART 구조화 공시",
+  "coverage_note": "발행은 DART 공시로 확인. 상환·잔액 완독은 커버리지 창(회사별 상이·단기물 편중)으로 불가 → 상환은 '참고'로만, 잔액 완독은 사람 확인."
+ },
+ "00260383": {
+  "name": "대한유화",
+  "base_year": 2025,
+  "n_current": 0,
+  "issues": [],
+  "fta_sum_won": null,
+  "fta_public_won": null,
+  "fta_private_won": null,
+  "n_redemptions": 0,
+  "redemptions": [],
+  "outstanding": null,
+  "sources": "발행실적(정기보고서)·증권신고서(채무증권)·미상환잔액 — DART 구조화 공시",
+  "coverage_note": "발행은 DART 공시로 확인. 상환·잔액 완독은 커버리지 창(회사별 상이·단기물 편중)으로 불가 → 상환은 '참고'로만, 잔액 완독은 사람 확인."
+ },
+ "00426086": {
+  "name": "티케이지휴켐스",
+  "base_year": 2025,
+  "n_current": 0,
+  "issues": [],
+  "fta_sum_won": null,
+  "fta_public_won": null,
+  "fta_private_won": null,
+  "n_redemptions": 0,
+  "redemptions": [],
+  "outstanding": null,
+  "sources": "발행실적(정기보고서)·증권신고서(채무증권)·미상환잔액 — DART 구조화 공시",
+  "coverage_note": "발행은 DART 공시로 확인. 상환·잔액 완독은 커버리지 창(회사별 상이·단기물 편중)으로 불가 → 상환은 '참고'로만, 잔액 완독은 사람 확인."
+ },
+ "00139889": {
+  "name": "SKC",
+  "base_year": 2025,
+  "n_current": 2,
+  "issues": [
+   {
+    "date": "2025-03-24",
+    "facvalu_won": 40000000000,
+    "offer": "사모",
+    "knd": "회사채",
+    "mtd": "2028-03-24",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-11-27",
+    "facvalu_won": 10000000000,
+    "offer": "사모",
+    "knd": "회사채",
+    "mtd": "2027-05-27",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   }
+  ],
+  "fta_sum_won": 50000000000,
+  "fta_public_won": null,
+  "fta_private_won": 50000000000,
+  "n_redemptions": 0,
+  "redemptions": [],
+  "outstanding": {
+   "total_won": 220000000000,
+   "public_won": 100000000000,
+   "private_won": 120000000000
+  },
+  "sources": "발행실적(정기보고서)·증권신고서(채무증권)·미상환잔액 — DART 구조화 공시",
+  "coverage_note": "발행은 DART 공시로 확인. 상환·잔액 완독은 커버리지 창(회사별 상이·단기물 편중)으로 불가 → 상환은 '참고'로만, 잔액 완독은 사람 확인."
+ },
+ "00148896": {
+  "name": "OCI홀딩스",
+  "base_year": 2025,
+  "n_current": 2,
+  "issues": [
+   {
+    "date": "2025-04-07",
+    "facvalu_won": 95000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2027-04-07",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "N"
+   },
+   {
+    "date": "2025-04-07",
+    "facvalu_won": 55000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2028-04-07",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "N"
+   }
+  ],
+  "fta_sum_won": 150000000000,
+  "fta_public_won": 150000000000,
+  "fta_private_won": null,
+  "n_redemptions": 0,
+  "redemptions": [],
+  "outstanding": null,
+  "sources": "발행실적(정기보고서)·증권신고서(채무증권)·미상환잔액 — DART 구조화 공시",
+  "coverage_note": "발행은 DART 공시로 확인. 상환·잔액 완독은 커버리지 창(회사별 상이·단기물 편중)으로 불가 → 상환은 '참고'로만, 잔액 완독은 사람 확인."
+ },
+ "00145880": {
+  "name": "현대제철",
+  "base_year": 2025,
+  "n_current": 10,
+  "issues": [
+   {
+    "date": "2025-01-22",
+    "facvalu_won": 380000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2028-01-22",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "-"
+   },
+   {
+    "date": "2025-01-22",
+    "facvalu_won": 170000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2030-01-22",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "-"
+   },
+   {
+    "date": "2025-01-22",
+    "facvalu_won": 50000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2032-01-22",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "-"
+   },
+   {
+    "date": "2025-02-27",
+    "facvalu_won": 30000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2027-02-26",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "-"
+   },
+   {
+    "date": "2025-02-27",
+    "facvalu_won": 20000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2028-02-25",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "-"
+   },
+   {
+    "date": "2025-03-13",
+    "facvalu_won": 25000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2028-03-13",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "-"
+   },
+   {
+    "date": "2025-06-30",
+    "facvalu_won": 10000000000,
+    "offer": "사모",
+    "knd": "회사채",
+    "mtd": "2026-09-30",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "-"
+   },
+   {
+    "date": "2025-09-10",
+    "facvalu_won": 140000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2028-09-10",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "-"
+   },
+   {
+    "date": "2025-09-10",
+    "facvalu_won": 70000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2030-09-10",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "-"
+   },
+   {
+    "date": "2025-09-10",
+    "facvalu_won": 40000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2032-09-10",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "-"
+   }
+  ],
+  "fta_sum_won": 935000000000,
+  "fta_public_won": 925000000000,
+  "fta_private_won": 10000000000,
+  "n_redemptions": 0,
+  "redemptions": [],
+  "outstanding": {
+   "total_won": 3640000000000,
+   "public_won": 3440000000000,
+   "private_won": 200000000000
+  },
+  "sources": "발행실적(정기보고서)·증권신고서(채무증권)·미상환잔액 — DART 구조화 공시",
+  "coverage_note": "발행은 DART 공시로 확인. 상환·잔액 완독은 커버리지 창(회사별 상이·단기물 편중)으로 불가 → 상환은 '참고'로만, 잔액 완독은 사람 확인."
+ },
+ "00105271": {
+  "name": "케이씨씨",
+  "base_year": 2025,
+  "n_current": 2,
+  "issues": [
+   {
+    "date": "2025-03-07",
+    "facvalu_won": 280000000000,
+    "offer": "공모",
+    "knd": "무보증사채",
+    "mtd": "2028-03-07",
+    "intr": "-",
+    "source": "증권신고서",
+    "repy": null
+   },
+   {
+    "date": "2025-03-07",
+    "facvalu_won": 120000000000,
+    "offer": "공모",
+    "knd": "무보증사채",
+    "mtd": "2030-03-07",
+    "intr": "-",
+    "source": "증권신고서",
+    "repy": null
+   }
+  ],
+  "fta_sum_won": 400000000000,
+  "fta_public_won": 400000000000,
+  "fta_private_won": null,
+  "n_redemptions": 0,
+  "redemptions": [],
+  "outstanding": {
+   "total_won": 2642685000000,
+   "public_won": 1710000000000,
+   "private_won": 932685000000
+  },
+  "sources": "발행실적(정기보고서)·증권신고서(채무증권)·미상환잔액 — DART 구조화 공시",
+  "coverage_note": "발행은 DART 공시로 확인. 상환·잔액 완독은 커버리지 창(회사별 상이·단기물 편중)으로 불가 → 상환은 '참고'로만, 잔액 완독은 사람 확인."
+ },
+ "01319808": {
+  "name": "한일시멘트",
+  "base_year": 2025,
+  "n_current": 0,
+  "issues": [],
+  "fta_sum_won": null,
+  "fta_public_won": null,
+  "fta_private_won": null,
+  "n_redemptions": 2,
+  "redemptions": [
+   {
+    "date": "2021-08-06",
+    "facvalu_won": 30000000000,
+    "offer": "사모",
+    "mtd": "2024-08-06",
+    "knd": "회사채"
+   },
+   {
+    "date": "2023-04-07",
+    "facvalu_won": 60000000000,
+    "offer": "공모",
+    "mtd": "2025-04-07",
+    "knd": "회사채"
+   }
+  ],
+  "outstanding": {
+   "total_won": 145000000000,
+   "public_won": 40000000000,
+   "private_won": 105000000000
+  },
+  "sources": "발행실적(정기보고서)·증권신고서(채무증권)·미상환잔액 — DART 구조화 공시",
+  "coverage_note": "발행은 DART 공시로 확인. 상환·잔액 완독은 커버리지 창(회사별 상이·단기물 편중)으로 불가 → 상환은 '참고'로만, 잔액 완독은 사람 확인."
+ },
+ "00120571": {
+  "name": "롯데칠성음료",
+  "base_year": 2025,
+  "n_current": 4,
+  "issues": [
+   {
+    "date": "2025-02-28",
+    "facvalu_won": 170000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2028-02-28",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-02-28",
+    "facvalu_won": 30000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2030-02-28",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-09-25",
+    "facvalu_won": 180000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2028-09-25",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-09-25",
+    "facvalu_won": 70000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2030-09-25",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   }
+  ],
+  "fta_sum_won": 450000000000,
+  "fta_public_won": 450000000000,
+  "fta_private_won": null,
+  "n_redemptions": 0,
+  "redemptions": [],
+  "outstanding": {
+   "total_won": 1260000000000,
+   "public_won": 1260000000000,
+   "private_won": null
+  },
+  "sources": "발행실적(정기보고서)·증권신고서(채무증권)·미상환잔액 — DART 구조화 공시",
+  "coverage_note": "발행은 DART 공시로 확인. 상환·잔액 완독은 커버리지 창(회사별 상이·단기물 편중)으로 불가 → 상환은 '참고'로만, 잔액 완독은 사람 확인."
+ },
+ "00150244": {
+  "name": "하이트진로",
+  "base_year": 2025,
+  "n_current": 2,
+  "issues": [
+   {
+    "date": "2025-03-07",
+    "facvalu_won": 82000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2028-03-07",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-03-07",
+    "facvalu_won": 38000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2030-03-07",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   }
+  ],
+  "fta_sum_won": 120000000000,
+  "fta_public_won": 120000000000,
+  "fta_private_won": null,
+  "n_redemptions": 2,
+  "redemptions": [
+   {
+    "date": "2020-06-09",
+    "facvalu_won": 48000000000,
+    "offer": "공모",
+    "mtd": "2025-06-09",
+    "knd": "회사채"
+   },
+   {
+    "date": "2022-03-11",
+    "facvalu_won": 63000000000,
+    "offer": "공모",
+    "mtd": "2025-03-11",
+    "knd": "회사채"
+   }
+  ],
+  "outstanding": {
+   "total_won": 406000000000,
+   "public_won": 316000000000,
+   "private_won": 90000000000
+  },
+  "sources": "발행실적(정기보고서)·증권신고서(채무증권)·미상환잔액 — DART 구조화 공시",
+  "coverage_note": "발행은 DART 공시로 확인. 상환·잔액 완독은 커버리지 창(회사별 상이·단기물 편중)으로 불가 → 상환은 '참고'로만, 잔액 완독은 사람 확인."
+ },
+ "00122737": {
+  "name": "팬오션",
+  "base_year": 2025,
+  "n_current": 0,
+  "issues": [],
+  "fta_sum_won": null,
+  "fta_public_won": null,
+  "fta_private_won": null,
+  "n_redemptions": 0,
+  "redemptions": [],
+  "outstanding": {
+   "total_won": 116460000000,
+   "public_won": 47000000000,
+   "private_won": 69460000000
+  },
+  "sources": "발행실적(정기보고서)·증권신고서(채무증권)·미상환잔액 — DART 구조화 공시",
+  "coverage_note": "발행은 DART 공시로 확인. 상환·잔액 완독은 커버리지 창(회사별 상이·단기물 편중)으로 불가 → 상환은 '참고'로만, 잔액 완독은 사람 확인."
+ },
+ "00555874": {
+  "name": "제주항공",
+  "base_year": 2025,
+  "n_current": 0,
+  "issues": [],
+  "fta_sum_won": null,
+  "fta_public_won": null,
+  "fta_private_won": null,
+  "n_redemptions": 0,
+  "redemptions": [],
+  "outstanding": null,
+  "sources": "발행실적(정기보고서)·증권신고서(채무증권)·미상환잔액 — DART 구조화 공시",
+  "coverage_note": "발행은 DART 공시로 확인. 상환·잔액 완독은 커버리지 창(회사별 상이·단기물 편중)으로 불가 → 상환은 '참고'로만, 잔액 완독은 사람 확인."
+ },
+ "00261285": {
+  "name": "한국가스공사",
+  "base_year": 2025,
+  "n_current": 40,
+  "issues": [
+   {
+    "date": "2025-03-11",
+    "facvalu_won": 130000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2027-03-11",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-03-11",
+    "facvalu_won": 80000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2030-03-11",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-03-13",
+    "facvalu_won": 181197000000,
+    "offer": "사모",
+    "knd": "회사채",
+    "mtd": "2030-03-13",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-03-17",
+    "facvalu_won": 286980000000,
+    "offer": "사모",
+    "knd": "회사채",
+    "mtd": "2028-03-16",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-03-19",
+    "facvalu_won": 100000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2030-03-19",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-03-19",
+    "facvalu_won": 80000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2028-03-19",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-03-26",
+    "facvalu_won": 110000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2027-03-26",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-03-26",
+    "facvalu_won": 100000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2028-03-26",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-04-10",
+    "facvalu_won": 110000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2027-04-10",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-04-10",
+    "facvalu_won": 90000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2028-04-10",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-04-23",
+    "facvalu_won": 110000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2028-04-23",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-04-23",
+    "facvalu_won": 90000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2027-04-23",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-05-14",
+    "facvalu_won": 130000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2028-05-14",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-05-14",
+    "facvalu_won": 90000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2027-05-14",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-06-02",
+    "facvalu_won": 120000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2027-06-02",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-06-02",
+    "facvalu_won": 90000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2028-06-02",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-06-19",
+    "facvalu_won": 100000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2030-06-19",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-06-26",
+    "facvalu_won": 140000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2028-06-26",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-06-26",
+    "facvalu_won": 80000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2030-06-26",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-07-03",
+    "facvalu_won": 100000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2030-07-03",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-07-10",
+    "facvalu_won": 717450000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2030-07-10",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-07-10",
+    "facvalu_won": 430470000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2028-07-10",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-07-23",
+    "facvalu_won": 120000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2027-07-23",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-07-23",
+    "facvalu_won": 80000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2030-07-23",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-08-13",
+    "facvalu_won": 140000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2028-08-13",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-08-13",
+    "facvalu_won": 80000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2030-08-13",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-08-19",
+    "facvalu_won": 100000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2030-08-19",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-09-11",
+    "facvalu_won": 140000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2030-09-10",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-09-11",
+    "facvalu_won": 80000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2028-09-11",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-09-23",
+    "facvalu_won": 110000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2030-09-23",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-09-23",
+    "facvalu_won": 100000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2027-09-23",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-10-15",
+    "facvalu_won": 130000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2028-10-15",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-10-15",
+    "facvalu_won": 70000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2030-10-15",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-10-29",
+    "facvalu_won": 120000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2028-10-29",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-10-29",
+    "facvalu_won": 80000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2030-10-29",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-11-19",
+    "facvalu_won": 90000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2027-11-19",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-11-19",
+    "facvalu_won": 70000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2030-11-19",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-11-25",
+    "facvalu_won": 120000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2030-11-25",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-12-02",
+    "facvalu_won": 140000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2027-12-02",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-12-02",
+    "facvalu_won": 40000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2030-12-02",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   }
+  ],
+  "fta_sum_won": 5276097000000,
+  "fta_public_won": 4807920000000,
+  "fta_private_won": 468177000000,
+  "n_redemptions": 0,
+  "redemptions": [],
+  "outstanding": {
+   "total_won": 26598579000000,
+   "public_won": 24907185000000,
+   "private_won": 1691394000000
+  },
+  "sources": "발행실적(정기보고서)·증권신고서(채무증권)·미상환잔액 — DART 구조화 공시",
+  "coverage_note": "발행은 DART 공시로 확인. 상환·잔액 완독은 커버리지 창(회사별 상이·단기물 편중)으로 불가 → 상환은 '참고'로만, 잔액 완독은 사람 확인."
+ },
+ "00165583": {
+  "name": "E1",
+  "base_year": 2025,
+  "n_current": 2,
+  "issues": [
+   {
+    "date": "2025-03-07",
+    "facvalu_won": 40000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2026-09-07",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "N"
+   },
+   {
+    "date": "2025-04-16",
+    "facvalu_won": 50000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2028-04-14",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "N"
+   }
+  ],
+  "fta_sum_won": 90000000000,
+  "fta_public_won": 90000000000,
+  "fta_private_won": null,
+  "n_redemptions": 0,
+  "redemptions": [],
+  "outstanding": {
+   "total_won": 648000000000,
+   "public_won": 648000000000,
+   "private_won": null
+  },
+  "sources": "발행실적(정기보고서)·증권신고서(채무증권)·미상환잔액 — DART 구조화 공시",
+  "coverage_note": "발행은 DART 공시로 확인. 상환·잔액 완독은 커버리지 창(회사별 상이·단기물 편중)으로 불가 → 상환은 '참고'로만, 잔액 완독은 사람 확인."
+ },
+ "00128555": {
+  "name": "삼천리",
+  "base_year": 2025,
+  "n_current": 2,
+  "issues": [
+   {
+    "date": "2025-04-16",
+    "facvalu_won": 100000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2028-04-14",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-04-16",
+    "facvalu_won": 50000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2027-04-16",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   }
+  ],
+  "fta_sum_won": 150000000000,
+  "fta_public_won": 150000000000,
+  "fta_private_won": null,
+  "n_redemptions": 0,
+  "redemptions": [],
+  "outstanding": {
+   "total_won": 580000000000,
+   "public_won": 580000000000,
+   "private_won": null
+  },
+  "sources": "발행실적(정기보고서)·증권신고서(채무증권)·미상환잔액 — DART 구조화 공시",
+  "coverage_note": "발행은 DART 공시로 확인. 상환·잔액 완독은 커버리지 창(회사별 상이·단기물 편중)으로 불가 → 상환은 '참고'로만, 잔액 완독은 사람 확인."
+ },
+ "00126566": {
+  "name": "한화에어로스페이스",
+  "base_year": 2025,
+  "n_current": 15,
+  "issues": [
+   {
+    "date": "2025-01-08",
+    "facvalu_won": 28000000000,
+    "offer": "사모",
+    "knd": "회사채",
+    "mtd": "2026-01-08",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-01-08",
+    "facvalu_won": 22000000000,
+    "offer": "사모",
+    "knd": "회사채",
+    "mtd": "2027-01-08",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-01-16",
+    "facvalu_won": 240000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2028-01-14",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-01-16",
+    "facvalu_won": 100000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2030-01-16",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-01-16",
+    "facvalu_won": 60000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2027-01-15",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-02-19",
+    "facvalu_won": 71000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2028-02-18",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-02-19",
+    "facvalu_won": 41000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2027-02-19",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-04-29",
+    "facvalu_won": 170000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2028-04-28",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-04-29",
+    "facvalu_won": 70000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2030-04-29",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-04-29",
+    "facvalu_won": 60000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2027-04-29",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-07-24",
+    "facvalu_won": 81000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2028-07-24",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-07-24",
+    "facvalu_won": 39000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2027-07-23",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-10-29",
+    "facvalu_won": 190000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2028-10-27",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-10-29",
+    "facvalu_won": 120000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2030-10-29",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-10-29",
+    "facvalu_won": 90000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2027-10-29",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   }
+  ],
+  "fta_sum_won": 1382000000000,
+  "fta_public_won": 1332000000000,
+  "fta_private_won": 50000000000,
+  "n_redemptions": 0,
+  "redemptions": [],
+  "outstanding": {
+   "total_won": 1755027000000,
+   "public_won": 1425000000000,
+   "private_won": 330027000000
+  },
+  "sources": "발행실적(정기보고서)·증권신고서(채무증권)·미상환잔액 — DART 구조화 공시",
+  "coverage_note": "발행은 DART 공시로 확인. 상환·잔액 완독은 커버리지 창(회사별 상이·단기물 편중)으로 불가 → 상환은 '참고'로만, 잔액 완독은 사람 확인."
+ },
+ "00302926": {
+  "name": "현대로템",
+  "base_year": 2025,
+  "n_current": 1,
+  "issues": [
+   {
+    "date": "2025-11-04",
+    "facvalu_won": 25000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2028-11-03",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   }
+  ],
+  "fta_sum_won": 25000000000,
+  "fta_public_won": 25000000000,
+  "fta_private_won": null,
+  "n_redemptions": 0,
+  "redemptions": [],
+  "outstanding": {
+   "total_won": 50000000000,
+   "public_won": 50000000000,
+   "private_won": null
+  },
+  "sources": "발행실적(정기보고서)·증권신고서(채무증권)·미상환잔액 — DART 구조화 공시",
+  "coverage_note": "발행은 DART 공시로 확인. 상환·잔액 완독은 커버리지 창(회사별 상이·단기물 편중)으로 불가 → 상환은 '참고'로만, 잔액 완독은 사람 확인."
+ },
+ "01032486": {
+  "name": "두산밥캣",
+  "base_year": 2025,
+  "n_current": 0,
+  "issues": [],
+  "fta_sum_won": null,
+  "fta_public_won": null,
+  "fta_private_won": null,
+  "n_redemptions": 0,
+  "redemptions": [],
+  "outstanding": {
+   "total_won": 67820000000,
+   "public_won": null,
+   "private_won": 67820000000
+  },
+  "sources": "발행실적(정기보고서)·증권신고서(채무증권)·미상환잔액 — DART 구조화 공시",
+  "coverage_note": "발행은 DART 공시로 확인. 상환·잔액 완독은 커버리지 창(회사별 상이·단기물 편중)으로 불가 → 상환은 '참고'로만, 잔액 완독은 사람 확인."
+ },
+ "00153861": {
+  "name": "태영건설",
+  "base_year": 2025,
+  "n_current": 0,
+  "issues": [],
+  "fta_sum_won": null,
+  "fta_public_won": null,
+  "fta_private_won": null,
+  "n_redemptions": 0,
+  "redemptions": [],
+  "outstanding": {
+   "total_won": 80000000000,
+   "public_won": 50000000000,
+   "private_won": 30000000000
+  },
+  "sources": "발행실적(정기보고서)·증권신고서(채무증권)·미상환잔액 — DART 구조화 공시",
+  "coverage_note": "발행은 DART 공시로 확인. 상환·잔액 완독은 커버리지 창(회사별 상이·단기물 편중)으로 불가 → 상환은 '참고'로만, 잔액 완독은 사람 확인."
+ },
+ "00481454": {
+  "name": "금호타이어",
+  "base_year": 2025,
+  "n_current": 2,
+  "issues": [
+   {
+    "date": "2025-04-23",
+    "facvalu_won": 150000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2028-04-21",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-04-23",
+    "facvalu_won": 50000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2027-04-23",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   }
+  ],
+  "fta_sum_won": 200000000000,
+  "fta_public_won": 200000000000,
+  "fta_private_won": null,
+  "n_redemptions": 0,
+  "redemptions": [],
+  "outstanding": {
+   "total_won": 200000000000,
+   "public_won": 200000000000,
+   "private_won": null
+  },
+  "sources": "발행실적(정기보고서)·증권신고서(채무증권)·미상환잔액 — DART 구조화 공시",
+  "coverage_note": "발행은 DART 공시로 확인. 상환·잔액 완독은 커버리지 창(회사별 상이·단기물 편중)으로 불가 → 상환은 '참고'로만, 잔액 완독은 사람 확인."
+ },
+ "00138792": {
+  "name": "아시아나항공",
+  "base_year": 2025,
+  "n_current": 3,
+  "issues": [
+   {
+    "date": "2025-02-25",
+    "facvalu_won": 50000000000,
+    "offer": "사모",
+    "knd": "회사채",
+    "mtd": "2026-12-24",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-11-20",
+    "facvalu_won": 40000000000,
+    "offer": "사모",
+    "knd": "회사채",
+    "mtd": "2026-11-20",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-11-25",
+    "facvalu_won": 20000000000,
+    "offer": "사모",
+    "knd": "회사채",
+    "mtd": "2026-11-25",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   }
+  ],
+  "fta_sum_won": 110000000000,
+  "fta_public_won": null,
+  "fta_private_won": 110000000000,
+  "n_redemptions": 0,
+  "redemptions": [],
+  "outstanding": {
+   "total_won": 50000000000,
+   "public_won": null,
+   "private_won": 50000000000
+  },
+  "sources": "발행실적(정기보고서)·증권신고서(채무증권)·미상환잔액 — DART 구조화 공시",
+  "coverage_note": "발행은 DART 공시로 확인. 상환·잔액 완독은 커버리지 창(회사별 상이·단기물 편중)으로 불가 → 상환은 '참고'로만, 잔액 완독은 사람 확인."
+ },
+ "00231372": {
+  "name": "롯데관광개발",
+  "base_year": 2025,
+  "n_current": 0,
+  "issues": [],
+  "fta_sum_won": null,
+  "fta_public_won": null,
+  "fta_private_won": null,
+  "n_redemptions": 0,
+  "redemptions": [],
+  "outstanding": {
+   "total_won": 75500000000,
+   "public_won": null,
+   "private_won": 75500000000
+  },
+  "sources": "발행실적(정기보고서)·증권신고서(채무증권)·미상환잔액 — DART 구조화 공시",
+  "coverage_note": "발행은 DART 공시로 확인. 상환·잔액 완독은 커버리지 창(회사별 상이·단기물 편중)으로 불가 → 상환은 '참고'로만, 잔액 완독은 사람 확인."
+ },
+ "00303873": {
+  "name": "CJ CGV",
+  "base_year": 2025,
+  "n_current": 6,
+  "issues": [
+   {
+    "date": "2025-05-29",
+    "facvalu_won": 40000000000,
+    "offer": "공모",
+    "knd": "신종자본증권",
+    "mtd": "2055-05-29",
+    "intr": "6.100",
+    "source": "증권신고서",
+    "repy": null
+   },
+   {
+    "date": "2025-07-21",
+    "facvalu_won": 50000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2027-07-21",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-09-29",
+    "facvalu_won": 80000000000,
+    "offer": "사모",
+    "knd": "회사채",
+    "mtd": "2028-09-23",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-12-10",
+    "facvalu_won": 18000000000,
+    "offer": "사모",
+    "knd": "회사채",
+    "mtd": "2026-06-10",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-12-22",
+    "facvalu_won": 10000000000,
+    "offer": "사모",
+    "knd": "회사채",
+    "mtd": "2027-12-22",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-12-30",
+    "facvalu_won": 2000000000,
+    "offer": "사모",
+    "knd": "회사채",
+    "mtd": "2026-06-10",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   }
+  ],
+  "fta_sum_won": 200000000000,
+  "fta_public_won": 90000000000,
+  "fta_private_won": 110000000000,
+  "n_redemptions": 14,
+  "redemptions": [
+   {
+    "date": "2018-01-31",
+    "facvalu_won": 40000000000,
+    "offer": "사모",
+    "mtd": "2023-01-31",
+    "knd": "회사채"
+   },
+   {
+    "date": "2020-05-28",
+    "facvalu_won": 65000000000,
+    "offer": "사모",
+    "mtd": "2023-05-28",
+    "knd": "회사채"
+   },
+   {
+    "date": "2020-06-25",
+    "facvalu_won": 20000000000,
+    "offer": "사모",
+    "mtd": "2023-06-25",
+    "knd": "회사채"
+   },
+   {
+    "date": "2020-10-28",
+    "facvalu_won": 15000000000,
+    "offer": "사모",
+    "mtd": "2023-10-28",
+    "knd": "회사채"
+   },
+   {
+    "date": "2020-11-26",
+    "facvalu_won": 50000000000,
+    "offer": "사모",
+    "mtd": "2023-11-26",
+    "knd": "회사채"
+   },
+   {
+    "date": "2020-12-15",
+    "facvalu_won": 200000000000,
+    "offer": "공모",
+    "mtd": "2023-12-15",
+    "knd": "회사채"
+   },
+   {
+    "date": "2023-12-15",
+    "facvalu_won": 200000000000,
+    "offer": "공모",
+    "mtd": "2025-12-15",
+    "knd": "회사채"
+   },
+   {
+    "date": "2023-12-21",
+    "facvalu_won": 50000000000,
+    "offer": "사모",
+    "mtd": "2025-12-19",
+    "knd": "회사채"
+   },
+   {
+    "date": "2022-07-22",
+    "facvalu_won": 13892000000,
+    "offer": "사모",
+    "mtd": "2024-07-22",
+    "knd": "회사채"
+   },
+   {
+    "date": "2020-11-26",
+    "facvalu_won": 10000000000,
+    "offer": "사모",
+    "mtd": "2023-11-26",
+    "knd": "회사채"
+   },
+   {
+    "date": "2024-06-28",
+    "facvalu_won": 12000000000,
+    "offer": "사모",
+    "mtd": "2025-12-29",
+    "knd": "회사채"
+   },
+   {
+    "date": "2022-03-04",
+    "facvalu_won": 9500000000,
+    "offer": "사모",
+    "mtd": "2024-07-02",
+    "knd": "회사채"
+   }
+  ],
+  "outstanding": {
+   "total_won": 210000000000,
+   "public_won": 100000000000,
+   "private_won": 110000000000
+  },
+  "sources": "발행실적(정기보고서)·증권신고서(채무증권)·미상환잔액 — DART 구조화 공시",
+  "coverage_note": "발행은 DART 공시로 확인. 상환·잔액 완독은 커버리지 창(회사별 상이·단기물 편중)으로 불가 → 상환은 '참고'로만, 잔액 완독은 사람 확인."
+ },
+ "00113207": {
+  "name": "대한전선",
+  "base_year": 2025,
+  "n_current": 2,
+  "issues": [
+   {
+    "date": "2025-09-18",
+    "facvalu_won": 95000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2028-09-18",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-09-18",
+    "facvalu_won": 60000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2027-09-17",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   }
+  ],
+  "fta_sum_won": 155000000000,
+  "fta_public_won": 155000000000,
+  "fta_private_won": null,
+  "n_redemptions": 0,
+  "redemptions": [],
+  "outstanding": {
+   "total_won": 265000000000,
+   "public_won": 155000000000,
+   "private_won": 110000000000
+  },
+  "sources": "발행실적(정기보고서)·증권신고서(채무증권)·미상환잔액 — DART 구조화 공시",
+  "coverage_note": "발행은 DART 공시로 확인. 상환·잔액 완독은 커버리지 창(회사별 상이·단기물 편중)으로 불가 → 상환은 '참고'로만, 잔액 완독은 사람 확인."
+ },
+ "00114792": {
+  "name": "동국홀딩스",
+  "base_year": 2025,
+  "n_current": 0,
+  "issues": [],
+  "fta_sum_won": null,
+  "fta_public_won": null,
+  "fta_private_won": null,
+  "n_redemptions": 0,
+  "redemptions": [],
+  "outstanding": {
+   "total_won": 5000000000,
+   "public_won": null,
+   "private_won": 5000000000
+  },
+  "sources": "발행실적(정기보고서)·증권신고서(채무증권)·미상환잔액 — DART 구조화 공시",
+  "coverage_note": "발행은 DART 공시로 확인. 상환·잔액 완독은 커버리지 창(회사별 상이·단기물 편중)으로 불가 → 상환은 '참고'로만, 잔액 완독은 사람 확인."
+ },
+ "01765265": {
+  "name": "동국제강",
+  "base_year": 2025,
+  "n_current": 1,
+  "issues": [
+   {
+    "date": "2025-04-01",
+    "facvalu_won": 43047000000,
+    "offer": "사모",
+    "knd": "회사채",
+    "mtd": "2028-03-31",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   }
+  ],
+  "fta_sum_won": 43047000000,
+  "fta_public_won": null,
+  "fta_private_won": 43047000000,
+  "n_redemptions": 0,
+  "redemptions": [],
+  "outstanding": {
+   "total_won": 43047000000,
+   "public_won": null,
+   "private_won": 43047000000
+  },
+  "sources": "발행실적(정기보고서)·증권신고서(채무증권)·미상환잔액 — DART 구조화 공시",
+  "coverage_note": "발행은 DART 공시로 확인. 상환·잔액 완독은 커버리지 창(회사별 상이·단기물 편중)으로 불가 → 상환은 '참고'로만, 잔액 완독은 사람 확인."
+ },
+ "00217947": {
+  "name": "신세계건설",
+  "base_year": 2025,
+  "n_current": 2,
+  "issues": [
+   {
+    "date": "2025-02-19",
+    "facvalu_won": 32000000000,
+    "offer": "사모",
+    "knd": "회사채",
+    "mtd": "2026-08-19",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-09-24",
+    "facvalu_won": 30000000000,
+    "offer": "사모",
+    "knd": "회사채",
+    "mtd": "2027-09-24",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   }
+  ],
+  "fta_sum_won": 62000000000,
+  "fta_public_won": null,
+  "fta_private_won": 62000000000,
+  "n_redemptions": 0,
+  "redemptions": [],
+  "outstanding": {
+   "total_won": 102000000000,
+   "public_won": null,
+   "private_won": 102000000000
+  },
+  "sources": "발행실적(정기보고서)·증권신고서(채무증권)·미상환잔액 — DART 구조화 공시",
+  "coverage_note": "발행은 DART 공시로 확인. 상환·잔액 완독은 커버리지 창(회사별 상이·단기물 편중)으로 불가 → 상환은 '참고'로만, 잔액 완독은 사람 확인."
+ },
+ "00152880": {
+  "name": "코오롱글로벌",
+  "base_year": 2025,
+  "n_current": 4,
+  "issues": [
+   {
+    "date": "2025-02-27",
+    "facvalu_won": 30000000000,
+    "offer": "사모",
+    "knd": "회사채",
+    "mtd": "2028-02-27",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-03-21",
+    "facvalu_won": 33000000000,
+    "offer": "사모",
+    "knd": "회사채",
+    "mtd": "2026-09-21",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-04-25",
+    "facvalu_won": 5000000000,
+    "offer": "사모",
+    "knd": "회사채",
+    "mtd": "2026-10-25",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-10-30",
+    "facvalu_won": 10000000000,
+    "offer": "사모",
+    "knd": "회사채",
+    "mtd": "2027-10-30",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   }
+  ],
+  "fta_sum_won": 78000000000,
+  "fta_public_won": null,
+  "fta_private_won": 78000000000,
+  "n_redemptions": 0,
+  "redemptions": [],
+  "outstanding": {
+   "total_won": 108000000000,
+   "public_won": null,
+   "private_won": 108000000000
+  },
+  "sources": "발행실적(정기보고서)·증권신고서(채무증권)·미상환잔액 — DART 구조화 공시",
+  "coverage_note": "발행은 DART 공시로 확인. 상환·잔액 완독은 커버리지 창(회사별 상이·단기물 편중)으로 불가 → 상환은 '참고'로만, 잔액 완독은 사람 확인."
+ },
+ "00983040": {
+  "name": "한진칼",
+  "base_year": 2025,
+  "n_current": 4,
+  "issues": [
+   {
+    "date": "2025-04-28",
+    "facvalu_won": 50000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2028-04-28",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-06-30",
+    "facvalu_won": 50000000000,
+    "offer": "사모",
+    "knd": "회사채",
+    "mtd": "2029-06-30",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-10-30",
+    "facvalu_won": 90000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2028-10-30",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-10-30",
+    "facvalu_won": 40000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2027-10-29",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   }
+  ],
+  "fta_sum_won": 230000000000,
+  "fta_public_won": 180000000000,
+  "fta_private_won": 50000000000,
+  "n_redemptions": 4,
+  "redemptions": [
+   {
+    "date": "2023-07-07",
+    "facvalu_won": 10000000000,
+    "offer": "사모",
+    "mtd": "2025-01-07",
+    "knd": "회사채"
+   },
+   {
+    "date": "2023-08-04",
+    "facvalu_won": 19000000000,
+    "offer": "사모",
+    "mtd": "2024-12-04",
+    "knd": "회사채"
+   },
+   {
+    "date": "2023-08-04",
+    "facvalu_won": 5000000000,
+    "offer": "사모",
+    "mtd": "2025-01-21",
+    "knd": "회사채"
+   },
+   {
+    "date": "2024-04-17",
+    "facvalu_won": 16000000000,
+    "offer": "사모",
+    "mtd": "2025-10-17",
+    "knd": "회사채"
+   }
+  ],
+  "outstanding": {
+   "total_won": 359000000000,
+   "public_won": 280000000000,
+   "private_won": 79000000000
+  },
+  "sources": "발행실적(정기보고서)·증권신고서(채무증권)·미상환잔액 — DART 구조화 공시",
+  "coverage_note": "발행은 DART 공시로 확인. 상환·잔액 완독은 커버리지 창(회사별 상이·단기물 편중)으로 불가 → 상환은 '참고'로만, 잔액 완독은 사람 확인."
+ },
+ "00115852": {
+  "name": "두산건설",
+  "status": "err",
+  "err": "corp_code 00115852 사업보고서(A001) 없음 — 대상 부적격. (STOP)"
+ },
+ "00365387": {
+  "name": "AJ네트웍스",
+  "base_year": 2025,
+  "n_current": 10,
+  "issues": [
+   {
+    "date": "2025-01-31",
+    "facvalu_won": 11000000000,
+    "offer": "사모",
+    "knd": "회사채",
+    "mtd": "2026-08-28",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-02-21",
+    "facvalu_won": 20000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2028-02-21",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-02-21",
+    "facvalu_won": 14000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2027-02-19",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-02-28",
+    "facvalu_won": 10000000000,
+    "offer": "사모",
+    "knd": "회사채",
+    "mtd": "2026-03-30",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-04-24",
+    "facvalu_won": 10000000000,
+    "offer": "사모",
+    "knd": "회사채",
+    "mtd": "2026-10-23",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-07-10",
+    "facvalu_won": 5000000000,
+    "offer": "사모",
+    "knd": "회사채",
+    "mtd": "2028-01-10",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-09-29",
+    "facvalu_won": 20000000000,
+    "offer": "사모",
+    "knd": "회사채",
+    "mtd": "2028-09-23",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-09-30",
+    "facvalu_won": 10000000000,
+    "offer": "사모",
+    "knd": "회사채",
+    "mtd": "2028-08-30",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-10-24",
+    "facvalu_won": 7000000000,
+    "offer": "사모",
+    "knd": "회사채",
+    "mtd": "2028-04-24",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-11-04",
+    "facvalu_won": 30000000000,
+    "offer": "사모",
+    "knd": "회사채",
+    "mtd": "2028-09-08",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   }
+  ],
+  "fta_sum_won": 137000000000,
+  "fta_public_won": 34000000000,
+  "fta_private_won": 103000000000,
+  "n_redemptions": 29,
+  "redemptions": [
+   {
+    "date": "2023-02-27",
+    "facvalu_won": 15000000000,
+    "offer": "사모",
+    "mtd": "2024-08-27",
+    "knd": "회사채"
+   },
+   {
+    "date": "2023-03-02",
+    "facvalu_won": 4000000000,
+    "offer": "사모",
+    "mtd": "2023-07-02",
+    "knd": "회사채"
+   },
+   {
+    "date": "2023-03-15",
+    "facvalu_won": 5000000000,
+    "offer": "사모",
+    "mtd": "2024-03-15",
+    "knd": "회사채"
+   },
+   {
+    "date": "2023-03-23",
+    "facvalu_won": 10000000000,
+    "offer": "사모",
+    "mtd": "2024-09-23",
+    "knd": "회사채"
+   },
+   {
+    "date": "2023-04-27",
+    "facvalu_won": 20000000000,
+    "offer": "사모",
+    "mtd": "2024-04-25",
+    "knd": "회사채"
+   },
+   {
+    "date": "2023-04-27",
+    "facvalu_won": 10000000000,
+    "offer": "사모",
+    "mtd": "2024-04-26",
+    "knd": "회사채"
+   },
+   {
+    "date": "2023-04-27",
+    "facvalu_won": 8500000000,
+    "offer": "사모",
+    "mtd": "2024-10-22",
+    "knd": "회사채"
+   },
+   {
+    "date": "2023-05-26",
+    "facvalu_won": 10000000000,
+    "offer": "사모",
+    "mtd": "2024-05-27",
+    "knd": "회사채"
+   },
+   {
+    "date": "2023-05-26",
+    "facvalu_won": 8000000000,
+    "offer": "사모",
+    "mtd": "2024-06-19",
+    "knd": "회사채"
+   },
+   {
+    "date": "2023-05-26",
+    "facvalu_won": 8000000000,
+    "offer": "사모",
+    "mtd": "2024-11-26",
+    "knd": "회사채"
+   },
+   {
+    "date": "2023-05-26",
+    "facvalu_won": 4000000000,
+    "offer": "사모",
+    "mtd": "2024-12-26",
+    "knd": "회사채"
+   },
+   {
+    "date": "2023-05-26",
+    "facvalu_won": 6000000000,
+    "offer": "사모",
+    "mtd": "2025-05-26",
+    "knd": "회사채"
+   }
+  ],
+  "outstanding": {
+   "total_won": 407000000000,
+   "public_won": 141000000000,
+   "private_won": 266000000000
+  },
+  "sources": "발행실적(정기보고서)·증권신고서(채무증권)·미상환잔액 — DART 구조화 공시",
+  "coverage_note": "발행은 DART 공시로 확인. 상환·잔액 완독은 커버리지 창(회사별 상이·단기물 편중)으로 불가 → 상환은 '참고'로만, 잔액 완독은 사람 확인."
+ },
+ "00162063": {
+  "name": "한신공영",
+  "base_year": 2025,
+  "n_current": 5,
+  "issues": [
+   {
+    "date": "2025-02-28",
+    "facvalu_won": 50000000000,
+    "offer": "사모",
+    "knd": "회사채",
+    "mtd": "2026-02-28",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-07-21",
+    "facvalu_won": 40000000000,
+    "offer": "사모",
+    "knd": "회사채",
+    "mtd": "2027-07-21",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-07-21",
+    "facvalu_won": 10000000000,
+    "offer": "사모",
+    "knd": "회사채",
+    "mtd": "2027-07-21",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-10-23",
+    "facvalu_won": 28000000000,
+    "offer": "사모",
+    "knd": "회사채",
+    "mtd": "2026-10-23",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-10-30",
+    "facvalu_won": 15000000000,
+    "offer": "사모",
+    "knd": "회사채",
+    "mtd": "2028-10-30",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   }
+  ],
+  "fta_sum_won": 143000000000,
+  "fta_public_won": null,
+  "fta_private_won": 143000000000,
+  "n_redemptions": 0,
+  "redemptions": [],
+  "outstanding": {
+   "total_won": 203000000000,
+   "public_won": null,
+   "private_won": 203000000000
+  },
+  "sources": "발행실적(정기보고서)·증권신고서(채무증권)·미상환잔액 — DART 구조화 공시",
+  "coverage_note": "발행은 DART 공시로 확인. 상환·잔액 완독은 커버리지 창(회사별 상이·단기물 편중)으로 불가 → 상환은 '참고'로만, 잔액 완독은 사람 확인."
+ },
+ "00108418": {
+  "name": "이랜드리테일",
+  "status": "err",
+  "err": "corp_code 00108418 사업보고서(A001) 없음 — 대상 부적격. (STOP)"
+ },
+ "00520753": {
+  "name": "폴라리스쉬핑",
+  "status": "err",
+  "err": "corp_code 00520753 사업보고서(A001) 없음 — 대상 부적격. (STOP)"
+ },
+ "00163716": {
+  "name": "한창",
+  "base_year": 2025,
+  "n_current": 0,
+  "issues": [],
+  "fta_sum_won": null,
+  "fta_public_won": null,
+  "fta_private_won": null,
+  "n_redemptions": 2,
+  "redemptions": [
+   {
+    "date": "2022-06-30",
+    "facvalu_won": 4501000000,
+    "offer": "공모",
+    "mtd": "2025-06-30",
+    "knd": "회사채"
+   },
+   {
+    "date": "2022-06-30",
+    "facvalu_won": 2000000000,
+    "offer": "사모",
+    "mtd": "2025-06-30",
+    "knd": "회사채"
+   }
+  ],
+  "outstanding": null,
+  "sources": "발행실적(정기보고서)·증권신고서(채무증권)·미상환잔액 — DART 구조화 공시",
+  "coverage_note": "발행은 DART 공시로 확인. 상환·잔액 완독은 커버리지 창(회사별 상이·단기물 편중)으로 불가 → 상환은 '참고'로만, 잔액 완독은 사람 확인."
+ },
+ "00138224": {
+  "name": "쌍용씨앤이",
+  "base_year": 2025,
+  "n_current": 6,
+  "issues": [
+   {
+    "date": "2025-03-14",
+    "facvalu_won": 20000000000,
+    "offer": "사모",
+    "knd": "회사채",
+    "mtd": "2026-03-13",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-03-21",
+    "facvalu_won": 80000000000,
+    "offer": "사모",
+    "knd": "회사채",
+    "mtd": "2026-09-21",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-04-16",
+    "facvalu_won": 9500000000,
+    "offer": "사모",
+    "knd": "회사채",
+    "mtd": "2027-04-16",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-04-30",
+    "facvalu_won": 10000000000,
+    "offer": "사모",
+    "knd": "회사채",
+    "mtd": "2027-01-29",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-05-29",
+    "facvalu_won": 45000000000,
+    "offer": "사모",
+    "knd": "회사채",
+    "mtd": "2028-05-29",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-05-29",
+    "facvalu_won": 10000000000,
+    "offer": "사모",
+    "knd": "회사채",
+    "mtd": "2027-05-29",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   }
+  ],
+  "fta_sum_won": 174500000000,
+  "fta_public_won": null,
+  "fta_private_won": 174500000000,
+  "n_redemptions": 9,
+  "redemptions": [
+   {
+    "date": "2021-09-16",
+    "facvalu_won": 30000000000,
+    "offer": "공모",
+    "mtd": "2024-09-13",
+    "knd": "회사채(녹색채권)"
+   },
+   {
+    "date": "2022-12-27",
+    "facvalu_won": 30000000000,
+    "offer": "사모",
+    "mtd": "2024-06-27",
+    "knd": "회사채"
+   },
+   {
+    "date": "2023-04-14",
+    "facvalu_won": 40000000000,
+    "offer": "공모",
+    "mtd": "2024-10-14",
+    "knd": "회사채"
+   },
+   {
+    "date": "2023-04-14",
+    "facvalu_won": 60000000000,
+    "offer": "공모",
+    "mtd": "2025-04-14",
+    "knd": "회사채"
+   },
+   {
+    "date": "2023-08-30",
+    "facvalu_won": 42066000000,
+    "offer": "사모",
+    "mtd": "2025-08-29",
+    "knd": "회사채"
+   },
+   {
+    "date": "2023-09-06",
+    "facvalu_won": 25000000000,
+    "offer": "사모",
+    "mtd": "2024-09-06",
+    "knd": "회사채"
+   },
+   {
+    "date": "2023-09-21",
+    "facvalu_won": 80000000000,
+    "offer": "사모",
+    "mtd": "2025-03-21",
+    "knd": "회사채"
+   },
+   {
+    "date": "2022-05-26",
+    "facvalu_won": 28000000000,
+    "offer": "사모",
+    "mtd": "2025-05-22",
+    "knd": "회사채"
+   },
+   {
+    "date": "2022-05-30",
+    "facvalu_won": 22000000000,
+    "offer": "사모",
+    "mtd": "2025-05-21",
+    "knd": "회사채"
+   }
+  ],
+  "outstanding": {
+   "total_won": 507245000000,
+   "public_won": 200000000000,
+   "private_won": 307245000000
+  },
+  "sources": "발행실적(정기보고서)·증권신고서(채무증권)·미상환잔액 — DART 구조화 공시",
+  "coverage_note": "발행은 DART 공시로 확인. 상환·잔액 완독은 커버리지 창(회사별 상이·단기물 편중)으로 불가 → 상환은 '참고'로만, 잔액 완독은 사람 확인."
+ },
+ "00120438": {
+  "name": "롯데건설",
+  "base_year": 2025,
+  "n_current": 4,
+  "issues": [
+   {
+    "date": "2025-06-30",
+    "facvalu_won": 65000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2026-06-30",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "-"
+   },
+   {
+    "date": "2025-06-30",
+    "facvalu_won": 45000000000,
+    "offer": "공모",
+    "knd": "회사채",
+    "mtd": "2026-12-30",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "-"
+   },
+   {
+    "date": "2025-08-08",
+    "facvalu_won": 215235000000,
+    "offer": "사모",
+    "knd": "회사채",
+    "mtd": "2028-08-08",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "-"
+   },
+   {
+    "date": "2025-08-08",
+    "facvalu_won": 143490000000,
+    "offer": "사모",
+    "knd": "회사채",
+    "mtd": "2028-08-08",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "-"
+   }
+  ],
+  "fta_sum_won": 468725000000,
+  "fta_public_won": 110000000000,
+  "fta_private_won": 358725000000,
+  "n_redemptions": 0,
+  "redemptions": [],
+  "outstanding": {
+   "total_won": 1040215000000,
+   "public_won": 433000000000,
+   "private_won": 607215000000
+  },
+  "sources": "발행실적(정기보고서)·증권신고서(채무증권)·미상환잔액 — DART 구조화 공시",
+  "coverage_note": "발행은 DART 공시로 확인. 상환·잔액 완독은 커버리지 창(회사별 상이·단기물 편중)으로 불가 → 상환은 '참고'로만, 잔액 완독은 사람 확인."
+ },
+ "00131850": {
+  "name": "SK증권",
+  "base_year": 2025,
+  "n_current": 2,
+  "issues": [
+   {
+    "date": "2025-01-21",
+    "facvalu_won": 3000000000,
+    "offer": "사모",
+    "knd": "회사채",
+    "mtd": "2031-01-21",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   },
+   {
+    "date": "2025-08-07",
+    "facvalu_won": 4000000000,
+    "offer": "사모",
+    "knd": "회사채",
+    "mtd": "2027-08-06",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   }
+  ],
+  "fta_sum_won": 7000000000,
+  "fta_public_won": null,
+  "fta_private_won": 7000000000,
+  "n_redemptions": 0,
+  "redemptions": [],
+  "outstanding": {
+   "total_won": 291000000000,
+   "public_won": null,
+   "private_won": 291000000000
+  },
+  "sources": "발행실적(정기보고서)·증권신고서(채무증권)·미상환잔액 — DART 구조화 공시",
+  "coverage_note": "발행은 DART 공시로 확인. 상환·잔액 완독은 커버리지 창(회사별 상이·단기물 편중)으로 불가 → 상환은 '참고'로만, 잔액 완독은 사람 확인."
+ },
+ "00138242": {
+  "name": "KG모빌리티",
+  "base_year": 2025,
+  "n_current": 0,
+  "issues": [],
+  "fta_sum_won": null,
+  "fta_public_won": null,
+  "fta_private_won": null,
+  "n_redemptions": 0,
+  "redemptions": [],
+  "outstanding": {
+   "total_won": 29355000000,
+   "public_won": 24355000000,
+   "private_won": 5000000000
+  },
+  "sources": "발행실적(정기보고서)·증권신고서(채무증권)·미상환잔액 — DART 구조화 공시",
+  "coverage_note": "발행은 DART 공시로 확인. 상환·잔액 완독은 커버리지 창(회사별 상이·단기물 편중)으로 불가 → 상환은 '참고'로만, 잔액 완독은 사람 확인."
+ },
+ "00258102": {
+  "name": "지엔코",
+  "base_year": 2025,
+  "n_current": 1,
+  "issues": [
+   {
+    "date": "2025-09-10",
+    "facvalu_won": 10000000000,
+    "offer": "사모",
+    "knd": "회사채",
+    "mtd": "2029-09-10",
+    "intr": null,
+    "source": "발행실적",
+    "repy": "미상환"
+   }
+  ],
+  "fta_sum_won": 10000000000,
+  "fta_public_won": null,
+  "fta_private_won": 10000000000,
+  "n_redemptions": 18,
+  "redemptions": [
+   {
+    "date": "2013-03-05",
+    "facvalu_won": 7000000000,
+    "offer": "사모",
+    "mtd": "2016-03-07",
+    "knd": "회사채"
+   },
+   {
+    "date": "2013-06-14",
+    "facvalu_won": 5000000000,
+    "offer": "사모",
+    "mtd": "2016-06-14",
+    "knd": "회사채"
+   },
+   {
+    "date": "2013-08-08",
+    "facvalu_won": 6000000000,
+    "offer": "사모",
+    "mtd": "2016-08-08",
+    "knd": "회사채"
+   },
+   {
+    "date": "2013-08-26",
+    "facvalu_won": 3500000000,
+    "offer": "사모",
+    "mtd": "2016-08-26",
+    "knd": "회사채"
+   },
+   {
+    "date": "2014-06-24",
+    "facvalu_won": 6650000000,
+    "offer": "사모",
+    "mtd": "2017-06-24",
+    "knd": "회사채"
+   },
+   {
+    "date": "2014-07-29",
+    "facvalu_won": 5000000000,
+    "offer": "사모",
+    "mtd": "2017-07-29",
+    "knd": "회사채"
+   },
+   {
+    "date": "2015-03-20",
+    "facvalu_won": 1855860000,
+    "offer": "사모",
+    "mtd": "2018-03-20",
+    "knd": "회사채"
+   },
+   {
+    "date": "2015-09-03",
+    "facvalu_won": 4000000000,
+    "offer": "사모",
+    "mtd": "2018-09-03",
+    "knd": "회사채"
+   },
+   {
+    "date": "2015-12-17",
+    "facvalu_won": 6000000000,
+    "offer": "사모",
+    "mtd": "2018-12-17",
+    "knd": "회사채"
+   },
+   {
+    "date": "2016-07-12",
+    "facvalu_won": 2260000000,
+    "offer": "사모",
+    "mtd": "2019-07-12",
+    "knd": "회사채"
+   },
+   {
+    "date": "2017-03-31",
+    "facvalu_won": 7500000000,
+    "offer": "사모",
+    "mtd": "2020-03-31",
+    "knd": "회사채"
+   },
+   {
+    "date": "2017-07-18",
+    "facvalu_won": 15000000000,
+    "offer": "사모",
+    "mtd": "2020-07-18",
+    "knd": "회사채"
+   }
+  ],
+  "outstanding": {
+   "total_won": 10000000000,
+   "public_won": null,
+   "private_won": 10000000000
+  },
+  "sources": "발행실적(정기보고서)·증권신고서(채무증권)·미상환잔액 — DART 구조화 공시",
+  "coverage_note": "발행은 DART 공시로 확인. 상환·잔액 완독은 커버리지 창(회사별 상이·단기물 편중)으로 불가 → 상환은 '참고'로만, 잔액 완독은 사람 확인."
+ },
+ "00159810": {
+  "name": "카프로",
+  "base_year": 2025,
+  "n_current": 0,
+  "issues": [],
+  "fta_sum_won": null,
+  "fta_public_won": null,
+  "fta_private_won": null,
+  "n_redemptions": 0,
+  "redemptions": [],
+  "outstanding": {
+   "total_won": 14945000000,
+   "public_won": null,
+   "private_won": 14945000000
+  },
+  "sources": "발행실적(정기보고서)·증권신고서(채무증권)·미상환잔액 — DART 구조화 공시",
+  "coverage_note": "발행은 DART 공시로 확인. 상환·잔액 완독은 커버리지 창(회사별 상이·단기물 편중)으로 불가 → 상환은 '참고'로만, 잔액 완독은 사람 확인."
+ },
+ "00203582": {
+  "name": "한솔홈데코",
+  "base_year": 2025,
+  "n_current": 0,
+  "issues": [],
+  "fta_sum_won": null,
+  "fta_public_won": null,
+  "fta_private_won": null,
+  "n_redemptions": 0,
+  "redemptions": [],
+  "outstanding": {
+   "total_won": 10000000000,
+   "public_won": null,
+   "private_won": 10000000000
+  },
+  "sources": "발행실적(정기보고서)·증권신고서(채무증권)·미상환잔액 — DART 구조화 공시",
+  "coverage_note": "발행은 DART 공시로 확인. 상환·잔액 완독은 커버리지 창(회사별 상이·단기물 편중)으로 불가 → 상환은 '참고'로만, 잔액 완독은 사람 확인."
+ }
+}

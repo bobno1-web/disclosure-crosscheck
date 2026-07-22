@@ -1,0 +1,10 @@
+{# 단계 표시 — active: 1 인증키 · 2 회사·연도 · 3 결과 #}
+<div class="steps-ind">
+  {% set labels = ['인증키', '회사·연도', '결과'] %}
+  {% for i in [1, 2, 3] %}
+    {% if i > 1 %}<span class="sep">›</span>{% endif %}
+    <span class="si {{ 'on' if i == active else ('done' if i < active else '') }}">
+      <span class="si-num">{{ i }}</span>{{ labels[i-1] }}
+    </span>
+  {% endfor %}
+</div>

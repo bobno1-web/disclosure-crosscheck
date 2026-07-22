@@ -25,6 +25,21 @@ disclosure-crosscheck 는 OpenDART **배관만** 저장소 안에 편입해 자�
 - `fnlttSinglAcntAll.json` — 재무제표. `reprt_code=11011`(사업보고서), `fs_div=CFS`(연결)/`OFS`(별도), `bsns_year`.
 - `list.json` — 공시목록. `pblntf_detail_ty=A001`(사업보고서). 날짜창은 오늘 기준 역산(특정날짜 하드코딩 금지).
 - `document.xml` — 원문 ZIP(`PK` 매직). 엔트리마다 `<DOCUMENT-NAME>` 로 종류 구분.
+### 사채 외부근거 엔드포인트 (루프16, `src/fetch/prospectus.py` — 판정 아님·외부근거만·D62)
+사채(회사채) 발행/상환 근거를 DART 구조화 공시에서 모은다. **판정 엔진엔 절대 안 넣는다**(사채 카드·큐에 '발행 존재
+근거'로 부착만, 판정 라벨·게이트 불변). 세 소스 union:
+- `detScritsIsuAcmslt.json` — **발행실적**(정기보고서 주요정보). params `corp_code`+**`bsns_year`**+`reprt_code=11011`
+  (bgn/end 아님 — 안 주면 status 100). 회차별 `isu_de`(발행일)·`facvalu_totamt`(권면)·`isu_mth_nm`(**공모/사모**)·`mtd`
+  (만기)·**`repy_at`(미상환/상환)**. ★ 함정: **회사채·기업어음·전자단기가 섞임** → `scrits_knd_nm`(구조화 증권종류
+  분류값, 주석 계정명 아님)에 '회사채' 포함만 취한다(케이씨씨는 CP 323행뿐이라 회사채 0 → bdRs 로 보완). 커버리지는
+  **미상환분 위주·회사별 창 상이·단기물 편중** → 회사채 누락도 있고 **당기 상환 완독 불가**(repy_at 은 '참고'로만).
+- `bdRs.json` — **채무증권 증권신고서 주요정보**(공모 회사채). params `corp_code`+`bgn_de`/`end_de`(**최초접수일** 창).
+  ★ 응답은 top-level `list` 아니라 **`group[{title,list[]}]` 중첩** — 회차(tm)·권면(fta)·발행일(sbd)·납입일(pymd)·만기(rpd).
+  공모만이나 규제상 전수 → 발행실적이 회사채 누락한 회사(케이씨씨) 보완.
+- `cprndNrdmpBlce.json` — **미상환 사채 잔액**(정기보고서 주요정보, 같은 params). 공모/사모/합계 × 만기버킷. **참고 잔액만**
+  (잔액등식 완독 재구성은 census 로 반증=2/30 → 판정에 안 씀).
+발행은 '존재'로만 확인(공모+사모 union), 상환·잔액은 '참고'(커버리지 유계). 부재(단일출처)는 여전히 사업보고서 내
+perbond 완독만(D45). 외부 소스는 관측(존재)에 넉넉히·발화엔 안 씀([[precision-over-recall]] 외부소스판).
 
 ## 불변식 (깨지면 배관 실패)
 - **API 키는 request_hash·캐시키·로그에서 제외.** 스냅샷은 out/_raw/ 에 request_hash 파일명으로, manifest.jsonl 에 기록. 캐시 우선.
